@@ -4,20 +4,20 @@ slug: ultimate-reviews
 menu: user
 title: Create or Edit a Review
 ---
-Most reviews will likely be created via user submission on your site. However, you can also create and edit reviews manually in your WordPress admin. To do this, go to **Reviews > Add New**. You'll see the following page:
+Open **Reviews > Add New** to write a review, or [find an existing review](./) and click its title. Enter the title and review text. In the block editor, expand **Meta Boxes** at the bottom to find **Review Details**.
 
-*The following explains how to create a new review. The process is the same for editing one.*
+![Review Details for a five-star review linked to the Weekend pottery class page with ID 4](/img/{{ page.slug }}/urp-review-details.png)
 
-![Screenshot of the Add New Review page](/img/{{ page.slug }}/urp-add-new-review.png)
+## Choose what the review is about
 
-Start by giving the review post a title. Then use the body content area below the title to write out the main review text.
+1. Enter the display name in **Product Name**.
+2. In **Reviewed Entity**, choose **WordPress post** for a post or page, or **WooCommerce product** for a store product.
+3. Enter the **Reviewed Entity ID**. Open the item in WordPress and look for the number after `post=` in its edit address. In the example above, the class page has ID `4`. Use that same ID in the [Display Reviews block](../blocks-shortcodes/display-reviews-block).
 
-After this, you can use the **Review Details** section underneath to set which product the review is for, who the author of the review is, give the review an overall score (if [in-depth reviews](../custom-fields) is disabled) or scores for each category (if [in-depth reviews](../custom-fields) is enabled), and input values for existing [custom fields](../custom-fields).
+Keep **Legacy name only** if the review should stay associated by name. **Manual / unresolved** leaves the item without a confirmed link. Older reviews are never linked automatically by matching titles. Check the original item before assigning an ID, especially when two products share a name. Linking a review to a product does not verify a purchase.
 
-On the right of the screen, you'll see a number of panels for adding information to the review. Here you can do the following:
+## Complete the review
 
-- Assign the review to one or more categories.
-- Set a featured image for the review.
-- Set the URL Slug for the review. This will be the permalink used when you visit the individual review page. 
+Enter **Post Author** and **Overall Score**, or fill in the individual ratings and [custom fields](../custom-fields/) if you use in-depth reviews. You can also choose review categories, a featured image and the review's URL slug in the editor sidebar.
 
-Once you click the **Publish** button at the top, your review will be published.
+Choose **Publish** for a new public review or **Save** to update an existing one. Check the [review display](display-reviews) for the chosen item.

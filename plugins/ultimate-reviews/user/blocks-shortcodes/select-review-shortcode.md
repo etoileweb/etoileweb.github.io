@@ -4,10 +4,10 @@ slug: ultimate-reviews
 menu: user
 title: select-review Shortcode
 ---
-The following shortcode lets you display an individual review:
+To display one public review, find it under **Reviews > All Reviews** and copy its **Post ID**. Replace `6` below with that number.
 
-`[select-review id="X"]`
+`[select-review review_id="6"]`
 
-Where “X” is the ID of the review post. You can find the ID of a review by going to the Reviews page and clicking on a review. The ID will show in your browser’s address bar. (It’s the same way you would find the ID of a regular post in WordPress.)
+Use the ID of the review itself. For example, review 6 might belong to the pottery class on page 4. Use `review_id="6"` to show just that review, or use [the class page ID](ultimate-reviews-shortcode) to show all its reviews.
 
-![Gif of finding a review ID](/img/{{ page.slug }}/urp-find-review-id.gif)
+If the shortcode displays nothing, check the ID and confirm that the review is [published and visible](../reviews/approve).

@@ -2,26 +2,28 @@
 layout: default
 slug: ultimate-reviews
 menu: user
-plugin_title: Ultimate Reviews
 title: Activate Premium Version
 ---
-To activate the premium version of the plugin, you need to download the **Etoile Web Design Premium Premium Helper** plugin. You can do so by clicking the **Visit our website** link in the plugin dashboard.
+Keep Ultimate Reviews installed and active. If you already have Premium, follow the [update instructions](updating) before replacing a key.
 
-![Screenshot of the visit our website link](/img/{{ page.slug }}/urp-ewdph-1.png)
+1. [Download EWD Premium Helper](https://etoilewebdesign.com/downloads/ewd-premium-helper.zip).
+2. In WordPress go to **Plugins > Add Plugin > Upload Plugin**. Select the ZIP file, choose **Install Now**, then activate the Helper.
+3. Open **Reviews > Dashboard**, enter your Ultimate Reviews key and select **Unlock Premium**. Validation sends the key, site address and product information to the licensing service.
+4. Expand **Premium license status**. Check **Runtime status**, **Compatibility** and **Last saved-key check**.
 
-Alternatively, you can download it directly [here](https://etoilewebdesign.com/downloads/ewd-premium-helper.zip).
+![Empty product key field beside Unlock Premium on the Reviews dashboard](/img/{{ page.slug }}/urp-unlock-premium.png)
 
-To install the helper plugin:
+## Check your license
 
-1. Go to the **Plugins** page in your WordPress admin area.
-2. Click the **Add New** link at the top of the page, and then the **Upload Plugin** button on the next page.
-3. Locate the plugin on your computer and select it.
-4. Click **Install Now** and then activate the plugin.
+![Premium license status showing a valid lifetime license, compatible plugins, unknown support coverage and the Recheck license button](/img/{{ page.slug }}/urp-license-status.png)
 
-Once the helper plugin is installed and activated, return to the {{ page.plugin_title }} dashboard where you will now see a field in which you can enter the product key you received.
+In this example the lifetime license is valid. Expired or unknown **Support & Updates** coverage does not end a valid lifetime license.
 
-![Screenshot of the enter key field](/img/{{ page.slug }}/urp-enter-key.png)
+## If Premium is unavailable
 
-Enter your key there and click the **Unlock Premium** button. This will instantly activate the premium version and give you access to all the features.
+- **The versions are incompatible.** [Update both plugins](updating) and check that both are active.
+- **The site cannot reach the licensing service.** Check the site's connection, then choose **Recheck license**. Checks normally run daily and retry after an hour if the service is unavailable. Previously validated access can continue for up to seven days from the last success. Check **Cached access ends** for your site.
+- **The service rejected the saved key.** Premium access can stop immediately. Check the licensed site address and key. Reviews and saved settings remain in place.
+- **You have a new key.** Enter it in **Replacement key** and choose **Validate and replace**. An unsuccessful replacement leaves your existing key in place.
 
-If you happen to get a message saying the key was invalid, try entering it again, making sure to type it in manually, as, sometimes, copy/pasting it can bring in extra spaces, etc.
+If you need [support](../support/contact), include the plugin versions and status message. Keep your full key private.

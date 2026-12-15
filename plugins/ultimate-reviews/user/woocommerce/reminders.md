@@ -2,33 +2,39 @@
 layout: default
 slug: ultimate-reviews
 menu: user
-title: WooCommerce Reviews Reminders 
+title: WooCommerce Review Reminders
 ---
-The WooCommerce review integration also comes with the ability to send reminders emails to people who have purchased any product, or a specific product, to ask them to review the product(s).
+With [Premium and WooCommerce](enable), you can request a review after an order reaches a chosen status. Create the email first, then schedule it.
 
-To configure your reminders, go to the **WooCommerce** area of the **Settings** page and scroll down to the **REVIEW REMINDERS EMAILS** section. Here you will see a table with all your existing reminders as well as a button to add a new one.
+## Create the message
 
-![Screenshot of WooCommerce review reminder settings](/img/{{ page.slug }}/urp-woocommerce-2.png)
+1. Publish a [submission page](../reviews/submit-review-form) with `[submit-review]`. Leave it open to different products so each link can identify the purchased item.
+2. Open **Reviews > Settings > WooCommerce > Review Reminder Emails**. Under **Email Messages**, add a unique **Message ID**, a **Message Subject** and your **Message**.
+3. Put the following in the message, replacing the example address with your submission page. Keep the single quotes.
 
-The process is the same to add or edit a reminder. You need to fill in the following for each:
+`[review-items link='https://example.com/review/']`
 
-- **Reminder ID**: Use this to assign a unique ID to the reminder.
-- **Email to Send**: Choose which email to send. Emails can be created using the setting just below the reminders table.
-- **Reminder Interval and Reminder Unit**: Use these to set the amount of time after a purchase that you wish to send the reminder.
-- **Status**: Choose which status an order has to be set to in order for the reminder to be sent.
+This creates a separate review link for each eligible order item. To include the purchase date in the subject or message, use `[purchase-date]`. You can also format the body with `[section]...[/section]` and `[footer]...[/footer]` or add a general link with `[button link='https://example.com/']Visit the shop[/button]`.
 
-## Email Messages
+Save the message. Choose the saved message under **Sample Email Message**, enter your own **Sample Email Address**, save the settings and choose **Send Sample Email** to check the layout. Test the product links with a test order on staging.
 
-Just below the reminders table is where you can create the email messages that can be sent via the reminders. In the table here you'll see all your existing emails as well as a button to add a new one. The process is the same to add or edit an email. You need to fill in the following for each:
+## Schedule the reminder
 
-- **Message ID**: Use this to assign a unique ID to the email.
-- **Message Subject**: Provide a subject for the email that will be sent to the customer.
-- **Message**: Write the content for the email that will be sent to the customer. You can use `[section]...[/section]` and `[footer]...[/footer]` to split up the content of your email. You can also include a link button, like so: `[button link='LINK_URL_GOES_HERE']BUTTON_TEXT[/button]`, and a link to review each individual item in an order with: `[review-items link='LINK_URL_TO_SUBMIT_REVIEW_PAGE']`. You can also put `[purchase-date]` into the message body or subject, to include the purchase date.
+1. Under **Review Reminders**, choose **+ ADD** and enter a unique **Reminder ID**.
+2. For **Email to Send**, select the message you saved.
+3. Choose the order **Status** and set **Reminder Interval** and **Reminder Unit**. For example, choose Completed and a delay of seven days to request feedback a week after completion.
+4. Save the settings. Check that the test order reached the selected status and the delay has passed before troubleshooting delivery.
 
-Just below the emails table, you will find an option to send a sample email. You can use this to test the email messages you've created.
+![Review Reminders table with message, delay and order status fields](/img/{{ page.slug }}/urp-reminders.png)
 
-### Email Styling
+## How purchase verification works
 
-The plugin also comes with a set of styling options that let you customize the colors of the various elements in the email messages.
+New reminder links are signed for the order and product and expire after 30 days. They omit the customer's email address and raw order key. Ask guest purchasers to use the billing email from the paid order. Keep each link private.
 
-![Screenshot of WooCommerce review reminder styling options](/img/{{ page.slug }}/urp-woocommerce-3.png)
+If verification fails, check the product, order payment status, billing email and link age. A product name by itself cannot verify a purchase. See [WooCommerce troubleshooting](faq).
+
+## Style the email
+
+Use **Review Reminder Styling** to adjust the email colors.
+
+![WooCommerce review reminder color settings](/img/{{ page.slug }}/urp-reminder-style.png)

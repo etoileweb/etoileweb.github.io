@@ -4,7 +4,15 @@ slug: ultimate-reviews
 menu: user
 title: Premium Settings
 ---
-The following options are available by going to **Settings > Premium**
+Open **Reviews > Settings > Premium** with [EWD Premium Helper active](../premium/activate).
+
+### With Photos Filter
+
+In **General**, enable this option to let visitors [show only reviews with images](../reviews/photos). Control new uploads separately with **Review Image** in Basic settings.
+
+### Review Intelligence
+
+**Enable Review Intelligence** turns on visitor summaries and allows administrators to request insights. **Visitor Summary Cache Expiration** controls when the plugin next checks for changes to the reviews. Read the [setup and privacy guidance](../review-intelligence/) before enabling either use of AI.
 
 ### Review Format
 
@@ -28,7 +36,7 @@ If there are more than the maximum number of reviews per page displayed, should 
 
 ### Include Microdata
 
-Should schema structured be added to the reviews when they're displayed? This helps search engines to display your reviews in a more helpful format.
+Enable structured data for supported review displays. A list that mixes items or changes the set of reviews may omit markup. On product pages, Ultimate Reviews avoids duplicating WooCommerce's product markup. Search engines decide how to display results.
 
 ### Items Reviewed
 
@@ -40,7 +48,7 @@ Should an email be sent to the WordPress admin?
 
 ### Summary Statistics
 
-Should a summary of the reviews be displayed at the top (average score, etc.)? This requires that you have your reviews grouped by product. This feature may not work as expected with in-depth reviews and/or pagination.
+Show the average score and rating breakdown above product groups. Counts and ratings use the matching reviews across pages. Items linked by different IDs stay separate even when they share a name.
 
 ### Clickable Summary Stats
 
@@ -61,6 +69,10 @@ Should new reviews have their status set to *draft* until an admin decides to pu
 ### Require Author Email
 
 Do reviewers have to include their email address (not publicly displayed) when they post a review?
+
+### Require Email Confirmation
+
+Enable **Require Author Email** first to reveal this setting. When confirmation is required, the reviewer must follow the link in the email before the review can appear publicly. If you also require [admin approval](../reviews/approve), both steps are needed.
 
 ### Display Form on Confirmation
 

@@ -4,7 +4,11 @@ slug: ultimate-reviews
 menu: user
 title: Ultimate Reviews User Guide
 ---
-This user guide provides documentation for the Ultimate Reviews plugin. It covers the following topics:
+Start with a [submission form](reviews/submit-review-form) and a [list of reviews](reviews/display-reviews). To keep reviews for different items separate, choose the same post or product ID in both blocks.
+
+**Updating an existing site?** See [what changed from 3.3.0 through 3.5.0](premium/updating), including the Premium Helper update order. You can also jump to [finding reviews](reviews/), [previewing an import](reviews/import) or [filtering by photo](reviews/photos).
+
+## Browse the guide
 
 - [Installing the plugin](getting-started/install)
 - [Reviews](reviews)
@@ -12,6 +16,7 @@ This user guide provides documentation for the Ultimate Reviews plugin. It cover
 - [Premium Version](premium)
 - [In-Depth Reviews](custom-fields)
 - [WooCommerce Integration](woocommerce)
+- [Review Intelligence](review-intelligence/)
 - [Settings](settings)
 - [Styling](styling)
 - [Labelling and translation](labelling)

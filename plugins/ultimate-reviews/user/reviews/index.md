@@ -2,17 +2,26 @@
 layout: default
 slug: ultimate-reviews
 menu: user
-title: Reviews
+title: Find and Manage Reviews
 ---
-Go to the **Reviews** page in plugin admin area to find all of your Reviews.
+Open **Reviews > All Reviews** in WordPress. If [admin approval](approve) is enabled, start with **Approved Reviews** or **Awaiting Approval**.
 
-![Screenshot of the Reviews tab](/img/{{ page.slug }}/urp-reviews-tab.png)
+## Find reviews for an item
 
-Here you will see an overview of all your reviews, including the title, author, published date, number of views, which product it's for, the score and the post ID. If you have many reviews, the list may be broken up into multiple pages. 
+1. Enter part of the item's **current title** in **Find items by title**, or select a specific entry from **All reviewed items**. Use the ID in parentheses to distinguish items with the same title.
+2. For older reviews saved by name alone, use **Legacy name (unlinked)** instead. A partial name works. Clear that field before searching linked items again.
+3. Optionally choose a date or status and enter an **exact rating**. Click **Filter**.
+4. Open a review by its title. After editing, choose **Return to filtered reviews** to pick up where you left off.
 
-You can sort the reviews by title, date, number of views, product or score simply by clicking the column heading. You can also search for a review or filter the reviews using the date or product dropdown fields.
+![Reviews filtered by pottery and an exact score of 5, showing two matching class reviews](/img/{{ page.slug }}/urp-filter-reviews.png)
 
-To edit a review, just click on its title. To [create a new review](create), click the **Add New** button at the top.
+In this example, four reviews are published. The filter narrows the table to the two five-star reviews of the pottery class. The **Post ID** column identifies each review. Use the ID in the item selector when setting up a form or a display.
 
-Be sure to [add a submit review form](submit-review-form) to your site and to also [display the reviews](display-reviews) on your site.
+**WooCommerce Premium integration.** In the classic product editor, choose **View product reviews** in the **Ultimate Reviews** box to open the list for that product. You need permission to edit the product and view reviews.
+
+## Other tasks
+
+- [Create a review](create), [add a submission form](submit-review-form) or [display reviews](display-reviews).
+- [Let visitors find reviews with photos](photos) or [draft a reply](../review-intelligence/replies) with Premium.
+- [Import reviews](import) or [export published reviews](export) with Premium.
 

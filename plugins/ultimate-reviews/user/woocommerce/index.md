@@ -11,5 +11,7 @@ You have options to replace both the reviews tab (so the review display and subm
 For more info about setting this up, please see:
 
 - [Enable and integrate reviews with WooCommerce](enable)
+- [Preview and import WooCommerce reviews](../reviews/import)
+- [Generate titles for new imports](../review-intelligence/import-titles)
 - [Set up review reminders](reminders)
 - [Troubleshooting](faq)

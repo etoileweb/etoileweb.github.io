@@ -12,13 +12,21 @@ To use this shortcode on the page edit screen, just click the + button and add a
 
 ![Gif of adding the shortcode](/img/{{ page.slug }}/urp-add-submit-review-shortcode.gif)
 
+## Link the form to an item
+
+Use the same pair of attributes on the [review list](ultimate-reviews-shortcode). Replace 42 with the published post or page ID. Use `woocommerce_product` and the product ID for a WooCommerce product.
+
+`[submit-review entity_type="wordpress_post" entity_id="42"]`
+
+The link follows the item if its title changes. For name-based reviews, use `product_name` instead.
+
 ## Attributes
 
 The submit-review shortcode takes the following attributes:
 
-`redirect_page` The URL of the page to which you would like the user redirected after submitting the form.
+`redirect_page` The URL of a thank-you page on your site.
 
-`product_name` Specify the name of the product you want the review submission to be for. If not used, it will allow the user to specify/choose which product they are leaving the review.
+`product_name` Specify the name of the product you want the review submission to be for. Without a name or target, visitors can choose an item subject to your settings.
 
 `submit_review_toggle` Setting this to "Yes" will hide the form and display a link that, when clicked, will reveal the form.
 

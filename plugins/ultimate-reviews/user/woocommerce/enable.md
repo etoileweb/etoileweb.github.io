@@ -4,19 +4,31 @@ slug: ultimate-reviews
 menu: user
 title: Enable and Set Up WooCommerce Reviews 
 ---
-To enable the WooCommerce integration, go to the **WooCommerce** area of the **Settings** page in the plugin admin.
+Activate WooCommerce and [Ultimate Reviews Premium](../premium/activate). Go to **Reviews > Settings > WooCommerce**.
 
-![Screenshot of WooCommerce settings](/img/{{ page.slug }}/urp-woocommerce-1.png)
+![WooCommerce Settings with Replace WooCommerce Reviews at the top and product rating options below](/img/{{ page.slug }}/urp-store-settings.png)
 
-Enable the **Replace WooCommerce Reviews** option to make WooCommerce use the Ultimate Reviews system. This will replace the **Reviews** tab found on the product page with the reviews from our plugin. This will include both the display of any existing reviews for that product as well as the submit review form. 
+Enable **Replace WooCommerce Reviews** and save. Open a product page as a visitor and check the **Reviews** tab. You should see the Ultimate Reviews list and submission form for that product.
+
+If your store already has native reviews, [preview and import them](../reviews/import). Replacing the tab alone does not copy reviews. To generate titles for new imports, [save your AI title preference](../review-intelligence/import-titles) first.
 
 You can choose to display the submit review form above the reviews by enabling the **Submit Review on Top** option.
 
-The **Only Review WooCommerce Products** option is useful if you plan on using the submit review [block](../blocks-shortcodes/submit-review-block) or [shortcode](../blocks-shortcodes/submit-review-shortcode) elsewhere on your site. It makes it so that only WooCommerce products can be reviewed.
+To restrict a separate [submission form](../blocks-shortcodes/submit-review-block) to store products, set **Product Name Input Type** to **Dropdown** in **Reviews > Settings > Basic**. Then enable **Only Review WooCommerce Products** under WooCommerce.
 
-There are further options to choose which **WooCommerce Review Types** to show, to **Match WooCommerce Categories**, so the reviews get automatically assigned to the same category as the product, and to **Display Related Reviews** in the event that a specific product has no reviews or less than a specified number of reviews.
+- **WooCommerce Review Types** sets the order. Choose the default, most recent, top rated or most voted reviews. For votes, enable **Review Karma** in Premium settings.
+- **Match WooCommerce Categories** assigns the product's categories, overriding the reviewer's choice.
+- **Display Related Reviews** can fill a short list with reviews from products in the same categories. Set it to **0** to keep the list specific to this product.
 
-### Ratings and Stars
+## Find reviews for a product
+
+In **Products > All Products**, open the product in the classic editor. In the **Ultimate Reviews** box, choose **View product reviews**. The [filtered reviews list](../reviews/) uses the product ID, so another product with the same name stays separate.
+
+![Ultimate Reviews box in the WooCommerce product editor with the View product reviews button](/img/{{ page.slug }}/urp-product-shortcut.png)
+
+If an older review is missing, search **Legacy name (unlinked)** in the reviews list. [Edit the review](../reviews/create) to link it only after you have checked which product the customer meant.
+
+## Ratings and Stars
 
 If you enable the **Override Product Page Ratings** option, it will replace the overall rating/score on the product page with one calculated from the reviews in our plugin. This affects both the numerical score and the displayed star rating. 
 

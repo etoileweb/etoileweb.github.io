@@ -24,11 +24,11 @@ Yes, you can search for the **Display Reviews** block. Alternatively, you'll fin
 
 ## <a name="multiple-review-pages"></a>Can I have multiple reviews pages with different reviews on each?
 
-Yes. For this, you can the shortcode to include reviews for only one specific product or from only one specific category. So, you could, for example, assign all the reviews that you want to show on a specific page to a category and then use the shortcode to display only reviews from that category. For more info, see [here](blocks-shortcodes/ultimate-reviews-shortcode).
+Yes. Use a [Display Reviews block](blocks-shortcodes/display-reviews-block) on each page and select the item type and ID, or choose a category. Using the ID keeps two items with the same name separate. If you also collect reviews on that page, use the same target in the [Submit Review block](blocks-shortcodes/submit-review-block). See the [shortcode examples](blocks-shortcodes/ultimate-reviews-shortcode) if you use the classic editor.
 
 ## <a name="sort-order"></a>How do I sort the order of my reviews?
 
-The reviews can be sorted by title, submitted date, rating or karma. For more info, see [here](reviews/order).
+With Premium, reviews can be sorted by title, submitted date, rating or karma. For more info, see [here](reviews/order).
 
 ## <a name="custom-fields"></a>Can I add extra fields to my reviews/submit review form?
 

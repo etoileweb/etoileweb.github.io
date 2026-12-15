@@ -9,3 +9,5 @@ The premium version of Ultimate Reviews gives you full access to all the plugin 
 - [Benefits of Premium](benefits)
 - [How to Purchase](purchase)
 - [Activate Premium](activate)
+- [Update Ultimate Reviews and EWD Premium Helper](updating)
+- [Set up Review Intelligence](../review-intelligence/)

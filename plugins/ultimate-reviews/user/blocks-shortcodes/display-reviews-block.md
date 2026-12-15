@@ -4,19 +4,23 @@ slug: ultimate-reviews
 menu: user
 title: Display Reviews Block
 ---
-The name of the Gutenberg block is **Display Reviews**. It can be found in its own category/section called **Ultimate Reviews**. Alternatively, when you add a new block, you can just search for **review** or **Display Reviews** and add that block to the page.
+Use **Display Reviews** to show all public reviews or just those for one item. You can put the list on the same page as the [submission form](submit-review-block) or on a separate page.
 
-![Gif of adding the Display Reviews block](/img/{{ page.slug }}/urp-add-display-reviews-block.gif)
+## Choose the reviews
 
-You will see several options in the right sidebar:
+1. In the WordPress editor, add **Display Reviews**. Select the block and open its **Block** settings.
+2. Under **Review source**, choose the **Review target**. For example, choose the page for your weekend class to keep its reviews together if you rename the class.
+3. If the item is missing from the list, choose **Stable target type** and enter its **Stable target ID**. Use **WordPress post** for a published post or page, or **WooCommerce product** for a product. Use the item's ID, not the ID of an individual review.
 
-- **Number of Reviews**: Specify the number of reviews you would like to display.
-- **Product Name**: Specify the name of the product for which you want to show reviews. If left blank, it will show reviews for all products.
-- **Include Category**: Specify which categories you want to include. It will only display reviews from these categories. Takes a comma-separated list of category slugs. e.g.: *my-first-category,my-second-category*
-- **Exclude Category**: Specify which categories you want to exclude. It will display all reviews except those from these categories. Takes a comma-separated list of category slugs. e.g.: *my-first-category,my-second-category*
-- **Include Specific Review IDs**: Choose specific reviews to show. It will only display these reviews. Takes a comma-separated list of review IDs. e.g.: *123,223,323*
-- **Exclude Specific Review IDs**: Choose specific reviews to not show. It will display all reviews except these. Takes a comma-separated list of review ID. e.g.: *123,223,323*
+![Display Reviews settings showing the review target, its type and ID, and pagination controls](/img/{{ page.slug }}/urp-display-reviews.png)
 
-You can find the ID of a review by going to the Reviews page and clicking on a review. The ID will show in your browser’s address bar. (It’s the same way you would find the ID of a regular post in WordPress.)
+For a site-wide list, leave the target on the manual option and the legacy name blank. To show reviews collected under an older name, enter it in **Legacy product name**. Linking a new display does not convert old reviews. Check the results if multiple items share a name.
 
-![Gif of finding a review ID](/img/{{ page.slug }}/urp-find-review-id.gif)
+## Set the list size and order
+
+- **Reviews per page** controls the size of each page, up to 100. **Maximum reviews (legacy)** caps the entire list. A maximum of 20 and a page size of 5 give you up to four pages.
+- With Premium, use **Order by** and **Direction** to sort by date, title or score. Choose **Group by product** to group reviews and **Filtering controls** to show or hide visitor filters.
+- Under **Advanced filters**, include or exclude categories by slug or individual reviews by review ID. Separate multiple values with commas.
+- If [Review Intelligence](../review-intelligence/) is available, turn off **AI visitor summary** to exclude this display.
+
+Save the page and check it as a visitor. Try changing pages and clearing filters. See [reviews with photos](../reviews/photos) for the Premium photo filter.

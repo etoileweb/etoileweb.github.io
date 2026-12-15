@@ -4,9 +4,17 @@ slug: ultimate-reviews
 menu: user
 title: reviews-summary Shortcode
 ---
-The plugin comes with the following shortcode to display a summary of your reviews:
+With Premium, display the average score and rating count for matching reviews. This calculation works without an AI provider. For a written overview, see [visitor summaries](../review-intelligence/).
 
 `[reviews-summary]`
+
+## Show ratings for one item
+
+Use the same item type and ID as your [review list](ultimate-reviews-shortcode). For a class on page 4, use the following shortcode.
+
+`[reviews-summary entity_type="wordpress_post" entity_id="4" summary_type="full"]`
+
+For a WooCommerce product, use `entity_type="woocommerce_product"` with the product ID. For older reviews recorded by name, use `product_name` instead.
 
 ## Attributes
 

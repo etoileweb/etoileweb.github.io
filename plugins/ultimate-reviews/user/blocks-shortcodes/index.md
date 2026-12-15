@@ -2,9 +2,9 @@
 layout: default
 slug: ultimate-reviews
 menu: user
-title: Block and Shortcodes
+title: Blocks and Shortcodes
 ---
-The plugin comes with several different Gutenberg blocks and shortcodes to display your FAQs, FAQ search form and submit question form.
+Use **Submit Review** to collect feedback and **Display Reviews** to show it. To keep reviews for one item together, select the same target in both blocks. You can also use the same item type and ID in both shortcodes.
 
 - [Submit Review block](submit-review-block)
 - [Display Reviews block](display-reviews-block)

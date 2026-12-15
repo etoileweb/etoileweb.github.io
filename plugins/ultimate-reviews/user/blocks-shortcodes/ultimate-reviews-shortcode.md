@@ -12,17 +12,25 @@ To use this shortcode on the page edit screen, just click the + button and add a
 
 ![Gif of adding the shortcode](/img/{{ page.slug }}/urp-add-ultimate-reviews-shortcode.gif)
 
+## Link the list to an item
+
+Use the same pair of attributes on the [submission form](submit-review-shortcode). Replace 42 with the published post or page ID. Use `woocommerce_product` and the product ID for a WooCommerce product.
+
+`[ultimate-reviews entity_type="wordpress_post" entity_id="42" reviews_per_page="5"]`
+
+The link follows the item if its title changes. For name-based reviews, use `product_name` instead. To exclude this list from [Premium AI summaries](../review-intelligence/), add `ai_summary="no"`.
+
 ## Attributes
 
-The ultimate-reviews shortcode takes the following attributes:
+Free and Premium support item IDs, categories, individual review IDs and page size. The author and score filters, grouping and custom sort order require Premium.
 
 `post_count` The number of reviews to display. Don't use this attribute if you want to display them all.
 
-`product_name` Specify the name of the product for which you want to show reviews. If not used, it will show reviews for all products.
+`product_name` Specify the name of the product for which you want to show reviews. Omit the name and both item attributes for a list across products.
 
 `review_author` Specify which author's reviews you would like to show.
 
-`reviews_per_page` Specify how many reviews you would like to show per page.
+`reviews_per_page` Set the page size, up to 100. Use `post_count` to cap the total across all pages.
 
 `min_score` Specify the minimum score/rating of review to show.
 
@@ -42,10 +50,10 @@ The ultimate-reviews shortcode takes the following attributes:
 
 `exclude_ids` Choose specific reviews to not show. It will display all reviews except these. Takes a comma-separated list of review ID. e.g.: *123,223,323*
 
-`orderby` This attribute is used to specify the sort order of the reviews when the page loads. Available options are: *ewd_urp_views*, *ewd_urp_product*, *ewd_urp_score* or *ewd_urp_flagged*
+`orderby` With Premium, use `date`, `title` or `rating` to order reviews.
 
 `order` This attribute is used to set whether you want the sort order (for the option chosen using the **orderby** attribute) to be ascending or descending. Accepted values are: *ASC* or *DESC*
 
-Example:
+With Premium, show up to 20 reviews, five at a time, highest scores first.
 
-`[ultimate-reviews post_count="20" reviews_per_page="5" min_score="2" max_score="5" include_category="giraffes,elephants" exclude_category_ids="34,68" orderby="name" order="ASC" no_comments="yes"]`
+`[ultimate-reviews post_count="20" reviews_per_page="5" orderby="rating" order="DESC"]`

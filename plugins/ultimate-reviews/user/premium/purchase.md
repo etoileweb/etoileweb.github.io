@@ -4,29 +4,13 @@ slug: ultimate-reviews
 menu: user
 title: How to Purchase
 ---
-Purchasing and activating the premium version is easy and only takes a few minutes. You can reach the purchase page directly from the plugin dashboard by clicking the "Upgrade Now" button.
+Go to **Reviews > Dashboard** and choose **Upgrade Now**, or open the [Ultimate Reviews product page](https://www.etoilewebdesign.com/plugins/ultimate-reviews/).
 
-![Screenshot of Upgrade Now button](/img/{{ page.slug }}/urp-purchasing-1.png)
+![Get Premium panel with Upgrade Now above the trial option](/img/{{ page.slug }}/urp-try-premium.png)
 
-Alternatively, you can [visit our website](https://www.etoilewebdesign.com/) and click on the Ultimate Reviews plugin, or go directly to [https://www.etoilewebdesign.com/plugins/ultimate-reviews/](https://www.etoilewebdesign.com/plugins/ultimate-reviews/), and then click on **Purchase Now**.
+## License and support options
 
-## License Options
-
-There are three license options for this plugin. A single-site license, a five-site license and a ten-site license. All three give you the exact same access to the full premium version, including all features, and all three are lifetime licenses. The only difference is the number of product keys that you get.
-
-For developers or those that need to run the plugin on multiple sites, we offer the five- and ten-site licenses. You can see that these are heavily discounted when compared to the single-site license. Keep that in mind when making your decision. If you think that, at any point, you will need to activate the plugin on more than one site, it might make more sense to buy one of the multi-site licenses, to save money.
-
-## Support Subscription
-
-Six months of premium support are included with each plugin license purchase. If you would like access to support beyond the initial six months, then make sure you have the support subscription option checked when you purchase the plugin. 
-
-The subscription is billed at $22 every six months.
-
-If you do not require access to support beyond the included six months, then just make sure to have the support subscription option unchecked when you purchase and it will be just the one-time purchase for the lifetime license.
-
-It is clearly indicated in the cart whether or not you have currently selected the support subscription option.
-
-![Screenshot of subscription in cart](/img/{{ page.slug }}/urp-purchasing-2.png)
+Choose a license for the number of sites you need. Check the current price, included support period and any recurring **Support & Updates** charges at checkout. A valid lifetime license continues to give access to Premium features even when support coverage expires. You can [check these separately on the dashboard](activate).
 
 ## Receiving Your Product Key(s)
 

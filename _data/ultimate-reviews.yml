@@ -28,6 +28,9 @@ user:
     - title: Display Reviews
       page: user/reviews/display-reviews
 
+    - title: Filter Reviews by Photo
+      page: user/reviews/photos
+
     - title: Create/Edit a Review
       page: user/reviews/create
 
@@ -81,6 +84,9 @@ user:
     - title: Activate Premium
       page: user/premium/activate
 
+    - title: Update Ultimate Reviews
+      page: user/premium/updating
+
     - title: Free 7-Day Trial
       page: user/premium/trial      
 
@@ -106,6 +112,22 @@ user:
 
     - title: Troubleshooting
       page: user/woocommerce/faq
+
+  - title: Review Intelligence
+    page: user/review-intelligence
+    flags: review-intelligence
+    items:
+    - title: Setup and Visitor Summaries
+      page: user/review-intelligence
+
+    - title: Insights and Comparisons
+      page: user/review-intelligence/insights
+
+    - title: Draft a Reply
+      page: user/review-intelligence/replies
+
+    - title: WooCommerce Import Titles
+      page: user/review-intelligence/import-titles
 
   - title: Settings
     page: user/settings

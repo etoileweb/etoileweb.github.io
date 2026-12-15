@@ -4,11 +4,11 @@ slug: ultimate-reviews
 menu: user
 title: Order of Reviews
 ---
-You can set the order of your reviews by going to **Settings > Ordering**.
+With Premium, set the default order under **Reviews > Settings > Ordering**. To change one list, use the [Display Reviews block](../blocks-shortcodes/display-reviews-block).
 
 ![Screenshot of the Ultimate Reviews Ordering settings](/img/{{ page.slug }}/urp-ordering-settings.png)
 
-Yyou can choose to sort them by:
+Choose a sorting option.
 
 - Submitted Date
 - Review Karma

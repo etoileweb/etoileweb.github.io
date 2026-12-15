@@ -4,11 +4,15 @@ slug: ultimate-reviews
 menu: user
 title: Submit Review Block
 ---
-The name of the Gutenberg block is **Submit Review**. It can be found in its own category/section called **Ultimate Reviews**. Alternatively, when you add a new block, you can just search for **review** or **Submit Review** and add that block to the page.
+Use this block to collect reviews for a particular item or let visitors choose what they reviewed.
 
-![Gif of adding the Display Reviews block](/img/{{ page.slug }}/urp-add-submit-review-block.gif)
+1. Add **Submit Review** in the WordPress editor. Select the block and open **Block** settings.
+2. Under **Submission target**, choose the same **Review target** as your [Display Reviews block](display-reviews-block). The item stays linked by ID when its title changes.
+3. If the item is missing, select **Stable target type** and enter **Stable target ID**. For a published page or post choose **WordPress post**. For a WooCommerce product use its product ID.
+4. Optionally set **Redirect page** to a thank-you page on your site. Save the page.
 
-You will see two options in the right sidebar:
+![Submit Review sidebar with the selected class, stable target ID and redirect field](/img/{{ page.slug }}/urp-submit-review.png)
 
-- **Product Name**: Specify the name of the product you want the review submission to be for. If left blank, it will allow the user to specify/choose which product they are leaving the review.
-- **Redirect Page**: Specify the URL of the page you would like the user to be redirected to after they submit the form.
+For a name-based form, choose the manual option and enter **Legacy product name**. Leave it blank to let visitors enter or select a name, subject to your product restrictions.
+
+The editor preview cannot accept submissions. Open the published page, submit a test review and check [Reviews](../reviews/) for the expected item. If approval is enabled, [publish the draft](../reviews/approve) before checking the public list.

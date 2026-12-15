@@ -4,7 +4,7 @@ slug: ultimate-reviews
 menu: user
 title: Basic Settings
 ---
-The following options are available by going to **Settings > Basic**
+The following options are available by going to **Reviews > Settings > Basic**
 
 ### Custom CSS
 
@@ -24,7 +24,7 @@ What type of input should be used for review scores in the submit review form? A
 
 ### Review Image
 
-Should there be a field for the reviewer to upload an image of what they're reviewing?
+Enable this to let reviewers upload an image. Turning it off leaves saved images in place. Premium sites can let visitors [filter by photo](../reviews/photos) independently of this setting.
 
 ### Review Video
 
@@ -36,7 +36,7 @@ Should the reviewer be able to select a category for their review?
 
 ### Review Filtering
 
-Should visitors be able to filter reviews by product name, score or review author?
+Choose which filters to offer on Premium lists. Options include product name, score and review author. The [With photos checkbox](../reviews/photos) has a separate switch in Premium settings.
 
 ### Shortcode Builder
 
@@ -108,7 +108,7 @@ Should the review's categories be posted with the review?
 
 ### Reviews Per Page
 
-Set the maximum number of reviews that should be displayed at one time.
+Set the default page size. You can override it for an individual [Display Reviews block](../blocks-shortcodes/display-reviews-block) or with the `reviews_per_page` [shortcode attribute](../blocks-shortcodes/ultimate-reviews-shortcode).
 
 ### Pagination Location
 
