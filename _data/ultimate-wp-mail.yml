@@ -1,0 +1,64 @@
+title: Ultimate WP Mail
+base: plugins/ultimate-wp-mail
+
+docs:
+  - title: User Guide
+    page: user
+  - title: Developer Documentation
+    page: developer
+
+user:
+  - title: Getting Started
+    page: user
+
+  - title: Install and Set Up
+    page: user/install
+
+  - title: Upgrade to 1.6.0
+    page: user/upgrade
+
+  - title: Create and Send Email
+    page: user/email
+
+  - title: Lists and Unsubscribe
+    page: user/lists
+
+  - title: Block and Shortcode
+    page: user/interests
+
+  - title: Send Events
+    page: user/events
+
+  - title: WooCommerce
+    page: user/woocommerce
+
+  - title: Logs and Tracking
+    page: user/logging
+
+  - title: Diagnostics
+    page: user/diagnostics
+
+  - title: Ultimate SMS
+    page: user/sms
+
+  - title: WPForms SMS
+    page: user/wpforms
+
+  - title: FAQ and Support
+    page: user/faq
+
+developer:
+  - title: Developer Guide
+    page: developer
+
+  - title: Template Overrides
+    page: developer/#override-the-subscription-form
+
+  - title: Filters
+    page: developer/#filters
+
+  - title: SMS Handover
+    page: developer/#pending-sms-handover
+
+  - title: Upgrade to 1.6.0
+    page: user/upgrade

@@ -11,6 +11,9 @@ plugins:
   - title: Order Tracking
     page: order-tracking
 
+  - title: Ultimate WP Mail
+    page: ultimate-wp-mail
+
 themes:
   - title: Ultimate Showcase
     page: ultimate-showcase
