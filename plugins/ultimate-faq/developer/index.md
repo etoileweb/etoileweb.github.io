@@ -5,28 +5,44 @@ menu: developer
 plugin_title: Ultimate FAQ
 title: Ultimate FAQ Developer Documentation
 ---
-The developer documentation is for coders who want to learn how to modify or extend the plugin with the available template system<!--, filters and hooks-->.
-
-*If you're not a coder, you're probably looking for the [User Guide](../user).*
+For site setup, see the [User Guide](../user/). Test customizations on staging against the same plugin pair as production.
 
 ## Templates
 
-Starting with version 2.0.0 of {{ page.plugin_title }}, everything that displays on the front end of the plugin can be customized by creating your own template files (to modify and/or overwrite the existing templates files), which can be done as per the following: 
+Find the current template. For a standard FAQ answer, start with `wp-content/plugins/ultimate-faqs/ewd-ufaq-templates/faq-answer.php`. Some Premium templates, including ratings and submission forms, now ship in `ewd-premium-helper/templates/ufaq/ewd-ufaq-templates/`.
+1. Create `ewd-ufaq-templates` in the active child theme. Copy only the templates you need, keeping their filenames. The plugin checks the active theme and then the parent theme before the bundled templates.
+2. For example, to label an answer, add `<strong>Answer</strong>` inside the answer wrapper before the existing PHP output. Keep the current filtering, wrapper classes, attributes and hooks.
+3. Check the result in a list, in search and on a narrow screen. Compare overrides with both packages after updates. To diagnose a difference, temporarily remove the override on staging and retest.
 
-1. To get started, you should have FTP access to your server (in the screenshots below, we’re using FileZilla), so that you can download and upload files to your WordPress installation. Navigate to the templates folder for the plugin that you’re editing. For {{ page.plugin_title }}, you would click on **wp-content** > **plugins** > **ultimate-faqs** > **ewd-ufaq-templates**.
+An individual FAQ permalink uses the theme's single post layout. In a classic theme, use `single-ufaq.php` for a post-type-specific template. For a block theme, check the single template in the Site Editor.
 
-2. Next, find the template that you want to edit. In our case, we’re going to change the FAQ answer to add the label **Answer:** before each FAQ answer, so we’ll download the **faq-answer** template to our desktop.
+## Answer notifications
 
-    ![Screenshot of FileZilla FTP](/img/{{ page.slug }}/ufaq-developer-templates-1.png)
+Since 2.4.14, <code style="overflow-wrap:anywhere;max-width:100%;box-sizing:border-box">ewd_ufaq_user_question_answered_message_body</code> receives the HTML message followed by the FAQ object. In 2.8.0, the Helper's submission notification handler supplies `$faq->question` and `$faq->answer`. Register for two arguments to read them. Existing callbacks that accept only the message can keep doing so.
 
-3. Open up the file that you downloaded. You should see the HTML div that contains the structure, along with where the answer is being added. We’ll add in our label before the answer text, and then save that file.
+```php
+add_filter(
+    'ewd_ufaq_user_question_answered_message_body',
+    function ( $message, $faq ) {
+        if ( empty( $faq->question ) ) {
+            return $message;
+        }
 
-    ![Screenshot of modified template code](/img/{{ page.slug }}/ufaq-developer-templates-2.png)
+        return '<h2>' . esc_html( $faq->question ) . '</h2>' . $message;
+    },
+    10,
+    2
+);
+```
 
-4. Now we need to add that file to our server. Navigate to the child theme you’re using, or your active theme if you’re not using a child theme, and create a folder with the same name as the templates folder in the plugin, so **ewd-ufaq-templates** in our case.
+The example adds a heading to the existing message. It does not enable email delivery. Check **FAQs > Settings > Premium > Email Submitter on FAQ Answer** and test with a controlled mailbox.
 
-5. Upload the file you edited to that folder. The plugin will automatically use any templates with the same names found in your active theme’s folder. Once you’ve done that, you should see a label before each of your FAQs.
+## Free search
 
-    ![Screenshot of modified FAQ page output](/img/{{ page.slug }}/ufaq-developer-templates-3.png)
+For a page-load form, <code style="overflow-wrap:anywhere;max-width:100%;box-sizing:border-box">ewd_ufaq_basic_search_rendered</code> fires after a non-empty submitted search. Its arguments are the form identity, term, count on this page, display arguments and returned post IDs. The <code style="overflow-wrap:anywhere;max-width:100%;box-sizing:border-box">ewd_ufaq_basic_search_output</code> filter receives the HTML, identity, arguments, term and count. These hooks belong to the Free renderer. Test [Premium live search](../user/search/) separately. Avoid writing visitor search text into logs.
 
-That’s all it takes to edit or change any of the content displayed on the front end by {{ page.plugin_title }}!
+## Premium files after an upgrade
+
+The Helper supplies Premium display templates, scripts and styles, WooCommerce and WPForms integrations, and spreadsheet and PDF support. Check custom code for references to files formerly bundled with Ultimate FAQs. The Helper uses `assets/ufaq/` and `templates/ufaq/ewd-ufaq-templates/`. Avoid loading its internal classes or vendor libraries directly.
+
+Use the active theme for template overrides. Test with the Helper active and inactive. The Free search form must remain usable when live search is unavailable. See [updating both plugins](../user/getting-started/upgrade).

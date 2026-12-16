@@ -2,10 +2,11 @@
 layout: default
 slug: ultimate-faq
 menu: user
-title: Block and Shortcodes
+title: Blocks and Shortcodes
 ---
-The plugin comes with several different Gutenberg blocks and shortcodes to display your FAQs, FAQ search form and submit question form.
+Use a block in the WordPress editor or put a shortcode in a Shortcode block. Display, popular, recent and basic search work in Free. Visitor submissions, rating order and live search require [Premium](../premium/benefits).
 
+- [FAQ page patterns](patterns)
 - [Display FAQs block](display-faqs-block)
 - [Search FAQs block](search-faqs-block)
 - [Popular FAQs block](popular-faqs-block)

@@ -4,8 +4,9 @@ slug: ultimate-faq
 menu: user
 title: Export FAQs
 ---
-If you are using the premium version of the plugin, then you can export all of your FAQs to a spreadsheet or to a PDF file. To do this, just go to the **Export** page in the plugin admin.
+With **Premium**, open **FAQs > Export** and choose the download for your task.
 
-If you click the **Export to Spreadsheet** button, the file will be downloaded as a .CSV, which can be opened in any spreadsheet program.
+- **Export to Spreadsheet** downloads `faqs_export.csv`. It contains published FAQ IDs, questions, answers, category and tag names, dates, view counts and applicable custom fields. Open it as a UTF-8 CSV.
+- **Export to PDF** downloads `Ultimate-FAQ-Manual.pdf` for reading or printing. Check formatting and characters before sharing it.
 
-Clicking the **Export to PDF** button will generate a neatly laid out PDF file, which is handy for creating things like a knowledgebase or if you would like to print out a help document.
+Check the file for information you don't want to share. The export covers published entries. Keep a separate site backup for drafts, settings, uploads and other data. To reuse the CSV, read [Import FAQs](import) before keeping IDs or changing category columns.

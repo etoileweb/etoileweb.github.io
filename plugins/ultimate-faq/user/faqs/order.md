@@ -4,26 +4,22 @@ slug: ultimate-faq
 menu: user
 title: Order of FAQs
 ---
-To set the order of your FAQs, go to **Settings > Ordering**.
+Go to **FAQs > Settings > Ordering**. Free and Premium let you choose **Created Date**, **Title** or **Modified Date** under **FAQ Ordering**. Set the direction under **Sort FAQs Ordering**.
 
-![Screenshot of the Ultimate FAQ Ordering settings](/img/{{ page.slug }}/ufaq-ordering-settings.png)
+Turn on **Group FAQs by Category** to use **Sort Categories**. Choose **Name**, **FAQ Count** or **Slug** and set the direction. Save your changes.
 
-For your FAQs, you can choose to sort them by:
+## Set a manual order with Premium
 
-- Created Date
-- Title
-- Modified Date
+1. Choose **Selected Order (Premium option)** for **FAQ Ordering**, **Sort Categories**, or both. Save the settings.
+2. Open **FAQs > Ordering Table**. The plugin's top navigation calls this **FAQ Order**.
+3. Set **Records** to **FAQs** or **Categories**. Filter by title or category name. For questions you can also filter by FAQ category ID. Select **Apply filters**.
+4. Enter an **Order value** and select **Save** on that row. For example, use 10, 20 and 30 in ascending order. To put another entry between the first two, give it 15.
+5. Check a page that follows the site order. An explicit list in a block or an `orderby` shortcode attribute can change what appears there.
 
-And then you can choose whether to make your selection go in ascending or descending order.
+![FAQ Ordering Table with filters, editable order values and a Save button on each row](/img/{{ page.slug }}/ufaq-order-table.png)
 
-If you're grouping your FAQs by category, then you can choose to sort the categories by:
+## Drag a row or edit its value?
 
-- Name
-- FAQ Count
-- Slug
+Editing a number changes just that record. Smaller values come first in ascending order. Descending order reverses the direction. Ties use the record ID to decide the sequence.
 
-And then, for this as well, you can choose whether to make your selection go in ascending or descending order.
-
-If you are using the [premium version](../premium), then you have the option to choose **Selected Order** for the **FAQ Ordering** setting. This will add a new page in the plugin admin (called **FAQ Order**), on which you you will find a drag and drop table that you can use to choose the exact order you want for your FAQs.
-
-![Gif showing how to re-order FAQs](/img/{{ page.slug }}/ufaq-faq-order-table.gif)
+Dragging a row saves automatically. Dropping between consecutive numbers shifts occupied values up to the next gap, even outside the current filter or page. To move across pages or between tied values, enter a number instead. If another editor has changed the list, choose **Reload current values** before trying again.

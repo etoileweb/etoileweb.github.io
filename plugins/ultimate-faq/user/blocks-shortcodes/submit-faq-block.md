@@ -4,4 +4,10 @@ slug: ultimate-faq
 menu: user
 title: Submit FAQ Block
 ---
-If you are using the premium version, then you can add a form that lets people submit their own FAQ via our included Gutenberg block. The name of the block is **Submit FAQ**. It can be found in its own category/section called **Ultimate FAQ**. Alternatively, when you add a new block, you can just search for **faq** or **Submit FAQ** and add that block to the page.
+Use the **Submit FAQ** block with [Premium](../premium/activate) to collect questions from visitors.
+
+1. Under **FAQs > Settings > Premium**, decide whether to allow proposed answers and custom fields. File fields are excluded. Review the default category, CAPTCHA and notification options.
+2. Edit your page, insert **Submit FAQ** and save. For a page builder, use [submit-question](submit-question-shortcode).
+3. Test the form as a visitor. Review submissions in **FAQs > All FAQs**. Check the answer and remove any personal information before publishing.
+
+If the form disappears, check the Helper version and Premium access. Existing FAQ records remain in the library.

@@ -6,7 +6,7 @@ title: Tags
 ---
 In Ultimate FAQ, you can create tags, which you can then assign your FAQs to. This is helpful for grouping FAQs that share similar content. You can set the tag to display in each FAQ, which will then let your visitors click it and easily see all FAQs that have that same tag.
 
-If you go to the **Tags** page in the plugin admin, you'll see an overview of all your existing tags.
+If you go to the **FAQs > FAQ Tags** screen, you'll see an overview of all your existing tags.
 
 ![Screenshot showing Ultimate FAQ Tags tab](/img/{{ page.slug }}/ufaq-tags-tab.png)
 

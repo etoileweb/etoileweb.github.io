@@ -20,7 +20,7 @@ Yes. For this, we would recommend assigning your FAQs to different categories an
 
 ## <a name="sort-order"></a>How do I sort the order of my FAQs?
 
-The FAQs can be sorted by title, created date or modified date. The FAQ categories can be sorted by name, slug or count. If you are using the premium version, there is also a drag-and-drop table that can be used for precise ordering. For more info, see [here](faqs/order).
+Sort by title, creation date or modification date. Sort categories by name, slug or count. Premium also lets you drag rows or enter values in the [Ordering Table](faqs/order).
 
 ## <a name="translate"></a>Can I translate my FAQs?
 
@@ -32,17 +32,27 @@ Yes, the plugin uses a custom post type and taxonomies. As such, if you enable o
 
 For more info on translating the plugin, please see [here](labelling/translating).
 
+For translated search and the distinction between WPML license handling and search integrations, see [Search translated FAQs](search/multilingual).
+
 ## <a name="custom-fields"></a>Can I add extra fields to my FAQs?
 
 Yes, the premium version of the plugin includes the **Fields** feature, which lets you add custom fields to your FAQs. For more info, see [here](custom-fields).
 
 ## <a name="single-ufaq"></a>The individual FAQ page isn't displaying correctly
 
-For the FAQ single post pages, it would be your theme that controls the look and layout. Because the FAQs are a custom post type, the single post page for FAQ posts would, by default, make use of your theme's single.php template file. If you'd like to modify the single post page for FAQs, we'd suggest duplicating your single.php file and creating one specifically for our post type, as discussed [here](https://codex.wordpress.org/Post_Type_Templates). Our post type is called **ufaq**, so you'd want to call your template file **single-ufaq.php**.
+Your theme controls the individual FAQ page. Check its single post template. In a classic theme, use `single-ufaq.php` for FAQ posts. See the [developer guide](../developer/) for the difference between a theme template and an FAQ list override.
 
 ## <a name="trial"></a> Do you offer a free trial of the premium version?
 
 Yes, we do! For info on how to activate the free trial, please see [here](premium/trial).
+
+## Do I need Premium to search?
+
+Free includes a [page-load search form](search/add-to-page). Premium adds live results and suggestions.
+
+## What happens to my settings when Premium stops?
+
+Your FAQs, field values and settings remain stored. See [trial expiry](premium/trial) and [license troubleshooting](premium/activate) before recreating anything.
 
 ## <a name="support"></a> How do I contact support?
 

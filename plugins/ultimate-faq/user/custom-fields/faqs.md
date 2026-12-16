@@ -8,7 +8,7 @@ Custom fields can be used in several different ways in the plugin, including on 
 
 ## Assigning Custom Field Values to a FAQ
 
-To assign a custom field value to a specific FAQ, go to the **FAQ** page and click on that FAQ, to bring up the edit screen. Then you can scroll down to the **FAQ Details** section.
+To assign a custom field value to a specific FAQ, go to **FAQs > All FAQs** and click on that FAQ, to bring up the edit screen. Then you can scroll down to the **FAQ Details** section.
 
 ![Screenshot of the Custom Fields tab on FAQ edit screen](/img/{{ page.slug }}/ufaq-custom-fields-2.png)
 

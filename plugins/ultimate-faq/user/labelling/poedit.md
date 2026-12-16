@@ -4,7 +4,7 @@ slug: ultimate-faq
 menu: user
 title: Translating with Poedit
 ---
-This is small guide on how to use Poedit to translate our plugin. For more info on translating our plugin, please see [here](translating).
+This is a short guide on how to use Poedit to translate our plugin. For more info on translating our plugin, please see [here](translating).
 
 To create a translation of our plugins, you can use a program called [Poedit](https://poedit.net/). Using the default .pot file that we provide, it's quite simple to create a translation file in the language of your choice. You can do the following:
 

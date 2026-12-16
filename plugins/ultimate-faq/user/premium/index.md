@@ -4,8 +4,10 @@ slug: ultimate-faq
 menu: user
 title: Premium Version
 ---
-The premium version of Ultimate FAQ gives you full access to all the plugin features, including FAQ search, advanced layouts, drag and drop ordering, custom fields, WooCommerce integration, styling options and much more. For more info on the benefits of the premium version, how to buy it and how to activate it, please see the sections below.
+Ultimate FAQs provides the FAQ library, blocks and basic search. **EWD Premium Helper** supplies additional features when you have a valid license or active trial. Keep both plugins active for Premium.
 
-- [Benefits of Premium](benefits)
-- [How to Purchase](purchase)
-- [Activate Premium](activate)
+- [Compare Free and Premium](benefits)
+- [How to purchase](purchase)
+- [Install the Helper and activate Premium](activate)
+- [Try Premium for seven days](trial)
+- [Update an existing installation](../getting-started/upgrade)

@@ -20,6 +20,8 @@ This shortcode takes the following attributes:
 
 `submit_text` Lets you change the text of the submit button.
 
-Example:
+For example, change the confirmation message and button text.
 
-`[submit-question success_message="Thank you for submitting your suggested FAQ!" submit_faq_form_title="Submit a Question" submit_faq_instructions="Have an FAQ that you would like to see on our site? Please submit it here." submit_text="Submit"]`
+`[submit-question success_message="Thank you for submitting your suggested FAQ!" submit_text="Submit"]`
+
+Review [submission settings and moderation](submit-faq-block) before making the form public.

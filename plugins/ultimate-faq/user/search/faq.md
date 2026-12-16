@@ -4,12 +4,18 @@ slug: ultimate-faq
 menu: user
 title: Frequently Asked Questions for the FAQ Search Feature
 ---
-## On the search page, can I show all my FAQs on page load?
+## Can visitors browse before searching?
 
-Yes, definitely. If you're using the Gutenberg block, just make sure to set the **Show all FAQs on Page Load** option to **Yes**. For more info on this, please see [here](../blocks-shortcodes/search-faqs-block). If you're using the shortcode, then you can add the `show_on_load="Yes"` attribute. More info about this can be found [here](../blocks-shortcodes/ultimate-faq-search-shortcode).
+Yes. Set **Show all FAQs on Page Load?** to **Yes** or use `[ultimate-faq-search show_on_load="yes"]`. Category filters and result limits still apply. Remove any duplicate Display FAQs block.
 
-## Is there an auto-complete option for the search bar?
+## Why does search reload the page?
 
-Yes, there is. To enable it, go to **Settings > Premium** and toggle on the **FAQ Auto Complete Titles** option.
+This is the normal Free search. For live results check [Premium access](../premium/activate), then reload the page. Check that your theme loads the plugin scripts. If only suggestions are missing, enable **FAQ Auto Complete Titles** and type at least three characters.
 
-For help and support, please see [here](../support).
+## Why do I see a request to reload?
+
+Premium search uses page information valid for one hour. Reload the page. If the message persists, purge the page cache and check that it serves a fresh version in the correct language. Exclude the search page from long-lived caching if necessary.
+
+## Why are answers missing?
+
+Check the FAQ is published and publicly readable without a password. Try the plain `[ultimate-faq-search]` shortcode on a separate page. If it works, check category restrictions, result limits and [language settings](multilingual). A search form searches FAQs, not the rest of the site.

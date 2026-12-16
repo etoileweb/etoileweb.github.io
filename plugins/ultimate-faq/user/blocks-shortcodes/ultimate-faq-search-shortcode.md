@@ -4,30 +4,27 @@ slug: ultimate-faq
 menu: user
 title: ultimate-faq-search Shortcode
 ---
-If you're using the premium version of the plugin, then you can use the following shortcode to create an FAQ search page:
+Enter `[ultimate-faq-search]` in a Shortcode block to search public FAQs. Free submits a page-load search. Premium adds live search and optional [title suggestions](../search/add-to-page).
 
-`[ultimate-faq-search]`
+## Examples
+
+Show the Delivery FAQs before visitors type and limit searches to that category.
+
+`[ultimate-faq-search include_category="delivery" show_on_load="yes"]`
+
+Start with a search field only and limit the results to five.
+
+`[ultimate-faq-search post_count="5"]`
 
 ## Attributes
 
-This shortcode takes the following attributes:
+- `show_on_load` — Use `"yes"` to show FAQs immediately. Omit the attribute to start with the form alone. A value of `"no"` can still display results because the value is non-empty.
+- `include_category` and `exclude_category` — Use comma-separated category slugs. For numeric IDs, use `include_category_ids` and `exclude_category_ids`.
+- `include_tag` — Restrict the search to tag slugs.
+- `post_count` — Limit the total number of matches. Free displays up to 20 per page.
+- `search_id` — Give each Free form a distinct name such as `"delivery"` or `"returns"` when placing several on one page.
+- `empty_message` — Supply a message when there are no FAQs to show initially.
+- `orderby` and `order` — Set a list order, for example `orderby="title" order="ASC"`. A search can use relevance instead of a stored ranking.
+- `display_all_answers` and `no_comments` — Use `"yes"` to expand answers or hide comments respectively. Turn off accordion mode if you want multiple answers open.
 
-`show_on_load` Settings this to "Yes" will make it so that your FAQs display on page load. Otherwise only the search field will display.
-
-`post_count` The number of FAQs to display. Don't use this attribute if you want to display them all.
-
-`include_category` Specify which categories you want to include. It will only display FAQs from these categories. Takes a comma-separated list of category slugs. e.g.: *my-first-category,my-second-category*
-
-`exclude_category` Specify which categories you want to exclude. It will display all FAQs except those from these categories. Takes a comma-separated list of category slugs. e.g.: *my-first-category,my-second-category*
-
-`display_all_answers` Settings this to "yes" will make it so that, if you are using the FAQ Toggle feature, all FAQs start toggled open. *Please note that this cannot be used with the FAQ Accordion feature as that is designed to display only FAQ at a time.*
-
-`orderby` This attribute is used to specify the sort order of the FAQs when the page loads. Available options are: *title*, *date*, *popular* or *rating*
-
-`order` This attribute is used to set whether you want the sort order (for the option chosen using the **orderby** attribute) to be ascending or descending. Accepted values are: *ASC* or *DESC*
-
-`no_comments` Setting this to "yes" will disable comments for the FAQs.
-
-Example:
-
-`[ultimate-faq-search show_on_load="Yes" include_category="giraffes,elephants" exclude_category="dogs,cats" orderby="name" order="ASC" no_comments="yes"]`
+Replace example slugs with the ones under **FAQs > FAQ Categories**. If a form shows stale results, see [search troubleshooting](../search/faq).

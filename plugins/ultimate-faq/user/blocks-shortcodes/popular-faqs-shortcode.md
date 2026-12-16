@@ -15,3 +15,5 @@ This shortcode takes the following attributes:
 `post_count` The number of FAQs to display.
 
 `no_comments` Setting this to "yes" will disable comments for the FAQs.
+
+The default is five. To show three questions, use `[popular-faqs post_count="3"]`.

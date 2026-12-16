@@ -4,7 +4,7 @@ slug: ultimate-faq
 menu: user
 title: Premium Settings
 ---
-The following options are available by going to **Settings > Premium**
+Open **FAQs > Settings > Premium** with [Premium access](../premium/activate). Save your changes, then test on a page that uses the feature.
 
 ### FAQ Display Style
 
@@ -24,7 +24,7 @@ How should FAQs be displayed when their titles are clicked?
 
 ### FAQs Per Page
 
-How many FAQs should be displayed on each page? (Leave blank to display all FAQs.)
+Set a page size, or leave blank for all FAQs. With grouping enabled, the limit applies per category per page.
 
 ### FAQ Page Type
 
@@ -44,7 +44,15 @@ Should canonical redirects be disabled for the front page of your site? Only nec
 
 ### FAQ Auto Complete Titles
 
-Should the FAQ titles auto complete when using the FAQ search shortcode or block?
+Suggest question titles as visitors type. See [search setup](../search/add-to-page) and [translated search](../search/multilingual).
+
+### Highlight Search Term
+
+Emphasize matching text in live search results.
+
+### Save Search Terms
+
+Review this search log separately from [Governed Analytics](../faqs/analytics). Clearing governed analytics also removes legacy search logs.
 
 ### FAQ Slug Base
 
@@ -56,11 +64,11 @@ Should social sharing icons be added to each FAQ? If so, select which you want.
 
 ### WooCommerce
 
-Info about the WooCommerce integaration can be found [here](../woocommerce).
+Info about the WooCommerce integration can be found [here](../woocommerce).
 
 ### WP Forms
 
-Info about the WPForms integaration can be found [here](../wpforms).
+Info about the WPForms integration can be found [here](../wpforms).
 
 ### Allow Proposed Answer
 
@@ -88,4 +96,20 @@ You can use the [Ultimate WP Mail](https://wordpress.org/plugins/ultimate-wp-mai
 
 ### FAQ Elements Order
 
-Info about FAQ ordering can be found [here](../faqs/order).
+Drag elements to change their position **inside each answer**. To reorder questions or categories, use [Ordering](../faqs/order).
+
+### Email Submitter on FAQ Answer
+
+Choose when to notify the submitter, for example on the first answer. Check the recipient and test delivery before using the form.
+
+### Governed Analytics
+
+[Enable local analytics](../faqs/analytics) and choose how long to retain search and interaction data.
+
+### Content Gap AI Drafts
+
+[Select sources and configure draft generation](../faqs/content-gaps). Automatic generation is off by default.
+
+### Category Tabs
+
+If you group FAQs by category, use tabs to switch between topics. Check **FAQ Category Toggle** and **FAQ Category Accordion** in Basic settings and turn off **Nested FAQ Categories** under Ordering if the option is unavailable.

@@ -4,18 +4,14 @@ slug: ultimate-faq
 menu: user
 title: Add FAQ Search to a Page
 ---
-To add the FAQ search form to a page, you can use either the included Gutenberg block or shortcode.
+1. Edit the page where visitors need help. Insert a [Search FAQs block](../blocks-shortcodes/search-faqs-block) or put `[ultimate-faq-search]` in a Shortcode block.
+2. Decide whether to show questions before the first search. For an index with introductory text and answers already visible, insert the [Searchable FAQ index pattern](../blocks-shortcodes/patterns) instead.
+3. Save the page. Visit it while signed out and search for part of a published question. Try a phrase with no matches too.
 
-For the Gutenberg block, on the page edit screen, just click the + button to add a new block and add the **Search FAQs** block to the page. You will see options in the right sidebar that let you show all FAQs on page load and to include or exclude certain categories.
+In **Free**, select **Search** or press Enter. The page reloads with matching public FAQs. Visitors can use Previous and Next for longer lists of up to 20 results per page. The search text appears in the URL, so avoid entering personal information.
 
-![Gif of adding the Search FAQs block](/img/{{ page.slug }}/ufaq-add-search-block.gif)
+![Free search results for track with an expanded order tracking answer](/img/{{ page.slug }}/ufaq-free-search.png)
 
-[More information about the block](../blocks-shortcodes/search-faqs-block).
+With **Premium**, results can update without a page reload. Under **FAQs > Settings > Premium**, turn on **FAQ Auto Complete Titles** to suggest titles after three characters or **Highlight Search Term** to emphasize matches. Save and test again.
 
-You can also add the search form to your page using the following shortcode:
-
-`[ultimate-faq-search]`
-
-To use this shortcode on the page edit screen, just click the + button and add a new shortcode block to the page. Then write or paste in the above shortcode.
-
-You can view more information and all the available shortcode attributes [here](../blocks-shortcodes/ultimate-faq-search-shortcode).
+For a search limited to a single topic, see the [shortcode examples](../blocks-shortcodes/ultimate-faq-search-shortcode).

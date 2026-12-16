@@ -13,3 +13,4 @@ For more info on custom fields, please see the following sections:
 
 - [Creating and editing custom fields](create)
 - [Assigning a custom field value to an FAQ](faqs)
+- [Showing an FAQ with its fields using a shortcode](shortcodes)

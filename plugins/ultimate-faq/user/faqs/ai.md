@@ -4,16 +4,20 @@ slug: ultimate-faq
 menu: user
 title: Create FAQs using AI
 ---
-You can create FAQs using AI (via our Open AI integration). To do this, go to the **FAQs** screen in the plugin admin. There, at the top, beside the **Add New** button, you will see an **AI Assist** button. Click this to open the modal where you will be able to generate new FAQs.
+**AI Assist** turns existing public posts or pages into suggested questions and answers. Use it when you already have a delivery policy or instructions you want to summarize. For unanswered searches, see [Content Gaps](content-gaps).
 
-![Gif of generating FAQs using AI](/img/{{ page.slug }}/ufaq-ai.gif)
+## Generate suggestions from a page
 
-Here there are three fields you need to configure:
+1. As an administrator, open **FAQs > All FAQs > AI Assist**.
+2. Choose **Number of FAQs** and the source under **Page Content to Condense**. Free allows one FAQ from one source per request. Premium allows up to 20 FAQs and 20 sources per request.
+3. To assign a topic, set **Sort into Categories** to **Yes** and choose the category.
+4. Review the source text. If you agree to send it to the services below, tick the confirmation box and select **Create**.
+5. Check each suggestion against your source. Correct inaccuracies, remove unsuitable content and choose **Publish** only when the FAQs are ready for visitors.
 
-- **Number of FAQs**: Use this to choose the number of FAQs you want the plugin to automatically generate using AI. *The free version is limited to one FAQ. With the premium version, you can create up to 20 at a time.*
-- **Page Content to Condense**: Choose which posts and/or pages you want to pull content from to generate the FAQs. *In the free version, you can only choose one page or post. With the premium version, you can select as many as you want (Control-click on PC or Command-click on Mac to select multiple).*
-- **Sort into Categories**: Set this to **Yes** if you want the plugin to automatically assign the AI-generated FAQs into categories.
+![Premium AI Assist with a selected source page, category choice and unchecked transfer confirmation](/img/{{ page.slug }}/ufaq-ai-assist.png)
 
-When you are ready, click the **Create** button. The generation process may take a few minutes. When it is complete, it will display all of the generated FAQs, so you can review them and modify them if need be. When you are satisfied with the output, you can click the **Publish** button to instantly publish the FAQs.
+## Where your text goes
 
-***Privacy note**: The plugin sends the selected post or page content to our server, which is forwarded to Open AI when using the AI FAQ generation feature. No other data is sent to external sources.*
+On confirmation, Étoile Web Design receives the selected public content and relays it to OpenAI. Only use text you can share. Draft, private, scheduled, pending and password-protected sources are unavailable. If a request fails, check that the source contains public text and that the site can reach the service.
+
+This tool uses the Étoile relay. The provider you choose in WordPress **Settings > Connectors** applies to [content gap drafts](content-gaps). Check applicable service terms and usage costs before requesting generation.

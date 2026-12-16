@@ -4,7 +4,7 @@ slug: ultimate-faq
 menu: user
 title: top-rated-faqs Shortcode
 ---
-The plugin comes with the following shortcode to display the top-rated FAQs (which is the FAQs that have received the most up-votes):
+For rating order, enable **FAQ Ratings** in [Premium settings](../settings/premium). Use this shortcode after visitors have rated your questions. For a list based on views, use [popular-faqs](popular-faqs-shortcode).
 
 `[top-rated-faqs]`
 

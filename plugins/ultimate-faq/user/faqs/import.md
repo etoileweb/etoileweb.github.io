@@ -4,10 +4,26 @@ slug: ultimate-faq
 menu: user
 title: Import FAQs
 ---
-If you are using the premium version, then you can bulk import FAQs into the plugin from a spreadsheet. To do this, just go to the **Import** page in the plugin admin. Click the **Browse** button and locate the file on your device, and then click the **Import FAQs** button. After import, the FAQs will now be displayed in the table on the **FAQs** page where you can further modify them if necessary.
+**Premium** imports a CSV, XLS or XLSX spreadsheet into the FAQ library. **Imported FAQs are published.** You need access to plugin settings and permission to edit and publish FAQs. Back up the site and test a small file on staging before importing a full library.
 
-We recommend always importing your spreadsheet as an **XLS** or **XLSX** file type. The formatting of a CSV file can be dependent on the program that was used to initially import it, modify it, and then render/export it. This can sometimes contribute to parsing errors when you try to import it into our plugin. The format of XLS files is uniform across the board, which reduces the chance that you will encounter any formatting errors when importing your spreadsheet into our plugin.
+## Prepare the file
 
-Also, please note that the **Post Date** column found in the FAQ export is a read-only column that is included for informational purposes. It cannot be included in the import. So, if you are using a spreadsheet that you exported from the plugin as your template, please remove the Post Date column before importing it back into the plugin.
+Download the [example spreadsheet](/files/spreadsheet-templates/ufaq.xlsx) or start with an [export](export). Put the headers in the first row. Include **Question** and **Answer** exactly once each. Use plain values and one FAQ per row.
 
-You can download an example spreadsheet for reference [here](/files/spreadsheet-templates/ufaq.xlsx). 
+For example, put *Can I collect a gift?* under **Question**, *Bring the order confirmation.* under **Answer**, *Pickup* under **Categories** and *Gifts* under **Tags**.
+
+## Optional columns
+
+- **ID** — Leave blank for a new FAQ. An existing FAQ ID updates that entry if you can edit it. Remove IDs when moving between sites. An unrelated or inaccessible ID can cause a row to be skipped.
+- **Categories** and **Tags** — Create terms in WordPress first. Use comma-separated names within a cell. On updates the assignments are replaced. Missing columns, blanks or unmatched names can clear previous assignments.
+- **Post Date** — Optional. A valid date such as `2026-10-10` can set the post date. Omit the column if you don't intend to supply dates. The exported view count is informational.
+- **Custom fields** — Match the field name in the header. Separate checkbox values with commas.
+
+Use at most 10 MiB per file, 10,000 data rows, 100 columns and 65,535 characters per cell. Your server may impose a smaller upload limit.
+
+## Run and check the import
+
+1. Open **FAQs > Import**, choose your spreadsheet and select **Import FAQs**.
+2. Check the imported, skipped and failed counts. If the file is rejected, check the headings, size and actual file format. Save a fresh copy from your spreadsheet program instead of renaming the extension.
+3. Inspect the entries under **FAQs > All FAQs**. Check dates, categories and [manual order](order). Imported records receive an order value of 9999.
+4. Correct only missing or failed rows before retrying. Repeating rows without IDs can create duplicates.

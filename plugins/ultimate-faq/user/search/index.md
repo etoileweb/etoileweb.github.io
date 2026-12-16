@@ -4,7 +4,10 @@ slug: ultimate-faq
 menu: user
 title: FAQ Search 
 ---
-If you are using the premium version of the plugin, then you can add an FAQ search form to your site. This section includes:
+Add a search form to let visitors find answers in published FAQs. **Free** submits the search and reloads the page. **Premium** adds live results, optional highlighting and suggestions, and [multilingual search](multilingual).
 
-- [Adding the search form to a page](add-to-page)
-- [Frequently Asked Questions](faq)
+- [Add search to a page](add-to-page)
+- [Search FAQs block](../blocks-shortcodes/search-faqs-block)
+- [Search shortcode and filters](../blocks-shortcodes/ultimate-faq-search-shortcode)
+- [Troubleshoot search](faq)
+- [Review unanswered searches with Premium analytics](../faqs/analytics)

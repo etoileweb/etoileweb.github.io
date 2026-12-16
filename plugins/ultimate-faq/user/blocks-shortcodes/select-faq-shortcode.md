@@ -14,7 +14,7 @@ Where “X” is the ID of the FAQ post. You can find the ID by going to the **F
 
 ## Attributes
 
-This shortcode takes the following attribute:
+Choose one identifier. For example, `[select-faq faq_id="10"]` displays the FAQ with Post ID 10. Substitute the ID shown in **FAQs > All FAQs**.
 
 `faq_id` Specify the ID of the FAQ you would like to show.
 

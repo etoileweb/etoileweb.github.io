@@ -4,15 +4,13 @@ slug: ultimate-faq
 menu: user
 title: WooCommerce Integration 
 ---
-The premium version of the Ultimate FAQ plugin comes with the ability to add FAQs to WooCommerce products. Our plugin adds a new tab to your WooCommerce product page, which lists all the applicable FAQs. To enable this, just go to **Settings > Premium** and toggle on the **WooCommerce FAQs** option. 
+Use **Premium** to show answers on WooCommerce product pages. These instructions were checked with WooCommerce 11.3.1. Install and activate WooCommerce and [EWD Premium Helper](../premium/activate) alongside Ultimate FAQs.
 
-![Screenshot of WooCommerce settings](/img/{{ page.slug }}/ufaq-woocommerce-1.png)
+1. Go to **FAQs > Settings > Premium > WooCommerce**.
+2. Enable **WooCommerce FAQs**.
+3. Set **WooCommerce FAQs Location** to **Tabs**, before or after **Add to Cart**, **After Product Summary** or **After Product**. Save the settings.
+4. [Assign at least one FAQ](add) and check the [saved product preview](preview). Visit the product while signed out to verify placement.
 
-The **Use WooCommerce Product Object** option makes it so that the FAQ tab is set up using the WooCommerce product object, as in the WC documentation, instead of just using the ID of the page.
+![WooCommerce FAQs enabled with Tabs selected as the product page location](/img/{{ page.slug }}/ufaq-woo-settings.png)
 
-For more, please see:
-
-- [Add FAQs to Products](add)
-- [Troubleshooting](faq)
-
-
+Your product template must display the chosen WooCommerce location. If nothing appears, see [troubleshooting](faq).

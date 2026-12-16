@@ -5,9 +5,9 @@ menu: user
 plugin_title: Ultimate FAQ
 title: Styling Options
 ---
-The premium version of this plugin comes with many styling options, which can be accessed by navigating to **Settings > Styling**.
+With [Premium](../premium/activate), open **FAQs > Settings > Styling**. Save your changes and check a public page using the layout you selected. Free also supports [custom CSS](css).
 
-For info on adding/using custom CSS, please see [here](css).
+If a layout changes after updating, check [both plugin versions](../getting-started/upgrade) and clear the page cache before editing your styles.
 
 ## TOGGLE SYMBOL
 

@@ -4,7 +4,11 @@ slug: ultimate-faq
 menu: user
 title: Basic Settings
 ---
-The following options are available by going to **Settings > Basic**
+Open **FAQs > Settings > Basic**. These controls are available in Free and Premium.
+
+### FAQs Page
+
+Select a page to show the FAQ list automatically. Leave this unset if you [place a block or shortcode](../faqs/add-faqs-to-page) on that same page.
 
 ### Custom CSS
 
@@ -32,7 +36,7 @@ Should the permalink link to the main FAQ page (with the selected FAQ open) or t
 
 ### Set Access Role
 
-Who should have access to the "Ultimate FAQ" admin menu? (Roles of contributor or higher will still be able to see the FAQs/Categories/Tags menus, but will not be able to edit the items [similar to how it works for the default post types in WordPress]).
+Choose who can manage plugin settings. WordPress permissions still govern whether an editor can publish, assign categories or trash an FAQ.
 
 ### Disable FAQ Toggle
 
@@ -46,6 +50,10 @@ Should the FAQs accordion? (Only one FAQ is open at a time. For this to work, th
 
 Should the FAQ categories toggle open and closed when they are clicked. (Only applicable if "Group FAQs by Category" is enabled in the "Ordering" settings)?
 
+### FAQ Category Accordion
+
+With category toggles enabled, open one category at a time. Turn this off to use [nested categories](../faqs/categories).
+
 ### FAQ Expand/Collapse All
 
 Should there be a control to open and close all FAQs simultaneously?
@@ -58,7 +66,7 @@ Should the categories for each FAQ be hidden?
 
 Should the tags for each FAQ be hidden?
 
-### Display All AnswersDisplay All Answers
+### Display All Answers
 
 Should all answers be displayed when the page loads? (Will not apply if "FAQ Accordion" is enabled.)
 

@@ -4,8 +4,6 @@ slug: ultimate-faq
 menu: user
 title: Support 
 ---
-We've tried to make this documentation as thorough and accessible as possible. 
+Start with the [frequently asked questions](../faq). For missing features after an update, check the [plugin versions](../getting-started/upgrade) and [license status](../premium/activate). For problems with a single feature, see [search troubleshooting](../search/faq) or [product FAQ help](../woocommerce/faq).
 
-In addition to this documentation, we have a whole [series of video tutorials](youtube) on our YouTube channel.
-
-If you are not able to find the answer to a question or issue in the the documentation or tutorial videos, then you can [contact our support team](contact) for assistance.
+You can also [watch the tutorials](youtube) or [contact support](contact).

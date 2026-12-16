@@ -4,31 +4,12 @@ slug: ultimate-faq
 menu: user
 title: Walk-Through
 ---
-When you first activate the plugin, it will automatically run a walk-through that will help you create your first FAQs, add them to a page and set a few key options.
+On a new installation with no FAQs, the **Create your first FAQ page** screen helps you start in the WordPress block editor. Choose **Open the page editor**. If you already have a page configured, it opens that page. Otherwise you start a new page with the Display FAQs block in place.
 
-![Screenshot of Ultimate FAQ walk-through](/img/{{ page.slug }}/ufaq-walkthrough.png)
+![Create your first FAQ page with Open the page editor and Skip to settings actions](/img/{{ page.slug }}/ufaq-first-page.png)
 
-The walk-through consists of four steps.
+1. Give a new page a title and **save it as a draft**. Wait for the save to finish.
+2. Select [Display FAQs](../blocks-shortcodes/display-faqs-block). Use an existing question or enter a new one. **Create FAQ publishes the question immediately**, even while the page is a draft.
+3. Preview the list, then save or publish the page. Edit shared questions later under **FAQs > All FAQs**.
 
-1. **Create Categories**: This lets you create one or more categories, which you can then assign your FAQs to. 
-
-2. **Questions & Answers**: Here is where you create your FAQs. You can enter a question and answer, and assign each FAQ to a category. You can create as many FAQs as you want during the walk-through.
-
-3. **Add an FAQ Page**: This will create a new page on your WordPress site and place your FAQs on it.
-
-4. **Set Key Options**: Here you can configure a few of the main options in the plugin, such as whether or not to use the FAQ accordion and toggle features, whether or not to group FAQs by category, and how you want to order the FAQs.
-
-If you'd like, you can re-run the walk-through at any time by going to the following URL in your WordPress admin:
-
-`admin.php?page=ewd-ufaq-getting-started`
-
-So, if, for example, your site domain is:
-
-`https://www.my-site.com/`
-
-Then, to restart the walk-through, you would go to: 
-
-`https://www.my-site.com/admin.php?page=ewd-ufaq-getting-started`
-
-You're now ready to learn more about [FAQs](../faqs) and the available [blocks and shortcodes](../blocks-shortcodes).
-
+Choose **Skip to settings** if you want to configure the plugin first. If the welcome screen doesn't open, visit `/wp-admin/index.php?page=ewd-ufaq-getting-started` on your site as an administrator or [add FAQs to an existing page](../faqs/add-faqs-to-page).

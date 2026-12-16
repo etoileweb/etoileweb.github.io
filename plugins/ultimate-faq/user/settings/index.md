@@ -5,7 +5,7 @@ menu: user
 plugin_title: Ultimate FAQ
 title: Settings
 ---
-The {{ page.plugin_title }} comes with many options to help you customize the plugin to your needs and offer the best possible experience to your users. The settings panel is broken down into the following sections:
+Open **FAQs > Settings**. Basic and standard ordering options work in Free. For the other sections, check [Premium access](../premium/activate).
 
 - [Basic](basic)
 - [Ordering](../faqs/order)
@@ -13,3 +13,5 @@ The {{ page.plugin_title }} comes with many options to help you customize the pl
 - [Fields](../custom-fields)
 - [Labelling](../labelling)
 - [Styling](../styling)
+
+Use [Premium settings](premium) to configure [analytics](../faqs/analytics), [AI drafts](../faqs/content-gaps), [WooCommerce](../woocommerce/) and [WPForms](../wpforms/).

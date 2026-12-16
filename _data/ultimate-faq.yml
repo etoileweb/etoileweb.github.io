@@ -18,6 +18,9 @@ user:
     - title: Walk-Through
       page: user/getting-started/setup
 
+    - title: Updating Ultimate FAQs
+      page: user/getting-started/upgrade
+
   - title: FAQs
     page: user/faqs
     flags: faqs
@@ -27,6 +30,12 @@ user:
 
     - title: Create FAQs using AI
       page: user/faqs/ai
+
+    - title: FAQ Analytics and Privacy
+      page: user/faqs/analytics
+
+    - title: Content Gaps and AI Drafts
+      page: user/faqs/content-gaps
 
     - title: Add FAQs to a Page
       page: user/faqs/add-faqs-to-page
@@ -52,6 +61,9 @@ user:
     items:
     - title: Display FAQs Block
       page: user/blocks-shortcodes/display-faqs-block
+
+    - title: FAQ Page Patterns
+      page: user/blocks-shortcodes/patterns
 
     - title: Search FAQs Block
       page: user/blocks-shortcodes/search-faqs-block
@@ -80,7 +92,7 @@ user:
     - title: recent-faqs Shortcode
       page: user/blocks-shortcodes/recent-faqs-shortcode
 
-    - title: top-rated-faq Shortcode
+    - title: top-rated-faqs Shortcode
       page: user/blocks-shortcodes/top-rated-faqs-shortcode
 
     - title: submit-question Shortcode
@@ -109,6 +121,9 @@ user:
     - title: Add Search to a Page
       page: user/search/add-to-page
 
+    - title: Search Translated FAQs
+      page: user/search/multilingual
+
     - title: FAQ
       page: user/search/faq
 
@@ -122,6 +137,9 @@ user:
     - title: Use with FAQs
       page: user/custom-fields/faqs
 
+    - title: Show Fields with a Shortcode
+      page: user/custom-fields/shortcodes
+
   - title: WooCommerce Integration 
     page: user/woocommerce
     flags: woocommerce
@@ -131,6 +149,9 @@ user:
 
     - title: Adding FAQs to a Product
       page: user/woocommerce/add
+
+    - title: Preview Product FAQs
+      page: user/woocommerce/preview
 
     - title: Troubleshooting
       page: user/woocommerce/faq
