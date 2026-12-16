@@ -2,10 +2,16 @@
 layout: default
 slug: ultimate-product-catalog
 menu: user
-title: Support 
+title: Support
 ---
-We've tried to make this documentation as thorough and accessible as possible. 
+On supported Product Catalog admin screens, select **?** to find help for the current task. Links to Premium features can appear even when those features are unavailable on your site.
 
-In addition to this documentation, we have a whole [series of video tutorials](youtube) on our YouTube channel.
+![Product Catalog help panel with tutorial links, documentation and the support center](/img/{{ page.slug }}/upcp-admin-help.png)
 
-If you are not able to find the answer to a question or issue in the the documentation or tutorial videos, then you can [contact our support team](contact) for assistance.
+## If the help button is missing
+
+If the separate **AI Admin Assistance** plugin is active, look for **Ultimate Product Catalog Help** in its Help tab on a supported catalog screen. This entry is intended for administrators who can manage site options. The catalog supplies contextual descriptions and links and hides its own help button.
+
+Opening these local help options requires no AI provider setup. Before using any separate AI chat, review its provider, data sharing and usage charges in that plugin. Keep customer data and license keys out of prompts and verify suggested changes on staging.
+
+You can also use [video tutorials](youtube), the [FAQ](../faq) or [contact support](contact).

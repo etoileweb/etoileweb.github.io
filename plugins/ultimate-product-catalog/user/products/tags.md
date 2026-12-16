@@ -8,7 +8,7 @@ In the Ultimate Product Catalog, you can create tags, which you can then assign 
 
 If you go to the **Tags** page in the plugin admin, you'll see an overview of all your existing tags.
 
-![Screenshot showing Ultimate Product Catalog Categories tab](/img/{{ page.slug }}/upcp-tags-tab.png)
+![Screenshot showing Ultimate Product Catalog Tags tab](/img/{{ page.slug }}/upcp-tags-tab.png)
 
 You can **sort** them by clicking on one of the headings in the table. You can also search for a tag.
 
@@ -22,7 +22,7 @@ To find out more about assigning a specific product to a tag, please see the [Cr
 
 ## Tag Filtering on the Catalog Page
 
-By default, if any products in a catalog are assigned to a tag, that tag will show as a filtering option in the sidebar on your catalog page. If you are using the [premium version](../premium), you can change the filtering control type in the [styling options](../styling/options).
+By default, if any products in a catalog are assigned to a tag, that tag will show as a filtering option in the sidebar on your catalog page. If you are using the [premium version](../premium), you can change the filtering control type in the [styling options](../styling/).
 
 ## Order of Tags
 

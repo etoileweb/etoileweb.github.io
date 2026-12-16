@@ -4,13 +4,12 @@ slug: ultimate-product-catalog
 menu: user
 title: Products
 ---
-Go to the **Products** page in plugin admin area to find all of your products.
+Open **Product Catalog > Products** to see your products, including descriptions, prices, categories, subcategories, views and Post IDs.
 
-![Screenshot of the Ultimate Product Catalog Products tab](/img/{{ page.slug }}/upcp-products-tab.png)
+![Six sample products with prices, categories, views and Post IDs](/img/{{ page.slug }}/upcp-products-tab.png)
 
-Here you will see an overview of all your products, including the description, price, categories, sub-categories and number of views for each. If you have many products, the list may be broken up into multiple pages. 
+Click a column heading to sort by title, date, price or views. Use the search box or the date filter to narrow the list.
 
-You can sort the products by title, date, price or number of views simply by clicking the column heading. You can also search for a product or filter the products using the date dropdown field.
+Select a title to edit an existing product. To [create a product](create), use the add button above the list.
 
-To edit a product, just click on its title. To [create a new product](create), click the **Add New** button at the top.
-
+Premium includes [spreadsheet import](import) and [export](export) on this screen. If the buttons are missing, check [Premium access](../premium/license-status) and your WordPress permissions.

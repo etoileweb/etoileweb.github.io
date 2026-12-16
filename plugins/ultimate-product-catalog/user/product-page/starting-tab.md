@@ -4,10 +4,8 @@ slug: ultimate-product-catalog
 menu: user
 title: Starting Tab
 ---
-If you are using either the Tabbed or Shop Style product page type, then you have the ability to set the starting tab (i.e. the tab that will be open when the page loads).
+In **Product Catalog > Settings > Premium**, select **Tabbed** or **Shop Style** as the **Product Page Type**.
 
-To set this, go to the **Product Page** screen and use the **Starting Tab** dropdown to select from your existing tabs. This will include any custom tabs that you have created.
-
-![Gif of starting tab setting](/img/{{ page.slug }}/upcp-starting-tab.gif)
-
-Make sure to click the **Update Tabs** button when you're done to save your changes.
+1. In **Starting Tab**, choose the tab visitors should see first, such as **Details**.
+2. Check **Hide Tabs** and make sure the chosen tab is visible. Some tabs require the corresponding feature, such as reviews, to be enabled.
+3. Save changes, open a product from the catalog and verify the active tab. If you just [added a custom tab](additional-tabs), save it and reload the settings before checking the list.

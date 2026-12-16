@@ -6,7 +6,7 @@ title: Custom CSS
 ---
 In certain cases, you may not be able to achieve exactly what you want using only the styling options. To further customize the look and layout of your catalog, you can add some of your own CSS.
 
-We recommend using the Additional CSS area in your theme's customizer for this.
+For columns or spacing, try [responsive thumbnail settings](../block-shortcodes/responsive-layout) first. Keep any CSS in your theme’s Additional CSS area or a child theme. Check narrow containers and filtered results before going live.
 
 *Please note that using custom CSS to modify the look of your catalog requires knowledge of CSS. Attempting to modify your catalog without this knowledge may result in messing up the layout and even possibly altering/removing certain functionality.*
 
@@ -19,7 +19,7 @@ As an example, let's say that, on the tabbed product page, you want the image ar
   width: 67%;
 }`
 
-![Gif of adding the catalog block](/img/{{ page.slug }}/upcp-custom-css-1.gif)
+![Changing image and tab widths in the theme customizer](/img/{{ page.slug }}/upcp-custom-css-1.gif)
 
 ## CSS Selectors
 
@@ -69,7 +69,7 @@ Some common CSS selectors from the plugin are:
 
 `.ewd-upcp-catalog-product-detail-end-div` Detail view price area
 
-`.ewd-upcp-product-comparison-button` Comparion button
+`.ewd-upcp-product-comparison-button` Comparison button
 
 `.ewd-upcp-sale-price` Sale button
 

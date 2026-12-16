@@ -4,8 +4,12 @@ slug: ultimate-product-catalog
 menu: user
 title: Custom Fields and Filtering
 ---
-If, when [creating your custom field](create), you checked the **Searchable** option, then that custom field will now display in the filtering sidebar on your catalog page and, using the control type you set for the **Filtering Control Type** option, people will be able to select a value and the catalog will automatically filter itself to show only products with that value.
+With [Premium active](../premium/license-status), visitors can filter a catalog by a custom field, such as Material.
 
-![Screenshot of custom field in filtering sidebar](/img/{{ page.slug }}/upcp-custom-fields-4.png)
+1. [Create or edit a custom field](create). Turn on **Searchable** and choose a **Filtering Control Type**.
+2. [Assign a value](products) to at least one product in the catalog. For example, set Material to Stoneware for a mug.
+3. Make the [catalog sidebar visible](../catalogs/filtering). Open the catalog and select the value to see matching products.
 
-**Note**: If there are no products in a catalog that have a value assigned to them for a particular custom field, that field will not show in the filtering sidebar, regardless of whether or not the **Searchable** option is checked.
+![Custom field filter in the catalog sidebar](/img/{{ page.slug }}/upcp-custom-fields-4.png)
+
+If the filter is missing, check that a displayed product in this catalog has a value for the field. To search the field as free text, select **Custom Fields** under **Settings > Basic > Product Search**.

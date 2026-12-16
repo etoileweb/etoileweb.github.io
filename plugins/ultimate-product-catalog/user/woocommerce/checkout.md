@@ -4,12 +4,14 @@ slug: ultimate-product-catalog
 menu: user
 title: WooCommerce Checkout
 ---
-The WooCommerce Checkout feature places an **Add to Cart** button on each product thumbnail on your catalog page. It utilizes the WooCommerce checkout system, so people can place items directly from the catalog into the cart and checkout directly via WooCommerce.
+To offer **Add to Cart** in a Premium catalog, first [enable WooCommerce Sync](sync) and confirm that the products are linked.
 
-*WooCommerce Sync must be enabled for this to work.*
+1. Open **Product Catalog > Settings > WooCommerce**. Turn on **WooCommerce Checkout**.
+2. Use **WooCommerce Cart Page** to choose the cart or checkout destination. Use **Disable Cart Item Count** if you want to hide the count. Save the settings.
+3. As a visitor, add a test item. Verify the correct item, quantity and price in WooCommerce before taking orders.
 
-![Screenshot of WooCommerce add to cart buttons](/img/{{ page.slug }}/upcp-woocommerce-1.png)
+## Why is a button missing?
 
-To enable checkout, go to **Settings > WooCommerce** and toggle on the **WooCommerce Checkout** option.
+The catalog product must be published and have a unique link to a published, purchasable, in-stock **simple** WooCommerce product. Check the price and stock in WooCommerce. A missing or ambiguous link prevents direct checkout. Review the [sync FAQ](faq) before creating a replacement product.
 
-This will also place a new cart graphic/pane directly on the catalog, which shows that there are items in the cart. To modify this pane, please see the [FAQ](faq).
+For variations and other choices, use the [WooCommerce product page](product-page). A visible catalog price alone does not create a [purchase offer in structured data](../seo/).

@@ -4,8 +4,11 @@ slug: ultimate-product-catalog
 menu: user
 title: Premium Version
 ---
-The premium version of the Ultimate Product Catalog gives you full access to all the plugin features, including avanced product page layouts, custom fields, WooCommerce integration, styling options and much more. For more info on the benefits of the premium version, how to buy it and how to activate it, please see the sections below.
+Free lets you publish up to 100 products, create catalogs, filter results, hide prices and use [responsive thumbnail controls](../block-shortcodes/responsive-layout). Premium adds tools including custom fields, spreadsheet transfers and WooCommerce integration.
 
-- [Benefits of Premium](benefits)
-- [How to Purchase](purchase)
-- [Activate Premium](activate)
+- [Compare features](benefits)
+- [Purchase a license](purchase)
+- [Install Helper and activate Premium](activate)
+- [Try Premium for seven days](trial)
+- [Check a license or restore access](license-status)
+- [Update the plugin and Helper together](../getting-started/updating)

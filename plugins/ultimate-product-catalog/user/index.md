@@ -4,22 +4,18 @@ slug: ultimate-product-catalog
 menu: user
 title: Ultimate Product Catalog User Guide
 ---
-This user guide provides documentation for the Ultimate Product Catalog plugin. It covers the following topics:
+Start with a product, add it to a catalog, then place the catalog on a WordPress page. You can do this with Free, without a store or a license key.
 
-- [Installing the plugin](getting-started/install)
-- [Products](products)
-- [Catalogs](catalogs)
-- [Block and Shortcodes](block-shortcodes)
-- [Premium Version](premium)
-- [Custom Fields](custom-fields)
-- [WooCommerce Integration](woocommerce)
-- [Product Page](product-page)
-- [SEO](seo)
-- [Settings](settings)
-- [Styling](styling)
-- [Labelling and translation](labelling)
-- [Support](support)
+- **New site?** [Install the plugin](getting-started/install) and use the [walk-through](getting-started/setup).
+- **Existing site?** [Update to 5.7.0](getting-started/updating) and check [Premium access](premium/license-status).
+- **Designing a catalog?** [Hide prices or control discovery](settings/showcase), [adjust thumbnail columns and spacing](block-shortcodes/responsive-layout) or [set up filters](catalogs/filtering).
 
-There's also an [FAQ](faq) that answers many of the most common questions. And a [support forum](https://wordpress.org/support/plugin/ultimate-product-catalogue) for the free plugin.
+## Manage your catalog
 
-If you need help with the premium version, please use our [support center](https://www.etoilewebdesign.com/support-center/).
+- [Products](products/) · [Import](products/import) · [Export](products/export)
+- [Catalogs](catalogs/) · [Blocks and shortcodes](block-shortcodes/)
+- [Premium](premium/) · [Custom fields](custom-fields/) · [WooCommerce integration](woocommerce/)
+- [Product pages](product-page/) · [SEO](seo/) · [Settings](settings/)
+- [Styling](styling/) · [Labelling and translation](labelling/)
+
+See the [FAQ](faq), [support options](support/) or [developer guide](../developer/).

@@ -4,11 +4,11 @@ slug: ultimate-product-catalog
 menu: user
 title: Premium Settings
 ---
-The following options are available by going to **Settings > Premium**
+Open **Product Catalog > Settings > Premium** with [Premium active](../premium/activate). Save changes and test a published catalog.
 
 ### Product Page Type
 
-What style of product page should be used?
+Choose Default, Tabbed or Shop Style. For the last two, configure [Starting Tab, Hide Tabs and Custom Tabs](../product-page/). The older Custom layouts are no longer supported.
 
 ### Lightbox
 
@@ -44,19 +44,23 @@ Select which sorting options are available in the 'Sort By' box ('Review Rating'
 
 ### Disable Drop Down Sidebar Toggle on Mobile
 
-By default, on mobile devices, the filtering sidebar is hidden and a 'Filter' button is displayed, which can be clicked to make the sidebar show. This options gets rid of the button and makes the sidebar show by default.
+By default, on mobile devices, the filtering sidebar is hidden and a **Filters** button is displayed, which can be clicked to make the sidebar show. Enable this setting to show the sidebar by default.
+
+### Create Categories on Import
+
+Allow missing top-level categories to be created from the Category column during [import](../products/import). Create sub-categories first.
 
 ### Product Inquiry Form
 
-Should a form be added to inquire about products on the product page (requires plugin 'WP Forms' or 'Contact Form 7')?
+Should a form be added to inquire about products on the product page (requires plugin 'WPForms' or 'Contact Form 7')?
 
 ### Product Inquiry Cart
 
-Should users be able to inquire about multiple products at once from the main catalog page (requires plugin 'WP Forms' or 'Contact Form 7')?
+Should users be able to inquire about multiple products at once from the main catalog page (requires plugin 'WPForms' or 'Contact Form 7')?
 
 ### Inquiry Plugin
 
-Which contact form plugin should be used, 'WP Forms' or 'Contact Form 7'?
+Activate WPForms or Contact Form 7. Select that plugin here, enable the form or cart and save. Check the inquiry form in your selected plugin. Verify its recipients and test with fictional details before inviting customer submissions.
 
 ### Product Reviews
 
@@ -82,3 +86,6 @@ Should custom fields be hidden when they are empty?
 
 Should converting of custom field slugs used in the product descriptions be disabled? See [here](../custom-fields/shortcodes) for more info about custom field slugs.
 
+## Check connected plugins
+
+Install and configure the selected integration separately. Check form recipients, notifications and any connected services before collecting visitor details. Use fictional data for a test inquiry and confirm its delivery. If a required plugin is unavailable, check its activation before recreating forms.

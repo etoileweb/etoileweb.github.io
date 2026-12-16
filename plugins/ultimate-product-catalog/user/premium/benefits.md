@@ -4,25 +4,12 @@ slug: ultimate-product-catalog
 menu: user
 title: Benefits of the Premium Version
 ---
-The premium version of the Ultimate Product Catalog plugin includes a large number of features, such as the ability to add over 100 products, additional product images, custom fields for sorting within your product catalog, custom product pages, a product inquiry cart, multiple layout options, product import/export and more!
+[Activate Premium](activate) or an [eligible trial](trial) using EWD Premium Helper 0.4.0 with Catalog 5.7.0. You can keep your current products and catalogs.
 
-Premium features include:
+- **Manage a larger catalog.** Publish more than 100 products and [import](../products/import) or [export](../products/export) CSV, XLS and XLSX files.
+- **Help visitors choose.** Add [custom fields and filters](../custom-fields/), product comparison, sorting and pagination. Adjust [styling](../styling/) and [labels](../labelling/).
+- **Show more detail.** Add images, YouTube videos and [Tabbed or Shop Style layouts](../product-page/) with custom tabs.
+- **Collect inquiries.** Use WPForms or Contact Form 7 for a single product or an inquiry cart. Configure the form and check where submissions go.
+- **Connect other plugins.** Use [WooCommerce](../woocommerce/) for supported product sync and checkout, Ultimate Reviews for reviews and ratings, Ultimate FAQ for product FAQs and [Yoast SEO](../seo/) for product metadata.
 
-- Add more than 100 products.
-- WooCommerce integration, including product sync, checkout and more. See [here](../woocommerce) for more info.
-- Custom fields that can be added to your product catalog and used to include product manuals, additional information, etc., and for product filtering. See [here](../custom-fields) for more info.
-- Product Comparison: Allow people to select multiple products in your catalog to view and compare side by side.
-- Drag-and-drop and ultra-responsive tabbed and shop style product page layouts.
-- Two extra product catalog styles: minimalist and block/hover.
-- Choose between checkbox, radio button, dropdown and slider for the front-end control type for your custom field.
-- Choose between checkbox, radio button and dropdown for the front-end control type for your categories, sub-categories and tags.
-- Product inquiry form (you can choose to have the form automatically created using either WPForms or Contact Form 7).
-- Product inquiry cart: Allow people to add multiple products to an inquiry cart and then send one global inquiry about/for all those products.
-- Product reviews (using Ultimate Reviews)
-- Add FAQs (frequently asked questions) to your products. Uses the Ultimate FAQs plugin.
-- Display product ratings on main catalog pages.
-- Additional images and videos for better product catalog display and product management.
-- SEO By Yoast Integration for your product catalogs.
-- Dedicated styling options.
-- Labelling optinos that can be used to change the wording of or translate the labels in the plugin.
-
+Install and configure each integration separately. Check any third-party plan or service costs before enabling it. [Responsive block controls](../block-shortcodes/responsive-layout) and [showcase settings](../settings/showcase) are available in Free.

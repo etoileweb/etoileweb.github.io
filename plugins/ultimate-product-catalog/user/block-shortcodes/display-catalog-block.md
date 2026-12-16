@@ -2,15 +2,16 @@
 layout: default
 slug: ultimate-product-catalog
 menu: user
-title: Display Catalog Block
+title: Display Product Catalog Block
 ---
-The name of the Gutenberg block is **Display Product Catalog**. It can be found in its own category/section called **Ultimate Product Catalog**. Alternatively, when you add a new block, you can just search for **Display Product Catalog** and add that block to the page.
+Use **Display Product Catalog** to add a complete catalog to a page in the WordPress block editor. This block is available in Free.
 
-![Gif of adding the catalog block](/img/{{ page.slug }}/upcp-display-catalog-block.gif)
+1. [Create a catalog](../catalogs/create) and add products or categories.
+2. Edit a page, open the block inserter and search for **Display Product Catalog**. Select the block and open the **Block** settings sidebar.
+3. Under **Which Catalog?**, choose the catalog by name. Set **Sidebar** to **Yes** for filters or **No** to hide them.
+4. Choose **Thumbnail**, **Detail** or **List** under **Starting Layout**. Leave **Excluded Layouts** blank to allow all three. To offer only thumbnails, enter `Detail,List` and start in Thumbnail.
+5. Optionally adjust [Responsive thumbnail layout](responsive-layout). Save the page, preview it and open one product.
 
-You will see several options in the right sidebar.
+![Display Product Catalog block with Studio Collection selected, sidebar hidden and Thumbnail as the starting layout](/img/{{ page.slug }}/upcp-display-settings.png)
 
-- **Which Catalog**: Use this dropdown to select which catalog you want to display on the page.
-- **Sidebar**: Use this dropdown to select whether or not you want to display the filtering sidebar on your catalog page. 
-- **Starting Layout**: Use this dropdown to select which of the three available catalog layouts (thumbnail, detail or list) you want as your starting layout. All three layouts will still show regardless of the selection here.
-- **Excluded Layouts**: You can use this field to specify any layouts that you don't want to be included on your catalog page. You must capitalize the layout name and comma-separate each entry. For example: *Thumbnail,List*
+If a catalog is missing from the selector, check that it is published and reload the editor after saving it. Using a page builder? See the [catalog shortcode](product-catalog-shortcode).

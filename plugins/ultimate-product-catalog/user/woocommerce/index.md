@@ -2,17 +2,12 @@
 layout: default
 slug: ultimate-product-catalog
 menu: user
-title: WooCommerce Integration 
+title: WooCommerce Integration
 ---
-The premium version of the Ultimate Product Catalog plugin comes with the ability to sync your products with WooCommerce. This allows you to use the catalog as your main shop page while also using WooCommerce's checkout features, giving you the best of both worlds. 
+Use **Premium** with [EWD Premium Helper](../premium/activate) and an active WooCommerce store to connect catalog products to your shop. A standalone catalog does not need WooCommerce.
 
-You get a catalog with advanced filtering, so people can quickly find exactly what they're looking for, and then the safe cart and checkout features that you already know and trust.
+1. [Enable sync and check its progress](sync). Review which fields can change before enabling it.
+2. Choose whether to [add eligible simple products to the cart](checkout) or [send visitors to WooCommerce product pages](product-page).
+3. Test a published item and see the [WooCommerce FAQ](faq) if a product or button is missing.
 
-To learn more about how to use the included WooCommerce features, please see:
-
-- [WooCommerce Sync](sync)
-- [WooCommerce Checkout](checkout)
-- [WooCommerce Product Page](product-page)
-- [WooCommerce FAQ](faq)
-
-
+Configure payment methods, shipping, tax and store policies in WooCommerce. Check the terms and costs of your chosen extensions and payment services separately.

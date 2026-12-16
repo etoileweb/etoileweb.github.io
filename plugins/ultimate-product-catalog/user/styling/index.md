@@ -19,7 +19,7 @@ Enabling the **Fixed Thumbnail Size** setting will make all thumbnails the same 
 
 **Category Heading** lets you select whether you want to display them as just text (**Normal**), as text with a background bar (**Block**) or not at all.
 
-Use **Thumbnail Number of Columns** to change how many thumbnails will appear in each row on your catalog page. This applies to larger screens, as the catalog is responsive and will automatically reduce the number of columns on smaller screens, regardless of what is selected in this setting.
+Use **Thumbnail Number of Columns** to change how many thumbnails will appear in each row on your catalog page. This is the general setting. A Display Product Catalog block can override the defaults by available width. See [Responsive Thumbnail Layout](../block-shortcodes/responsive-layout).
 
 The rest of this section consists of settings that let you change the colors and font sizes of the various elements on the catalog page.
 

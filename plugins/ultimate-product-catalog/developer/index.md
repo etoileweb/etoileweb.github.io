@@ -5,30 +5,33 @@ menu: developer
 plugin_title: Ultimate Product Catalog
 title: Ultimate Product Catalog Developer Documentation
 ---
-The developer documentation is for coders who want to learn how to modify or extend the plugin with the available template system<!--, filters and hooks-->.
-
-*If you're not a coder, you're probably looking for the [User Guide](../user).*
+For site configuration, see the [User Guide](../user/). For template changes, keep overrides in a child theme so plugin updates leave your changes intact.
 
 ## Templates
 
-Starting with version 5.0.0 of {{ page.plugin_title }}, everything that displays on the front end of the plugin can be customized by creating your own template files (to modify and/or overwrite the existing templates files), which can be done as per the following: 
+1. On staging, locate `ewd-upcp-templates` in your active Ultimate Product Catalog installation. The standard plugin directory is `wp-content/plugins/ultimate-product-catalogue/`.
+2. Copy only the templates you need into `ewd-upcp-templates` under your child theme. Keep the exact filenames. The default lookup order is child theme, parent theme, then plugin. The `ewd_upcp_template_directories` filter can change this order.
+3. For example, copy `catalog-category-header.php`. Inside `.ewd-upcp-catalog-category-label`, add the following snippet before the escaped term name. Replace the text domain with your child theme’s domain.
 
-1. To get started, you should have FTP access to your server (in the screenshots below, we’re using Cyberduck), so that you can download and upload files to your WordPress installation. Navigate to the templates folder for the plugin that you’re editing. For {{ page.plugin_title }}, you would click on **wp-content** > **plugins** > **ultimate-product-catalogue** > **ewd-upcp-templates**.
+~~~php
+<?php
+esc_html_e(
+    'Category',
+    'my-child-theme'
+);
+?> —
+~~~
 
-2. Next, find the template that you want to edit. In our case, we’re going to add the label **Category:** before the category headings on the catalog page. To do this, we’ll download the **catalog-category-header** template to our desktop.
+View a catalog that contains categories. Check that the label precedes each category name. Compare with the original by temporarily moving the override out of the lookup directory on staging.
 
-    ![Screenshot of Cyberduck](/img/{{ page.slug }}/upcp-developer-templates-1.png)
+## After an update
 
-3. Open up the file that you downloaded. You should see the HTML div that contains the structure, along with where the label is being added. We’ll add in our changes and then save that file.
+Compare overrides against the matching files in the installed release. Port custom changes into fresh copies when wrappers, attributes or visibility checks change. Preserve escaping, public product checks and conditional prices and checkout controls. Avoid embedding paid implementation files from Helper.
 
-    ![Screenshot of modified template code](/img/{{ page.slug }}/upcp-developer-templates-2.png)
+In 5.7.0 the Display Product Catalog block passes responsive settings separately from shortcode attributes. Preserve the card container and thumbnail classes used by the bundled CSS. Test [all three width ranges](../user/block-shortcodes/responsive-layout), multiple instances, sidebar filtering, AJAX refreshes and both visible and hidden prices.
 
-4. Now we need to add that file to our server. Navigate to the child theme you’re using, or your active theme if you’re not using a child theme, and create a folder with the same name as the templates folder in the plugin, so **ewd-upcp-templates** in our case.
+## Yoast and custom templates
 
-5. Upload the file you edited to that folder. The plugin will automatically use any templates with the same names found in your active theme’s folder. Once you’ve done that, you should see the modified label on the catalog page.
+Place the catalog in page content where possible. The integration can recognize published synced patterns and a routed product rendered in the selected block template before `wp_head()`. The scan is limited to 64 distinct synced references. A classic PHP template that first outputs a catalog after the head cannot change metadata already sent to the browser.
 
-    ![Screenshot of modified FAQ page output](/img/{{ page.slug }}/upcp-developer-templates-3.png)
-
-That’s all it takes to edit or change any of the content displayed on the front end by {{ page.plugin_title }}!
-
-
+Compare a public product’s query and pretty URLs with an unrelated page, then check the title, description and canonical. Also check a missing product and [catalog-only indexing rules](../user/settings/showcase).

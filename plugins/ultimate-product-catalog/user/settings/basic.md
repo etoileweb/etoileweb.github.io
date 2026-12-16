@@ -4,7 +4,7 @@ slug: ultimate-product-catalog
 menu: user
 title: Basic Settings
 ---
-The following options are available by going to **Settings > Basic**
+Open **Product Catalog > Settings > Basic**. Select **Save Changes** after editing.
 
 ### Currency Symbol
 
@@ -24,7 +24,7 @@ If available, should the thumbnail version of images be used on the main catalog
 
 ### Maintain Filtering
 
-Should filtering be maintained when clicking the back button after viewing a product page? (May cause redirect issues if catalog is placed on homepage.)
+Enable this to retain filters when a visitor returns from a product page. If the catalog is on the homepage, test the back button for unexpected redirects.
 
 ### Social Media Options
 
@@ -32,7 +32,11 @@ Which social media links should be displayed on the product page? Available opti
 
 ### Set Access Role
 
-Who should have access to the "Ultimate Product Catalog" admin menu? (Roles of contributor or higher will still be able to see the Products/Catalogs/Categories/Tags menus, but will not be able to edit the items [similar to how it works for the default post types in WordPress]).
+Choose the minimum role that should manage the catalog. Save as an administrator, then test the intended account. A visible menu alone does not grant permission to edit individual products, catalogs or settings.
+
+### Standalone / Showcase
+
+Use **Hide Prices Across UPCP** to suppress catalog prices, price filters, sorting by price and offer data. **Catalog-Only Visibility** limits product discovery while keeping direct links open. Both default to off. [See setup and checks](showcase).
 
 ### Catalog Color
 
@@ -101,6 +105,10 @@ When the catalog page first loads, should visitors see an overview of the catego
 ### Product Search
 
 Select which portions of a product should be searched when using the text search box? Custom fields search can take significantly longer to return results.
+
+### Search without Accents
+
+Enable this to match accented text with unaccented searches. [Test sidebar filters](../catalogs/filtering) after changing search options.
 
 ### 'Clear All' Option
 

@@ -24,7 +24,7 @@ If, when [creating your custom field](create), you checked any of the choices fo
 
 ## Custom Fields on the Product Page
 
-If, when [creating your custom field](create), you checked the **Tabbed Product Page Display** option, and you have also checked **Custom Fields** in the **Extra Elements** option (in the [Basic area of the Settings page](..settings/basic)), then that custom field will show in the **Additional Information** tab on the product page. This feature is available if you are using the Tabbled or Shop Style product page layouts. It will display a label with the custom field name and the value(s) for that product.
+If, when [creating your custom field](create), you checked the **Tabbed Product Page Display** option, and you have also checked **Custom Fields** in the **Extra Elements** option (in the [Basic area of the Settings page](../settings/basic)), then that custom field will show in the **Additional Information** tab on the product page. This feature is available if you are using the Tabbed or Shop Style product page layouts. It will display a label with the custom field name and the value(s) for that product.
 
 ![Screenshot of custom field in additional information tab on product page](/img/{{ page.slug }}/upcp-custom-fields-5.png)
 

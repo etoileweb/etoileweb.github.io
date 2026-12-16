@@ -18,6 +18,9 @@ user:
     - title: Walk-Through
       page: user/getting-started/setup
 
+    - title: Updating to 5.7.0
+      page: user/getting-started/updating
+
   - title: Products
     page: user/products
     flags: products
@@ -53,12 +56,18 @@ user:
     - title: Add Catalog to a Page
       page: user/catalogs/add-catalog-to-page
 
-  - title: Block and Shortcodes 
+    - title: Filtering and Searching a Catalog
+      page: user/catalogs/filtering
+
+  - title: Blocks and Shortcodes
     page: user/block-shortcodes
     flags: block-shortcodes
     items:
-    - title: Display Catalog Block
+    - title: Display Product Catalog Block
       page: user/block-shortcodes/display-catalog-block
+
+    - title: Responsive Thumbnail Layout
+      page: user/block-shortcodes/responsive-layout
 
     - title: Insert Products Block
       page: user/block-shortcodes/insert-products-block
@@ -93,7 +102,7 @@ user:
     - title: upcp-search Shortcode
       page: user/block-shortcodes/upcp-search-shortcode
 
-  - title: Premium Version 
+  - title: Premium Version
     page: user/premium
     flags: premium
     items:
@@ -106,10 +115,13 @@ user:
     - title: Activate Premium
       page: user/premium/activate
 
+    - title: Premium License Status and Recovery
+      page: user/premium/license-status
+
     - title: Free 7-Day Trial
-      page: user/premium/trial      
-      
-  - title: Custom Fields 
+      page: user/premium/trial
+
+  - title: Custom Fields
     page: user/custom-fields
     flags: custom-fields
     items:
@@ -125,7 +137,7 @@ user:
     - title: Display Value via Shortcode
       page: user/custom-fields/shortcodes
 
-  - title: WooCommerce Integration 
+  - title: WooCommerce Integration
     page: user/woocommerce
     flags: woocommerce
     items:
@@ -167,6 +179,9 @@ user:
     items:
     - title: Basic Settings
       page: user/settings/basic
+
+    - title: Showcase and Catalog-Only Visibility
+      page: user/settings/showcase
 
     - title: Premium Settings
       page: user/settings/premium
@@ -240,6 +255,12 @@ user:
 
     - title: Do you offer a free trial of the premium version?
       page: user/faq#trial
+
+    - title: Why are Premium tools missing after an update?
+      page: user/faq#premium-update
+
+    - title: Why does a product link show the catalog?
+      page: user/faq#product-link
 
     - title: How do I contact support?
       page: user/faq#support

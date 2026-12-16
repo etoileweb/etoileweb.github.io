@@ -4,6 +4,8 @@ slug: ultimate-product-catalog
 menu: user
 title: Popular Products Block
 ---
+**Version 5.7.0** can return a critical error when sorting products with missing view counts. Test on staging before publishing. If affected, remove this display and use [Recent Products](recent-products-block) or [Insert Products](insert-products-block) while you [contact support](../support/contact).
+
 The plugin comes with a Gutenberg block to display popular products on any page on your site (other than the catalog page). The name of the block is **Popular Products**. It can be found in its own category/section called **Ultimate Product Catalog**. Alternatively, when you add a new block, you can just search for **popular products** and add the block to the page.
 
 You will see several options in the right sidebar.

@@ -4,28 +4,18 @@ slug: ultimate-product-catalog
 menu: user
 title: Add Catalog to a Page
 ---
-To add your catalog to a page, you can use either the included Gutenberg block or shortcode.
+Choose one method per placement. If the walk-through already published a page, edit it under **Pages** to avoid adding a second copy.
 
-For the Gutenberg block, on the page edit screen, just click the + button to add a new block, search for **Display Product Catalog** and add that block to the page. You will see options in the right sidebar that let you choose which catalog you want to display, whether or not to show the filtering sidebar, as well as to set the starting and excluded layouts.
+## Use a block
 
-![Gif of adding the catalog block](/img/{{ page.slug }}/upcp-display-catalog-block.gif)
+Insert **Display Product Catalog**, choose your catalog under **Which Catalog?** and set the sidebar and starting layout. The [block guide](../block-shortcodes/display-catalog-block) also explains how to [adjust thumbnail spacing by screen size](../block-shortcodes/responsive-layout).
 
-[More information about the block](../block-shortcodes/display-catalog-block).
+## Use a shortcode
 
-You can also add the catalog to your page using the following shortcode:
+Open **Product Catalog > Catalogs** and copy the entry in the **Shortcode** column. The Studio Collection example has catalog ID 11.
 
-`[product-catalog id="X"]`
+![Studio Collection with Catalog ID 11 and the corresponding product-catalogue shortcode](/img/{{ page.slug }}/upcp-catalogs-tab.png)
 
-or
+Add a **Shortcode** block to a page and paste the code. Both `[product-catalogue id="11"]` and `[product-catalog id="11"]` work. Replace 11 with your own catalog ID.
 
-`[product-catalogue id="X"]`
-
-Where "X" is the ID of your catalog. You can find the exact shortcode for the catalog you want to display by going to the **Catalogs** page.
-
-![Screenshot of shortcode in Catalogs tab](/img/{{ page.slug }}/upcp-catalogs-tab-shortcode.png)
-
-Copy that shortcode and then, on the page edit screen, just click the + button and add a new shortcode block to the page. Then paste in the shortcode.
-
-![Gif of adding the shortcode](/img/{{ page.slug }}/upcp-add-product-catalog-shortcode.gif)
-
-You can view more information and all the available shortcode attributes [here](../block-shortcodes/product-catalog-shortcode).
+Save the page. Open it while signed out, select a category and follow a product link. Use this page’s public URL for [Insert Products](../block-shortcodes/insert-products-shortcode) and [Product Search](../block-shortcodes/upcp-search-shortcode).

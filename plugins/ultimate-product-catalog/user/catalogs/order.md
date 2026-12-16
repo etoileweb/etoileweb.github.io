@@ -4,13 +4,13 @@ slug: ultimate-product-catalog
 menu: user
 title: Order of Products
 ---
-There are two ways to order the items in your catalog. To manually set the order, you can drag and drop the items.
+Open **Catalog Details** and drag items into position. Save the catalog after reordering. A shortcode with an explicit sort order or a visitor’s sort selection can override this order.
 
 ![Gif of the ordering catalog items](/img/{{ page.slug }}/upcp-order-catalog-items.gif)
 
 You can also sort the catalog items alphabetically or reverse alphabetically using the two buttons below the ADD button.
 
-![Screenshot of alphabetically sorting catalog items](/img/{{ page.slug }}/upcp-sort-catalog-items.png)
+![Catalog Details with alphabetical and reverse alphabetical sort buttons below Add](/img/{{ page.slug }}/upcp-create-catalog.png)
 
 ## Ordering Products within a Category
 

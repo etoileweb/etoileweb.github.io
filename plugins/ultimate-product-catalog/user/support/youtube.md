@@ -5,6 +5,4 @@ menu: user
 plugin_title: Ultimate Product Catalog
 title: YouTube Tutorials
 ---
-We also offer a series of tutorial videos for the {{ page.plugin_title }} plugin, which can be viewed directly via our YouTube channel here: 
-
-[![YouTube tutorial playlist](https://img.youtube.com/vi/z6XL7whjY1Q/0.jpg)](https://www.youtube.com/watch?v=z6XL7whjY1Q&list=PLEndQUuhlvSoTRGeY6nWXbxbhmgepTyLi)
+[Watch the Ultimate Product Catalog tutorial playlist](https://www.youtube.com/watch?v=z6XL7whjY1Q&list=PLEndQUuhlvSoTRGeY6nWXbxbhmgepTyLi). Older videos may show earlier menu locations. For 5.7.0, see the [update guide](../getting-started/updating) and [block settings](../block-shortcodes/display-catalog-block).

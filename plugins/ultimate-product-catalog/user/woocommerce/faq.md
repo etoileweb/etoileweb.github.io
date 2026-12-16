@@ -6,31 +6,27 @@ title: WooCommerce FAQ
 ---
 ## I have WooCommerce Sync enabled, but my products aren't syncing
 
-Try the following troubleshooting steps:
-
-1. Make sure you have the WooCommerce plugin activated.
-2. Disable and then re-enable the **WooCommerce Sync** option in our plugin.
-3. Make a change to a product in our plugin and then save it. This should force a new sync.
-4. Create a new product in our plugin. Does that one sync? If so, the issue is likely with a specific product, and likely with the way it's set up on the WooCommerce side.
-    - Are you using any (other) third-party WooCommerce plugins/add-ons? If so, it could be that the meta data they add to a product is blocking the sync. If, as a test, you temporarily deactivate said plugin, does the sync then work? 
-    - Have you set up any special **attributes** in WooCommerce? If so, try manually creating a custom field in our plugin to match. 
+1. Confirm WooCommerce is active, [Premium access](../premium/license-status) is valid and **WooCommerce Sync** is saved under **Product Catalog > Settings > WooCommerce**.
+2. Read **Synchronization status**. A pending or running stage needs scheduled WordPress tasks. If the batch number never changes, have the site administrator check WP-Cron or the system scheduler.
+3. A failed batch retries automatically. Leave sync enabled. For repeated failures, inspect **WooCommerce > Status > Logs** for `ewd-upcp-sync`. Record the stage, batch and affected product or term IDs for [support](../support/contact).
+4. Check for missing, trashed or multiply linked products and conflicting term links. Do not create duplicate products or delete records to force a match. An existing integration can remain active without repeating the initial copy.
 
 ## Custom fields are not syncing with WooCommerce attributes
 
-Have you set up any special **attributes** in WooCommerce? If so, try manually creating a custom field in our plugin to match. 
+Manage global attributes and their terms in WooCommerce. Confirm they are assigned to the product and check its catalog fields. Catalog custom fields do not write back to global WooCommerce attributes. See [supported sync directions](sync#which-changes-travel-between-plugins).
 
-Alternatively, try creating a new product in our plugin and assigning a custom field value to it. This should automatically sync over to WooCommerce as a new attribute. Then, you can move over to the WooCommerce side and modify the attribute as you need.
+## Why did a product stay in the other plugin after deletion?
+
+Deletion does not propagate. Review the other product’s publication status, catalog placement and links separately.
 
 ## Can I disable the item count that shows in the cart?
 
-Yes, on the **Settings > WooCommerce** page, there is an option for this called **Disable Cart Item Count**.
+Enable **Disable Cart Item Count** in **Settings > WooCommerce**.
 
-## Can I make it so the button in the cart pane goes to the cart page instead of the checkout page?
+## Can the cart pane open the cart instead of checkout?
 
-Yes, on the **Settings > WooCommerce** page, you can use the **WooCommerce Cart Page** option to choose which page you want it to go to.
+Use **WooCommerce Cart Page**. If the button is missing, check [checkout eligibility](checkout#why-is-a-button-missing).
 
-## Can I make change the breadcrumb on the WooCommerce product page to link back to the catalog instead of WooCommerce's shop page?
+## Can I link back to the catalog?
 
-This is possible. On the **Settings > WooCommerce** page, you can use **WooCommerce Back Link** option to do this. Please note that **WooCommerce Product Page** must be enabled for this to work.
-
-For help and support, please see [here](../support).
+Enable **WooCommerce Product Page** and **WooCommerce Back Link**. Test the [destination](product-page) with your store theme.

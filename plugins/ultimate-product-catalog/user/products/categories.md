@@ -8,17 +8,17 @@ In the Ultimate Product Catalog, you can create categories, which you can then a
 
 If you go to the **Categories** page in the plugin admin, you'll see an overview of all your existing categories.
 
-![Screenshot showing Ultimate Product Catalog Categories tab](/img/{{ page.slug }}/upcp-categories-tab.png)
+![New category fields beside the Ceramics and Linens rows, showing product counts and Category IDs](/img/{{ page.slug }}/upcp-categories-tab.png)
 
 You can **sort** them by clicking on one of the headings in the table. You can also search for a category.
 
 To **edit** a category, click its title.
 
-On the left side, you can create a new category.
+Enter a **Name** on the left. For a top-level category, leave **Parent Product Category** at **None**. Select **Add New Product Category**. The **Category ID** column gives you the value for a [shortcode filter](../block-shortcodes/product-catalog-shortcode#start-with-a-selection).
 
 ## Sub-Categories
 
-As seen in the screenshot above, you are able to create sub-categories. This is helpful for more detailed grouping within a specific category (e.g. road bikes, mountain bikes, daisies, roses, etc.). 
+As seen in the screenshot above, you are able to create sub-categories. This is helpful for more detailed grouping within a specific category (e.g. road bikes, mountain bikes, daisies, roses, etc.).
 
 *Please note that we recommend to not create sub-categories of sub-categories (i.e. don't go more than two levels deep) as the catalog filtering and sidebar only take into account parent categories and the first level of sub-categories.*
 
@@ -32,7 +32,7 @@ To find out more about assigning a specific product to a category, please see th
 
 ## Category Filtering on the Catalog Page
 
-By default, if any products in a catalog are assigned to a category or sub-category, it will show as a filtering option in the sidebar on your catalog page. If you are using the [premium version](../premium), you can change the filtering control type in the [styling options](../styling/options).
+By default, if any products in a catalog are assigned to a category or sub-category, it will show as a filtering option in the sidebar on your catalog page. If you are using the [premium version](../premium), you can change the filtering control type in the [styling options](../styling/).
 
 ## Order of Categories and Products in a Category
 
@@ -43,6 +43,3 @@ You can easily rearrange your categories by dragging and dropping them into the 
 You can also change the order of the products in a specific category. To do this, click on the number in the Count column for the category you want to edit. Then drag and drop the products into the order you want.
 
 ![Gif showing how to re-order products in a category](/img/{{ page.slug }}/upcp-products-in-category-order.gif)
-
-
-

@@ -4,9 +4,11 @@ slug: ultimate-product-catalog
 menu: user
 title: insert-products Shortcode
 ---
+Replace the example IDs and URL with your own. Use the public page containing the full catalog as the destination.
+
 The plugin comes with a separate shortcode that lets you insert products on any page on your site (other than the catalog page). This is useful if, for example, you'd like to include some featured products on your homepage. The shortcode is:
 
-`[insert-products catalogue_url="https://www.your-site.com/catalog-page/" product_count="4" catalogue_id="123"]`
+`[insert-products catalogue_url="https://example.com/studio/" product_count="4" catalogue_id="123"]`
 
 ## Attributes
 
@@ -18,7 +20,7 @@ The insert-products shortcode takes the following attributes:
 
 *One of the following four attributes is also required, to correctly populate the shortcode:*
 
-`catalogue_id` This attribute is used to select which catalog to show products from. You can find the ID for a catalog by going to the **Catalogs** page. The ID will show in the last column of the table there.
+`catalogue_id` This attribute is used to select which catalog to show products from. You can find the ID for a catalog by going to the **Catalogs** page. Look in the **Catalog ID** column beside the shortcode.
 
 `category_id` This attribute is used to show products from specific categories. Takes the category ID. To find the ID of a category, go to the **Categories** page and click on the category. The ID will show in your browser's address bar.
 
@@ -26,4 +28,4 @@ The insert-products shortcode takes the following attributes:
 
 `product_ids` This attribute is used to specify which individual products you want to show. Takes a comma-separated list of product IDs. To find the ID of a product, go to the **Products** page. The ID will show in the **Post ID** column (last column) of the table there. For example:
 
-`[insert-products catalogue_url="https://www.your-site.com/catalog-page/" product_ids="123,124,125"]`
+`[insert-products catalogue_url="https://example.com/studio/" product_ids="123,124,125"]`

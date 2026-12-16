@@ -4,7 +4,7 @@ slug: ultimate-product-catalog
 menu: user
 title: Translating with Poedit
 ---
-This is small guide on how to use Poedit to translate our plugin. For more info on translating our plugin, please see [here](translating).
+This is a short guide on how to use Poedit to translate our plugin. For more info on translating our plugin, please see [here](translating).
 
 To create a translation of our plugins, you can use a program called [Poedit](https://poedit.net/). Using the default .pot file that we provide, it's quite simple to create a translation file in the language of your choice. You can do the following:
 
@@ -14,4 +14,6 @@ To create a translation of our plugins, you can use a program called [Poedit](ht
 4. It will prompt you to choose the language of your translation. Choose the appropriate one and click **OK**.
 5. Now, for each translatable string, you'll be able to provide a translation in the **Translation** area.
 6. When you're done, click **File > Save As**. It will default the name of the translation to the correct language and country code for your language (for example: **fr_FR**). Make sure you add **ultimate-product-catalogue-** before the name (for example: `ultimate-product-catalogue-fr_FR.po`). Then save the file. This will create both the *.po* and *.mo* files.
-7. Upload these files to the **languages** folder. If you'd like us to include your translation in a future release of the plugin, please [contact us](../support/contact). 
+7. Upload these files to the **languages** folder. If you'd like us to include your translation in a future release of the plugin, please [contact us](../support/contact).
+
+Keep a backup of your translation outside the plugin directory before updating. Check both the public catalog and the editor after an update.

@@ -4,18 +4,13 @@ slug: ultimate-product-catalog
 menu: user
 title: upcp-search Shortcode
 ---
-The plugin comes with a shortcode to add a product search field to any page on your site (other than the catalog page). The shortcode is:
+Place the search form on a page that links to your catalog. Replace the URL with the public page containing the Display Product Catalog block or catalog shortcode.
 
-`[upcp-search catalogue_url="https://www.your-site.com/catalog-page/"]`
+`[upcp-search catalogue_url="https://example.com/studio/" search_label="Find a product" search_placeholder="Try Mug" submit_label="Find"]`
 
-## Attributes
+- `catalogue_url` sets the destination.
+- `search_label` is the text above the field.
+- `search_placeholder` is the hint inside the empty field.
+- `submit_label` sets the button text.
 
-The upcp-recent-products shortcode takes the following attributes:
-
-`catalogue_url` This attribute is required and makes it so that, when the search is submitted, the visitor is correctly redirected to the catalog page. Input the URL of the page on which you have placed the **Display Product Catalog** block or the **product-catalog** shortcode.
-
-`search_label` Lets you specify the text of the label for the search field.
-
-`search_placeholder` Lets you specify the text of the placeholder in the search field.
-
-`submit_label` Lets you specify the text of the submit button.
+Test with a word that matches only one product. In 5.7.0 the form can open the catalog without applying the term, even when name search is enabled. If all products appear, enable **Product Search > Name** in **Product Catalog > Settings > Basic** and use the [catalog sidebar search](../catalogs/filtering). For a fixed link to a selection, try `/studio/?prod_name=Mug` with your own page path and term.
