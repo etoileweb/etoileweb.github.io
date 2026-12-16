@@ -4,43 +4,22 @@ slug: order-tracking
 menu: user
 title: Create and Edit Emails
 ---
-To create or edit an email, go to the **Notifications** area of the **Settings** page. Here you will see a table with all your existing emails as well as a button to add a new one. The plugin comes with a few default emails, which you can modify to your liking, use as-is or remove.
+In **Tracking → Settings → Notifications → Email Messages**, edit a row or choose **+ ADD**. Give the template a **Name** for your team, a **Subject** and a **Message**. Open the message editor, save the text and choose **Save Changes**. Then [assign the notification](notifications).
 
-![Screenshot of the Emails settings page](/img/{{ page.slug }}/otp-emails-table.png)
+[![Email Messages settings with the Default template, subject and message preview](/img/{{ page.slug }}/otp-emails-table.png)](/img/{{ page.slug }}/otp-emails-table.png)
 
-The process is the same to add or modify an email. You need to fill in the following for each:
+## Example
 
-- **Name**: The name you want to give to your email. This is used for you to identify the email when choosing which one you want to assign to a status or other notification.
-- **Subject**: The subject of the email that will be sent.
-- **Message**: The message or content of the email that will be sent.
+**Subject** — Repair `[order-number]` is now `[order-status]`
 
-![Screenshot of editing an email message](/img/{{ page.slug }}/otp-email-edit.png)
-
+**Message** — Your `[order-name]` was updated on `[order-time]`. Check progress at `[tracking-link]`.
 
 ## Order-Specific Information
 
-You can include order-specific information in the email message by making use of one of the following shortcodes:
+- `[order-name]`, `[order-number]` and `[order-status]` insert the order name, number and customer-facing status. `[order-time]` is the status update time.
+- `[order-notes]` inserts public notes and `[customer-notes]` inserts the customer's notes. Review who will receive them.
+- `[tracking-link]` requires **Status Tracking URL** in [Basic settings](../settings/basic). Treat the resulting link as private. [Login requirements](../settings/access) still apply.
+- With appropriate paid access and assignments, use `[customer-name]`, `[customer-number]`, `[customer-id]`, `[sales-rep]` or `[sales-rep-number]`. For a customer lookup use the number, since the ID is an internal record identifier.
+- Enclose a [custom field slug](../custom-fields/create) in brackets, for example `[repair-type]`.
 
-`[order-name]` The name of the order.
-
-`[order-number]` The order number.
-
-`[order-status]` The order status.
-
-`[order-notes]` The public notes for the order.
-
-`[customer-notes]` The customer notes for the order.
-
-`[order-time]` The time the order was created.
-
-`[tracking-link]` The URL of the tracking page for the order.
-
-`[customer-name]` The name of the assigned customer for the order.
-
-`[customer-id]` The ID of the assigned customer for the order.
-
-`[sales-rep]` The assigned sales rep for the order.
-
-`[custom-field]` You can also include a custom field value in the email by placing the slug of the custom field within the square brackets. For example, if the slug of your custom field is **order-quantity**, then you would use `[order-quantity]`
-
-When you're done creating/editing your emails, make sure to click the **Save Changes** button to save your changes.
+These placeholders belong in a notification template. For a page, use [form shortcodes](../blocks-shortcodes/).

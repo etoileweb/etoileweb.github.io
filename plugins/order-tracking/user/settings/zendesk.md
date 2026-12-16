@@ -4,46 +4,22 @@ slug: order-tracking
 menu: user
 title: Zendesk Settings
 ---
-The Order Tracking plugin comes with a Zendesk integration feature that automatically takes any new tickets that you get via Zendesk and creates a corresponding order in the plugin. To enable this, go to **Settings > Zendesk** and toggle on the switch for **Zendesk Integration**.
+**Premium or Ultimate.** A signed Zendesk webhook creates or updates a tracking order for a ticket. You need a Zendesk account with webhook access and a site authorized for [Production](../premium/activate). Review any provider charges and decide which ticket details can appear on a tracking page.
 
-![Screenshot of Zendesk integration](/img/{{ page.slug }}/otp-zendesk-1.png)
+## <a id="linking-your-zendesk-account"></a>Replace the old integration
 
-To make sure fake tickets can't be created by a third party, you should also provide your Zendesk API Key.
+1. Create the [order statuses](../orders/statuses) you need. In **Tracking → Settings → Zendesk**, enable **Zendesk Integration**. Copy the REST address displayed for this site, normally `/wp-json/order-tracking-zendesk/v1/webhook`.
+2. Configure the Zendesk webhook to send signed JSON by **POST** to that HTTPS address for the ticket events you choose. Replace the old query-string integration. **Legacy Zendesk API Key** is unused.
+3. Enter the webhook's **Zendesk Signing Secret** in WordPress. Under **Zendesk Status Mappings**, choose **+ ADD** for each incoming value. For example, map `open` to *Assessment* and `solved` to *Ready / Complete*. Save changes.
 
-## Linking Your Zendesk Account
+[![Zendesk signing secret field and Add control for mapping Zendesk statuses to existing order statuses](/img/{{ page.slug }}/otp-zendesk-1.png)](/img/{{ page.slug }}/otp-zendesk-1.png)
 
-After enabling Zendesk integration in the plugin settings, log in to your Zendesk **Admin** settings area, click on the **Extensions** menu item and then click the **add target** link.
+## Check the event body
 
-![Screenshot of Zendesk integration](/img/{{ page.slug }}/otp-zendesk-2.png)
+**The sample shown in Helper 0.4.0 omits a required field.** Supply `event_timestamp` from the actual ticket event. This example illustrates the data after substitution. Replace every sample value dynamically.
 
-Select the **HTTP target** option from the list of available options. Enter a title (ex. Status Tracking ticket created), leave the method as **GET** and the **Basic Authentication** box unchecked. Next, for the URL enter the following:
+`{"ticket_id": 2041, "title": "Turntable repair", "status": "open", "event_timestamp": "2026-12-10T14:30:00Z"}`
 
-`http://example.com?Action=Zendesk_Order_Created`
+Include `requester_email` only if needed. Zendesk must also supply its webhook invocation ID, signature and signature timestamp headers. The signature timestamp is separate from the ticket event time. The plugin accepts a parseable date or Unix time in seconds or milliseconds for the event.
 
-Be sure to replace example.com with the URL of your website. Next, change the dropdown box from **Test Target** to **Create Target** and click the **Submit** button.
-
-Go back to the **Extensions** menu item and then click the **add target** link again. Select the **HTTP target** option from the list of available options. Enter a title (ex. Status Tracking ticket updated), leave the method as **GET** and the **Basic Authentication** box unchecked. Next, for the URL enter the following:
-
-`http://example.com?Action=Zendesk_Order_Updated`
-
-Be sure to replace example.com with the URL of your website. Next, change the dropdown box from **Test Target** to **Create Target** and click the **Submit** button.
-
-Next, click on the **Triggers** menu item, and then click the **Add trigger** button.
-
-![Screenshot of Zendesk integration](/img/{{ page.slug }}/otp-zendesk-3.png)
-
-Now create a trigger that fires when a ticket is created, using these settings.
-
-![Screenshot of Zendesk integration](/img/{{ page.slug }}/otp-zendesk-4.png)
-
-![Screenshot of Zendesk integration](/img/{{ page.slug }}/otp-zendesk-5.png)
-
-Then create another trigger that will fire when a ticket is updated, with these settings.
-
-![Screenshot of Zendesk integration](/img/{{ page.slug }}/otp-zendesk-6.png)
-
-![Screenshot of Zendesk integration](/img/{{ page.slug }}/otp-zendesk-7.png)
-
-That's it!
-
-There should now be an order created each time a ticket is submitted to you via Zendesk, and the status of that ticket should automatically update on your website tracking form each time you update the status of the ticket via Zendesk.
+Use a fictional ticket to verify creation and a later mapped update on the same ticket ID. If a request fails, check for missing fields, mismatched signing settings, a clock difference over five minutes or an unmapped status. After an interruption, compare the current ticket and order before resuming. Earlier events may require manual reconciliation.

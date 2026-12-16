@@ -2,14 +2,8 @@
 layout: default
 slug: order-tracking
 menu: user
-title: Contact Us 
+title: Contact Us
 ---
-We've tried to make this documentation as thorough and accessible as possible. Neverthless, if you find yourself with a question or issue, for which you can't find an answer here, then please feel free to reach out to us for support. 
+Use the [WordPress.org support forum](https://wordpress.org/support/plugin/order-tracking/) for Free questions or the [Etoile Web Design support center](https://www.etoilewebdesign.com/support-center/) for paid support.
 
-[Visit our support center to contact us](https://www.etoilewebdesign.com/support-center/)
-
-Our support is handled via email, Monday to Friday, 9am to 5pm EST (North American Eastern Standard Time). 
-
-Premium customers receive first priority and, under normal circustamces, should usually receive a response in 8 business hours or less. Other emails are replied to after this and should usually receive a response within 3 business days, depending on support volume.
-
-Please make sure to provide us with as much detail as you can for any issue you are facing, as well as the URL to your website and any screenshots that might help.
+Include your WordPress, PHP, Order Tracking, Helper and WooCommerce versions where relevant. Describe the steps, expected result and exact message. The [license panel](../premium/activate) can provide a redacted support record. Review it before sharing privately. Leave keys, private links, credentials and customer records out of screenshots and public posts.

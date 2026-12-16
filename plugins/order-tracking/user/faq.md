@@ -4,48 +4,48 @@ slug: order-tracking
 menu: user
 title: Frequently Asked Questions
 ---
-Quick answers to your most common questions. Anything missing? [Let us know](https://www.etoilewebdesign.com/support-center/).
+## <a name="shortcode"></a>Is there a shortcode to display the tracking form?
 
-## <a name="shortcode"></a>Is there a shortcode to display the order tracking form?
+Use [`[tracking-form]`](blocks-shortcodes/tracking-form-shortcode). For a compact input that sends a visitor to the results page, use [Order Number Search](blocks-shortcodes/order-number-search).
 
-Yes, you can use the `[tracking-form]` shortcode. For more info, see [here](blocks-shortcodes/tracking-form-shortcode).
+## <a name="block"></a>Is there a Gutenberg block to display the tracking form?
 
-## <a name="block"></a>Is there a Gutenberg block to display the order tracking form?
-
-Yes, you can search for the **Tracking Form** block. Alternatively, you'll find it in its own block category/section called **Order Tracking**. For more info, see [here](blocks-shortcodes/tracking-form-block).
+Yes. Insert [Tracking Form](blocks-shortcodes/tracking-form-block) and leave **Show Orders?** off for a single lookup.
 
 ## <a name="google-map"></a>How do I add a map to the tracking page?
 
-You first need to make sure the **Tracking Map** choice is selected for the **Order Information Displayed** option in the Basic area of the Settings page. Then you need to provide your Google Maps API key in the designated area, also in the Basic area of the Settings page. 
+With Premium, configure [locations, coordinates and a Google Maps API key](orders/locations). For carrier events, see [EasyPost](orders/carrier-tracking).
 
-Then you need to make sure you have provided latitude and longitude coordinates for your locations.
+## <a name="sales-reps"></a>Can sales reps manage and create their own orders?
 
-After this, when you set an order to a specific location, that location will show on a map on the tracking results page.
+Yes. [Link a rep to a WordPress user](sales-reps/wordpress-user) with Premium. Test the rep's assigned orders using that account.
 
-## <a name="sales-reps"></a>Can Sales Reps manage and create their own orders?
+## <a name="customer"></a>Can a customer see their orders without entering a number?
 
-Yes. You just need to associate the sales rep with an existing WordPress user account and then they will have access to their own customized dashboard in the WordPress admin. For more info, please see [here](sales-reps/wordpress-user).
-
-## <a name="customer"></a>Is it possible for my customer to view their orders without entering the ID?
-
-Yes. You just need to associate the customer with an existing WordPress user account. Then, when they log in and go to the page with the customer tracking form on it, they will automatically see all of their orders. For more info, please see [here](customers/wordpress-user).
+[Link their WordPress account](customers/wordpress-user) and publish the Customer Form. A manual lookup requires verification even on a public tracking site.
 
 ## <a name="wpml"></a>Is this compatible with WPML?
 
-Yes. All the strings/labels are localized in the code. As such, they will be picked up by WPML's String Translation tool for easy direct translating. 
+Use [translation tools](labelling/translating) for localized strings. Check your own status names and template content separately.
 
-For more info on translating the plugin, please see [here](labelling/translating).
+## <a name="custom-fields"></a>Can I add extra fields?
 
-## <a name="custom-fields"></a>Can I add extra fields to my orders?
+Premium adds [custom fields](custom-fields/). File and image fields are unavailable on the customer order form.
 
-Yes, the premium version of the plugin includes the **Custom Fields** feature, which lets you add extra fields to your orders and to the customer order form. For more info, see [here](custom-fields).
+## <a name="trial"></a>Do you offer a free trial?
 
-## <a name="trial"></a> Do you offer a free trial of the premium version?
+Eligible sites can [try Premium for seven days](premium/trial). Ultimate features require a separate subscription.
 
-Yes, we do! For info on how to activate the free trial, please see [here](premium/trial).
+## Why can a visitor see an order but not change a note?
 
-## <a name="support"></a> How do I contact support?
+Public tracking is read-only. Review [note permissions](settings/access) and test with an authorized account or the current private link in email mode.
 
-For more info on contacting support, please see [here](support/contact).
+## Why did a paid form or menu disappear?
+
+Check [plugin versions and license status](premium/activate). If Settings is missing even for the administrator, record your active plugins and versions and [contact support](support/contact). Avoid reinstalling to reset a trial.
+
+## <a name="support"></a>How do I contact support?
+
+See [support options](support/contact).
 
 {% include faq/refund.md %}

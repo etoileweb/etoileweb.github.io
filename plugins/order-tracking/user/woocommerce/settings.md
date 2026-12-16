@@ -4,35 +4,18 @@ slug: order-tracking
 menu: user
 title: WooCommerce Integration Settings
 ---
-There are several extra settings that let you fine tune the WooCommerce integration available in this plugin.
+Open **Tracking → Settings → WooCommerce** and enable [WooCommerce Integration](./) to see the related options.
 
-![Screenshot of WooCommerce settings](/img/{{ page.slug }}/otp-woocommerce-1.png)
+## Order numbers and display
 
-### WooCommerce Prefix
+<a id="woocommerce-prefix"></a>**WooCommerce Prefix** adds text before the internal WooCommerce ID. Unless <a id="disable-woocommerce-random-suffix"></a>**Disable WooCommerce Random Suffix** is on, four random characters are added. For internal ID 2041 and prefix `WEB-`, one possible number is `WEB-2041a7k2`. A custom storefront number can differ. Check for duplicates before disabling the suffix.
 
-What prefix, if any, should be added to the automatically-generated WooCommerce order numbers?
+Use <a id="show-tracking-on-order-page"></a>**Show Tracking On Order Page** for order details and **Show Tracking On View Order Page** for the account view. Confirm the [Status Tracking URL](../settings/basic) and test as the buyer. <a id="location-dropdown-for-woocommerce-orders"></a>**Location Dropdown for WooCommerce Orders** adds location selection to the WooCommerce order screen.
 
-### Disable WooCommerce Random Suffix
+## Map or replace statuses
 
-By default, our plugin adds a random string of characters to the WooCommerce order number. Toggle this option on to disable that feature.
+Map Completed, Unpaid, Processing, Cancelled, On-Hold, Failed and Refunded to the stages your site uses. For example, map Processing to *In Service* and Completed to *Ready / Complete*. Check the mapping in both directions before relying on it. Multiple WooCommerce states mapped to the same label can make the reverse choice unclear.
 
-### Show Tracking On Order Page
+<a id="replace-woocommerce-statuses-with-status-tracking-statuses"></a>**Replace WooCommerce Statuses with Status Tracking Statuses** changes the available statuses. Test order lists, checkout and other store extensions on a copy before enabling it.
 
-Should order status information from our plugin be displayed on the WooCommerce order page?
-
-### Location Dropdown for WooCommerce Orders
-
-Should a location dropdown be added to the WooCommerce order edit screen?
-
-### Replace WooCommerce Statuses with Status Tracking Statuses
-
-Should the statuses from our plugin replace the default WooCommerce statuses?
-
-### Disable Revert WooCommerce Statuses on Deactivation
-
-By default, when this plugin is deactivated, WooCommerce orders will have their statuses returned to one of the WooCommerce default statuses. Toggling this option on disables this feature (so the status is left unchanged). Using this option could result in orders with custom statuses being hidden from the WooCommerce admin orders table after deactivation.
-
-### WooCommerce Order Statuses
-
-There are several options here that let you choose a corresponding order status that you have created in our plugin to match with the default WooCommerce statuses. This will create a seamless sync and automatically update the statuses across both plugins at the same time (i.e. if you update the status of an order in our plugin, it will automatically update the status of the same order on the WooCommerce side to the chosen associated status). 
-
+<a id="disable-revert-woocommerce-statuses-on-deactivation"></a>**Disable Revert WooCommerce Statuses on Deactivation** opts out of the normal attempt to restore standard statuses. Orders left with custom statuses may disappear from WooCommerce lists. Back up and check affected orders before and after deactivation. See [synchronization troubleshooting](faq).

@@ -2,28 +2,12 @@
 layout: default
 slug: order-tracking
 menu: user
-title: Add Tracking Form to a Page
+title: Add a Tracking Form to a Page
 ---
-To add the tracking form to a page, you can use either the included Gutenberg block or shortcode.
+1. In **Pages**, create or edit a page. Insert the [Tracking Form block](../blocks-shortcodes/tracking-form-block), or use a **Shortcode** block containing `[tracking-form]`. One method is enough.
+2. Publish or update the page. Copy its public address into **Tracking → Settings → Basic → Status Tracking URL** and save.
+3. Open the page in a signed-out window. Enter a [sample order number](create) and choose **Track**. Supply the order email or sign in if [access settings](../settings/access) require it.
 
-For the Gutenberg block, on the page edit screen, just click the + button to add a new block, search for **tracking** and add the **Tracking Form** block to the page.
+[![Public tracking form with the Order Number field and Track button](/img/{{ page.slug }}/otp-tracking-form.png)](/img/{{ page.slug }}/otp-tracking-form.png)
 
-You will see an option in the right sidebar that lets you choose whether or not you want to show all orders. Choosing **Yes** will display all orders in a list, instead of the input to enter and search for an order number.
-
-![Gif of adding the Tracking Form block](/img/{{ page.slug }}/otp-add-tracking-form-block.gif)
-
-[More information about the block](../blocks-shortcodes/tracking-form-block).
-
-You can also add the tracking form to your page using the following shortcode:
-
-`[tracking-form]`
-
-To use this shortcode on the page edit screen, just click the + button and add a new shortcode block to the page. Then write or paste in the above shortcode.
-
-![Gif of adding the shortcode](/img/{{ page.slug }}/otp-add-tracking-form-shortcode.gif)
-
-You can view more information and all the available shortcode attributes [here](../blocks-shortcodes/tracking-form-shortcode).
-
-## Email Verification
-
-If you'd like to add an extra layer of security to your tracking form, you can enable the **Email Verification** option found in the **Basic** area of the **Settings** page. This will make it so someone has to input both the order number and the email address associated with the order to view it.
+Want a search box elsewhere on your site? Point [Order Number Search](../blocks-shortcodes/order-number-search) at this page. If the form is missing, confirm you used the published page URL and clear cached copies.

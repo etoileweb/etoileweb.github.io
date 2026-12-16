@@ -2,19 +2,22 @@
 layout: default
 slug: order-tracking
 menu: user
-title: Troubleshooting WooCommerce FAQs
+title: Troubleshooting WooCommerce
 ---
-## I created a new order in WooCommerce, but it is not showing up in this plugin.
+## Why is a new order missing?
 
-A corresponding order is automatically created in this plugin only for orders that are placed via WooCommerce checkout on (the front end of) your website. Any orders manually created in the WooCommerce admin are not automatically added to this plugin.
+Check [Helper access](../premium/activate), the integration switch and the saved mappings. Check that the checkout completed and the order is no longer a draft. A new WooCommerce order can also be picked up outside checkout if WooCommerce sends the creation event with an eligible order. Existing orders do not get a bulk backfill.
 
-## Is it possible to make the automatically-created order in this plugin have the exact same order number as in WooCommerce?
+## Why do the numbers differ?
 
-Yes, this is definitely possible. To do this, just make sure to leave the **WooCommerce Prefix** option blank and to toggle on the **Disable WooCommerce Random Suffix** option, both found in the [WooCommerce integration settings](settings).
+The [tracking number](settings) is based on the internal WooCommerce ID. A blank prefix and disabled random suffix can match the internal ID. A numbering extension can display something else. Check the linked record before creating another one.
 
-## Will this automatically sync/add past WooCommerce orders?
+## Why did a status change only on one side?
 
-It will not. Only new orders placed via WooCommerce checkout on (the front end of) your website while our plugin is activated will be be automatically added/created.
+Check that both statuses still exist and the [mapping](settings) is correct. Local and staging sites can receive WooCommerce updates while outbound changes and related customer alerts remain paused. On a live site verify **Production**, license state and scheduled tasks. Check both saved statuses before retrying.
 
+If a synchronization warning remains, an administrator should resolve the stated storage or access issue and reconcile the current status where offered. A matching status alone cannot confirm retry cleanup. Review any failure notice before trying again. Avoid repeated saves that could trigger messages.
 
-For help and support, please see [here](../support).
+## Why are tracking details missing?
+
+Check the [tracking page](../orders/add-tracking-form-to-page), access mode and buyer association. For parcels, check [native shipment eligibility](shipments). For persistent issues, send [support](../support/contact) the versions, environment and exact message without private order details.

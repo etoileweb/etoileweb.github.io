@@ -4,27 +4,21 @@ slug: order-tracking
 menu: user
 title: Create an Order
 ---
-To create a new order in your WordPress admin, go to the **Orders** page and click the **Add New** button. You'll see the following page:
+1. Open **Tracking → Orders → Add New**. Give the order a descriptive **Order Name** and a unique **Order Number**. Customers use the number to track the order. The internal record ID is different.
+2. Enter a customer email for [email verification](../settings/access) or notifications. Select a [status](statuses). Premium sites can select a location, customer and sales rep. Ultimate adds the phone field shown below. Configure [SMS](../notifications/sms) separately.
+3. **Show in Admin Table?** determines whether staff see the order in the list. Use **Public Order Notes** for information visitors may see and **Private Order Notes** for internal information.
+4. Choose **Save Order**. Visit your [tracking page](add-tracking-form-to-page) and check the result. To change progress later, edit the row, select the new status and choose **Update Order**.
 
-![Screenshot of the Add New Order page](/img/{{ page.slug }}/otp-add-new-order.png)
+[![Order Details fields including number, email, status, Premium assignments and admin table visibility](/img/{{ page.slug }}/otp-add-new-order.png)](/img/{{ page.slug }}/otp-add-new-order.png)
 
-Start by filling in the **Order Details** section, which includes:
+## Status history
 
-- **Order Name**
-- **Order Number**: This is what will be used to track the order on the front end.
-- **Email**: The email address associated with the order. This is where the status update notifications will be sent.
-- **Status**: The current status of the order.
-- **Location**: The current location of the order.
-- **Customer**: You can use this to assign this order to a customer.
-- **Sales Rep**: You can use this to assign this order to a sales rep.
-- **Show in Admin Table**: Setting this to **No** is the same as hiding an order. It will not show on the **Orders** page unless you toggle on **Include Hidden Orders**.
+Review the **Statuses** section on the edit screen before removing a history entry. Deleting an entry affects the recorded timeline and may change [analytics](workflow-analytics).
 
-The **Notes** section is where you can modify the public, private and customer order notes. Public and customer order notes are visible on the front end. Private order notes are only visible here and are for internal use.
+Here is another workshop order. The customer can enter order number `MW-2041` to see the repair move from *Received* to *Assessment*, *In Service* and *Quality Check*. The fields shown depend on [Basic settings](../settings/basic).
 
-The **Statuses** section shows all past statuses for this order. Here you can delete any statuses that you no longer want to display.
-
-Once you click the **Save Order** button at the top, your order will be published.
+[![Tracking result for turntable repair MW-2041 showing the four recorded status updates](/img/{{ page.slug }}/otp-tracking-result.png)](/img/{{ page.slug }}/otp-tracking-result.png)
 
 ## Premium Features
 
-If you have the premium version of the plugin, then, on the right of the order edit screen, you'll see an extra section called **Custom Fields** where you'll be able to fill in values for this order for each of the custom fields you have created. For more info about custom fields, please see [here](../custom-fields).
+Use [Custom Fields](../custom-fields/orders) for information such as repair type. For an order that requires payment, review [PayPal settings](../settings/payment).

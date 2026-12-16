@@ -2,18 +2,10 @@
 layout: default
 slug: order-tracking
 menu: user
-title: Locations
+title: Locations and Tracking Maps
 ---
-To create or edit locations, which you can then assign to orders, go to the **Locations** area of the Settings page. Here you will see a table with all your existing locations as well as a button to add a new one.
+**Premium or Ultimate.** Open **Tracking → Settings → Locations** and use **+ ADD**. Give each location a distinct name, for example *Workshop* or *Pickup desk*. For maps, supply latitude and longitude in the corresponding fields. Save, then [edit an order](create), select its **Location** and update the order.
 
-![Screenshot showing Locations admin screen](/img/{{ page.slug }}/otp-settings-locations.png)
+Under **Settings → Basic → Order Information Displayed**, choose **Location** to show the name. To include a map, choose **Tracking Map** and enter your **Google Maps API Key**. Check [Google Maps setup](https://developers.google.com/maps/documentation/javascript/get-api-key), billing, application restrictions and permitted domains for your account.
 
-The process is the same to add or edit a location. You need to fill in the following for each:
-
-- **Name**: The name you want to give to your location.
-- **Latitude**: Input the coordinates of the latitude of your location (e.g. 34.090670). This will allow it to show on the tracking map, if you're using that feature.
-- **Longitude**: Input the coordinates of the latitude of your location (e.g. -118.327278). This will allow it to show on the tracking map, if you're using that feature.
-
-When you're done creating/editing your locations, make sure to click the **Save Changes** button to save your changes.
-
-To set the location for an order, go to the order edit screen and use the **Location** dropdown to select which you want. For more info, see [here](create). 
+A displayed map can send the visitor's browser request and configured coordinates to Google. Use locations appropriate for customers to see. For a blank map, confirm the order has a saved location, valid coordinates and a key configured for the published domain. The map represents your saved locations. For parcel scans, see [Carrier Tracking](carrier-tracking).

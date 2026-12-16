@@ -2,31 +2,27 @@
 layout: default
 slug: order-tracking
 menu: developer
-plugin_title: Order Tracking
 title: Order Tracking Developer Documentation
 ---
-The developer documentation is for coders who want to learn how to modify or extend the plugin with the available template system<!--, filters and hooks-->.
+For site configuration, use the [User Guide](../user/). Check [upgrade notes](../user/getting-started/upgrade) before carrying overrides forward to 3.8.0.
 
-*If you're not a coder, you're probably looking for the [User Guide](../user).*
+## <a id="templates"></a>Template overrides
 
-## Templates
+1. Find the template in the component that supplies it. Core templates such as `order-form.php` and `order-results.php` are in `wp-content/plugins/order-tracking/ewd-otp-templates/`. Since 3.7, paid templates such as `customer-name.php`, `customer-order-form.php` and `order-shipments.php` are in `wp-content/plugins/ewd-premium-helper/includes/otp/ewd-otp-templates/`.
+2. Copy only the file you need into `ewd-otp-templates/` in the active child theme. Keep its filename. For example, to customize the customer name row, copy the Helper's `customer-name.php` to `wp-content/themes/your-child-theme/ewd-otp-templates/customer-name.php`. For wording alone, try [Labelling](../user/labelling/) first.
+3. In the copy, adjust the markup and preserve escaping, form fields, verification values, hooks and result containers. The view checks the active theme, parent theme and component fallback in that order unless filters change the search. Paid templates still require current access.
+4. Test a public lookup, a failed lookup, a linked user, AJAX and full-page results. Compare overrides against the latest originals after each upgrade. Temporarily remove your override on staging to isolate a missing form field or shipment section.
 
-Starting with version 3.0.0 of {{ page.plugin_title }}, everything that displays on the front end of the plugin can be customized by creating your own template files (to modify and/or overwrite the existing templates files), which can be done as per the following: 
+The `ewd_otp_template_default_directory` filter receives the fallback directory, template name and view. `ewd_otp_template_directories` filters the ordered directory list. Keep the trailing slash. Use `ewd_otp_tracking_form_shortcode_atts` for tracking form attribute defaults. The `ewd_otp_insert_customer_order` action receives the order after a successful customer submission.
 
-1. To get started, you should have FTP access to your server (in the screenshots below, we’re using Cyberduck), so that you can download and upload files to your WordPress installation. Navigate to the templates folder for the plugin that you’re editing. For {{ page.plugin_title }}, you would click on **wp-content** > **plugins** > **order-tracking** > **ewd-otp-templates**.
+## REST API
 
-2. Next, find the template that you want to edit. In our case, we’re going to change the label on the customer name output to **Client Name**. To do this, we’ll download the **customer-name** template to our desktop.
+**Ultimate.** Under **Tracking → Settings → API → App API Keys**, use **Add Key** and select only the access your application needs. Use a server-side client over HTTPS. Keep the app key separate from the plugin license. Never put keys in page markup, shared URLs or logs.
 
-    ![Screenshot of Cyberduck](/img/{{ page.slug }}/otp-developer-templates-1.png)
+For v2 use an `Authorization` header with the Bearer scheme and the app key. Use WordPress's REST base for the site. For example, request 25 orders with `GET /wp-json/order-tracking/v2/orders?page=1&per_page=25` on a site using the usual REST path.
 
-3. Open up the file that you downloaded. You should see the HTML div that contains the structure, along with where the label is being added. We’ll add in our changes and then save that file.
+- The collection starts on page 1. The default page size is 50 and the maximum is 100. Follow `X-WP-TotalPages`. Use the internal numeric order ID for `GET /orders/{id}`.
+- Under the same v2 namespace, read `/order-statuses` and `/order-locations` for configured values. Update access is required for `POST /orders/{id}/status` with the `status` field or `POST /orders/{id}/location` with `location`. Test only against disposable orders and consider notification settings.
+- If a client receives 401, check header forwarding and key validity. For 403, check app permissions, Ultimate access and the Helper pairing. Native shipments and EasyPost carrier events are separate from this API.
 
-    ![Screenshot of modified template code](/img/{{ page.slug }}/otp-developer-templates-2.png)
-
-4. Now we need to add that file to our server. Navigate to the child theme you’re using, or your active theme if you’re not using a child theme, and create a folder with the same name as the templates folder in the plugin, so **ewd-otp-templates** in our case.
-
-5. Upload the file you edited to that folder. The plugin will automatically use any templates with the same names found in your active theme’s folder. Once you’ve done that, you should see the modified label in the customer name output in the customer tracking results.
-
-    ![Screenshot of modified FAQ page output](/img/{{ page.slug }}/otp-developer-templates-3.png)
-
-That’s all it takes to edit or change any of the content displayed on the front end by {{ page.plugin_title }}!
+Legacy v1 clients still use the `apiKey` query parameter. A collection matching more than 1,000 orders returns an error. Move clients to paginated v2 reads and verify identifiers and permissions before retiring v1 usage.

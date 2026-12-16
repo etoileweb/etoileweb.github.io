@@ -4,17 +4,10 @@ slug: order-tracking
 menu: user
 title: Statuses
 ---
-To create or edit statuses, which you can then assign to orders, go to the **Statuses** area of the Settings page. Here you will see a table with all your existing statuses as well as a button to add a new one.
+In **Tracking → Settings → Statuses**, choose **+ ADD** or edit a row. Choose a distinct **Status**, a **% Complete** between 0 and 100, and the [Notification](../notifications/notifications) for that stage. Choose **Save Changes**.
 
-![Screenshot showing Statuses admin screen](/img/{{ page.slug }}/otp-settings-statuses.png)
+[![Received status at 10 percent with the Default notification and Internal Status set to No](/img/{{ page.slug }}/otp-settings-statuses.png)](/img/{{ page.slug }}/otp-settings-statuses.png)
 
-The process is the same to add or edit a status. You need to fill in the following for each:
+Use **Internal Status** for steps staff track privately. For example, an internal parts check can leave the last public status visible to the customer. Test visible history before using internal stages with real orders.
 
-- **Status**: The name you want to give to your status.
-- **% Complete**: Set, in percent, how far along the order is when set to this status. This decides how full the tracking graphic appears on the front end. ***Please make sure that you have both a 0% status and a 100% status, and that you do not have multiple statuses with the same percentage.***
-- **Email**: Which email should be sent out when an order is changed to this status. Can be an email created in this plugin or from the [Ultimate WP Mail plugin](https://wordpress.org/plugins/ultimate-wp-mail). For more info about emails in the Order Tracking plugin, please see [here](../emails).
-- **Internal Status**: If this is set to **Yes**, then the customer will not receive notification if their order is set to this status. 
-
-When you're done creating/editing your statuses, make sure to click the **Save Changes** button to save your changes.
-
-To set the status for an order, go to the order edit screen and use the **Status** dropdown to select which you want. For more info, see [here](create). 
+Percentages affect the progress display only. Check for duplicate or empty names, identical percentages and a missing 100% stage. [Starter workflows](../getting-started/setup) replace the list. Review existing orders and [WooCommerce mappings](../woocommerce/settings) before deleting or renaming stages. [Workflow Analytics](workflow-analytics) groups the names recorded at the time.

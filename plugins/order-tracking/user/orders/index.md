@@ -4,17 +4,12 @@ slug: order-tracking
 menu: user
 title: Orders
 ---
-Go to the **Orders** page in plugin admin area to find all of your Orders.
+Go to **Tracking → Orders**. Filter by status or date, or use **Search and Filter** to locate a record. To update a batch, check the rows, choose **Set To** for the desired status and apply the action. Check [notification frequency](../notifications/notifications) before updating multiple orders.
 
-![Screenshot of the Order Tracking Orders tab](/img/{{ page.slug }}/otp-orders-tab.png)
+[![Eight workshop orders with status filters, bulk actions, order numbers and updated dates](/img/{{ page.slug }}/otp-orders-tab.png)](/img/{{ page.slug }}/otp-orders-tab.png)
 
-Here you will see an overview of all your orders, including the order number, order name, order status, customer notes and updated date. If you have many orders, the list may be broken up into multiple pages. 
+Use **Edit** on the order row to change details and **Print** for a copy. **Hide** controls the admin listing. Use **Search and Filter → Include Hidden Orders** to find hidden rows. Hiding an order does not protect the tracking page or erase the order. **Delete** removes the record. Back up first.
 
-You can sort the orders by number, name, status or updated date simply by clicking the column heading. You can also search for an order number or filter the orders by a specific status or time period.
-
-To edit an order, just click on the word **Edit** under the order number. You can also delete an order in this same place.
-
-The **Hide** option removes the order from this list. This helps to keep your list organized if you have orders that are complete, but that you need to keep for some reason. To show hidden orders, just toggle on the **Include Hidden Orders** switch above the table.
-
-To [create a new order](create), click the **Add New** button at the top.
-
+- [Create an order](create), [configure statuses](statuses) and [publish a tracking form](add-tracking-form-to-page)
+- Premium — [Locations](locations), [export](export) and [import](import)
+- Ultimate — [Workflow Analytics](workflow-analytics) and [Carrier Tracking](carrier-tracking)

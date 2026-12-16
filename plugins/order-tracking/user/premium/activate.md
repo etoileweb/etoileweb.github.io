@@ -2,40 +2,31 @@
 layout: default
 slug: order-tracking
 menu: user
-plugin_title: Order Tracking
-title: Activate Premium or Ultimate Version
+title: Activate Premium or Ultimate
 ---
-To activate the premium version of the plugin, you need to download the **Etoile Web Design Premium Premium Helper** plugin. You can do so by clicking the **Visit our website** link in the plugin dashboard.
+## Install the Helper
 
-![Screenshot of the visit our website link](/img/{{ page.slug }}/otp-ewdph-1.png)
+1. Keep the [Order Tracking plugin](../getting-started/install) active. Check **Plugins → Installed Plugins** for an existing shared Helper before adding one.
+2. For Order Tracking 3.8.0, use version 0.4.0 of [EWD Premium Helper](https://etoilewebdesign.com/downloads/ewd-premium-helper.zip). The Helper needs WordPress 6.0 or later and PHP 7.4 or later. Verify the version offered before installing.
+3. In **Plugins → Add New Plugin → Upload Plugin**, choose the ZIP and select **Install Now**. Activate it. For an existing installation, [review the upgrade sequence](../getting-started/upgrade) before replacing the installed copy.
 
-Alternatively, you can download it directly [here](https://etoilewebdesign.com/downloads/ewd-premium-helper.zip).
+## Verify a key
 
-To install the helper plugin:
+Open **Tracking → Dashboard → License status → View license details and actions**. Under **Premium or Ultimate license**, enter your key in **Replacement license key** and select **Validate and replace**. The Helper sends the product identifier, key, site address and verification request to Etoile Web Design. Check **Current access**, the license type and the reason shown.
 
-1. Go to the **Plugins** page in your WordPress admin area.
-2. Click the **Add New** link at the top of the page, and then the **Upload Plugin** button on the next page.
-3. Locate the plugin on your computer and select it.
-4. Click **Install Now** and then activate the plugin.
+[![Replacement license key field with Validate and replace, Check saved key and Delete saved key actions](/img/{{ page.slug }}/otp-license-actions.png)](/img/{{ page.slug }}/otp-license-actions.png)
 
-Once the helper plugin is installed and activated, return to the {{ page.plugin_title }} dashboard where you will now see a field in which you can enter the product key you received.
+Use **Check saved key** to retry verification for the existing site. **Delete saved key** removes the saved credential. Only use **Additional lifetime Premium license (optional)** if you own a separate Premium lifetime key and want Premium access when Ultimate ends. It does not extend Ultimate.
 
-![Screenshot of the enter key field](/img/{{ page.slug }}/otp-enter-key.png)
+## Operating environment
 
-## Premium
+Select the environment that matches the site and choose **Save environment**. On a live site, **Production** allows eligible outbound operations such as SMS, WooCommerce write-back and carrier requests. Detected local, development and staging sites keep production operations paused. Changing the selection does not replay missed work.
 
-If you purchased a premium license, enter your key here and click the **Unlock Premium** button. This will instantly activate the premium version and give you access to all of its features.
+[![Local operating environment selector and Download redacted support record button](/img/{{ page.slug }}/otp-environment.png)](/img/{{ page.slug }}/otp-environment.png)
 
-If you happen to get a message saying the key was invalid, try entering it again, making sure to type it in manually, as, sometimes, copy/pasting it can bring in extra spaces, etc.
+## When access changes
 
-## Ultimate
-
-If you purchased an ultimate license, the process is the same. Enter your key here and click the **Unlock** button. This will instantly activate the ultimate version and give you access to all of its features.
-
-If you are currently using the premium version, then you will see the following text above the key field:
-
-> Thanks for being a premium user! If you're looking to upgrade to our ultimate version, enter your new product key below.
-
-However, if you are currently using the free version, then the enter key field will request that you unlock premium. Do not worry about this text. Entering your ultimate key will certainly unlock all ultimate features.
-
-If you happen to get a message saying the key was invalid, try entering it again, making sure to type it in manually, as, sometimes, copy/pasting it can bring in extra spaces, etc.
+- **Active using recent verification** means a recent successful check is still valid. Checks normally run daily. Temporary failures can retry after an hour. Cached access lasts at most seven days after successful verification, subject to earlier expiry or rejection. Check the displayed deadline and WordPress scheduled tasks.
+- **Legacy validation period** or **Trial active** uses the original deadline. Reinstalling does not restart it. Lifetime Premium access is separate from support and update coverage. Ultimate access depends on its subscription expiry.
+- If verification fails after a move, check the site address, plugin versions and license allowance. Use **Download redacted support record** and [contact support](../support/contact) if needed. Never send your key.
+- An inactive or incompatible Helper or loss of paid access can remove paid forms and integrations. Saved orders and settings remain. The saved **Require Login** setting can still restrict orders even when its paid control is unavailable. Verify the public page and [access rules](../settings/access) before continuing.

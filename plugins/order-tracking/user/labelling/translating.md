@@ -4,7 +4,7 @@ slug: order-tracking
 menu: user
 title: Translating
 ---
-All of the static labels/strings that appear on the front end of this plugin are localized in the code. This means they are ready to be translated and can be found and identified as such by any translation plugins (e.g. WPML). 
+For static interface text, use a WordPress translation tool that supports the `order-tracking` text domain. Since 3.7, some templates and strings come from EWD Premium Helper. Check both plugins when scanning for strings. For wording set on your site, see [Labelling](./).
 
 *More info on WordPress localization can be found [here](https://developer.wordpress.org/plugins/internationalization/localization/).*
 
@@ -35,9 +35,9 @@ If you have your WordPress site set to any of those languages, then the plugin w
 
 ## Create Your Own Translation
 
-If your language is not included and you would like to create the translation yourself, or you would like to modify an existing translation, we've included an up-to-date .pot file in the **languages** folder. You can open this up in a program like [Poedit](https://poedit.net/) to create a new translation. 
+If your language is not included and you would like to create the translation yourself, or you would like to modify an existing translation, we've included an up-to-date .pot file in the **languages** folder. You can open this up in a program like [Poedit](https://poedit.net/) to create a new translation.
 
-We've put together a small guide on how to use Poedit to create a translation, which you can read [here](poedit). 
+We've put together a small guide on how to use Poedit to create a translation, which you can read [here](poedit).
 
 In order for WordPress and our plugin to properly recognize a new translation file you create, you must make sure to follow the naming convention of:
 

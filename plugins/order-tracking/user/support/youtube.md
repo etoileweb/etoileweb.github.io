@@ -2,9 +2,6 @@
 layout: default
 slug: order-tracking
 menu: user
-plugin_title: Order Tracking
 title: YouTube Tutorials
 ---
-We also offer a series of tutorial videos for the {{ page.plugin_title }} plugin, which can be viewed directly via our YouTube channel here: 
-
-[![YouTube tutorial playlist](https://img.youtube.com/vi/rMULYuPjVXU/0.jpg)](https://www.youtube.com/watch?v=rMULYuPjVXU&list=PLEndQUuhlvSqa6Txwj1-Ohw8Bj90CIRl0)
+[Watch the Order Tracking tutorial playlist](https://www.youtube.com/watch?v=rMULYuPjVXU&list=PLEndQUuhlvSqa6Txwj1-Ohw8Bj90CIRl0). Older videos may show previous menus. For current steps use the [walk-through](../getting-started/setup) or [upgrade guide](../getting-started/upgrade).

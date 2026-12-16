@@ -4,12 +4,8 @@ slug: order-tracking
 menu: user
 title: Order Tracking Documentation
 ---
-This user guide and developer documentation will help you use [Order Tracking](https://wordpress.org/plugins/order-tracking/), a plugin for implementing a full-featured order tracking system on your WordPress website.
+[Order Tracking](https://wordpress.org/plugins/order-tracking/) lets visitors check the progress of orders, repairs and projects on a WordPress site.
 
-The following help is divided into two sections, depending on your needs.
-
-## User Guide ##
-For help learning how to install the plugin, add orders and tracking to your site, and how to use all the available features, visit the [User Guide](user).
-
-## Developer Documentation ##
-For programmers interested in learning how to modify or extend the plugin with the available template system, <!--filters and hooks, -->visit the [Developer Documentation](developer).
+- [User Guide](user/) — create a workflow, publish a form and manage orders.
+- [Upgrade to 3.8.0](user/getting-started/upgrade) — check the Helper, access settings and integrations.
+- [Developer Documentation](developer/) — review template overrides and REST API changes.

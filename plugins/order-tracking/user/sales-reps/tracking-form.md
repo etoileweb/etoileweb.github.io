@@ -4,34 +4,18 @@ slug: order-tracking
 menu: user
 title: Sales Rep Tracking Form
 ---
-To add the sales rep tracking form to a page, you can use either the included Gutenberg block or shortcode.
+**Premium or Ultimate.** After [assigning an order](create), add the [Sales Rep Form block](../blocks-shortcodes/sales-rep-form-block) or [`[sales-rep-form]`](../blocks-shortcodes/sales-rep-form-shortcode) to a page and publish it.
 
-For the Gutenberg block, on the page edit screen, just click the + button to add a new block and add the **Sales Rep Form** block to the page.
-
-[More information about the block](../blocks-shortcodes/sales-rep-form-block).
-
-You can also add the sales rep tracking form to your page using the following shortcode:
-
-`[sales-rep-form]`
-
-To use this shortcode on the page edit screen, just click the + button and add a new shortcode block to the page. Then write or paste in the above shortcode.
-
-You can view more information and all the available shortcode attributes [here](../blocks-shortcodes/sales-rep-form-shortcode).
+[![Sales Rep lookup requiring the number and matching email](/img/{{ page.slug }}/otp-rep-lookup.png)](/img/{{ page.slug }}/otp-rep-lookup.png)
 
 ## Using the Form
 
-When your sales rep visits this page, they can enter their ID to view a table with all of their existing orders.
-
-![Screenshot of the front-end customer orders table](/img/{{ page.slug }}/otp-sales-rep-tracking-table.png)
-
-You can find the sales rep ID by going to the **Sales Reps** page. The ID shows in the first column there.
-
-![Screenshot of where to find the Customer ID](/img/{{ page.slug }}/otp-sales-rep-id.png)
+Test as a visitor. For example, enter `R88` and `taylor@example.org` if those are the values you saved. The results should include only orders assigned to this sales rep. A number on its own is insufficient. Use the email on the sales rep record, which may differ from an individual order's email.
 
 ### Email Verification
 
-If you'd like to add an extra layer of security to your tracking form, you can enable the **Email Verification** option found in the **Basic** area of the **Settings** page. This will make it so the sales rep has to input their ID as well as their email address to view their orders.
+A [linked user](wordpress-user) can open their list automatically. With **Require Login for Order Tracking**, use the authorized account. If orders are missing, check assignments and [access settings](../settings/access). If a large list is slow or unexpectedly empty, check the assignments in **Tracking → Orders** before recreating records. Ask your host to check for database or resource errors. To enable verified downloads, see [Export Orders](../orders/export).
 
 ## Linking to the Order Tracking Page
 
-In the table that shows all the orders assigned to a sales rep, it will display the associated order number for each order. It is possible to make this number a link that goes directly to the tracking page for that order. To do this, you just have to go to the **Basic** area of the **Settings** page and fill in the URL of your tracking page (the page on which you have placed the tracking form block or shortcode) in the **Status Tracking URL** field.
+To make each number a link to a separate results page, set **Status Tracking URL** to the page containing the full Tracking Form and enable **Disable AJAX Reloads** under [Basic settings](../settings/basic). Save and test the link as a visitor. The destination still checks access.

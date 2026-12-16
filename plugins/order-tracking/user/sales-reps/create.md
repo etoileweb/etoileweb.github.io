@@ -4,19 +4,8 @@ slug: order-tracking
 menu: user
 title: Create a Sales Rep
 ---
-To create a new sales rep, go to the **Sales Reps** page and click the **Add New** button. You'll see the following page:
+**Premium or Ultimate.** Go to **Tracking → Sales Reps → Add New**. Enter a unique **Number** such as `R88`, a name and the sales rep's email. Enter the first and last names separately. The phone field shown below requires Ultimate SMS access. To allow automatic lookup, [choose a WordPress account](wordpress-user). Choose **Save Sales Rep**.
 
-![Screenshot of the Add New Sales Rep page](/img/{{ page.slug }}/otp-add-new-sales-rep.png)
+[![Sales Rep details showing the number, contact information and WordPress account selector](/img/{{ page.slug }}/otp-add-new-sales-rep.png)](/img/{{ page.slug }}/otp-add-new-sales-rep.png)
 
-Start by filling in the **Sales Rep Details** section, which includes:
-
-- **First Name**
-- **Last Name**
-- **Email**: The email address associated with the sales rep. This is where the status update notifications will be sent, and will also be the email address they will have to input if you have the **Email Verification** setting enabled.
-- **Sales Rep WP Username**: Use this to associate this sales rep with an existing WordPress user account. For more info, please see [here](wordpress-user).
-
-Don't forget to click the **Save Sales Rep** button at the top when you are done.
-
-## Sales Rep Orders
-
-The **Sales Rep Orders** section displays all orders that are currently assigned to this sales rep.
+Edit or [create an order](../orders/create), choose the **Sales Rep** and save it. Test the [tracking form](tracking-form) with the number you entered and the email on the sales rep record. The internal database ID used in spreadsheets is a separate value.

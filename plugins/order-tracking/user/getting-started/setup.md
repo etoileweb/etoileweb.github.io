@@ -4,31 +4,24 @@ slug: order-tracking
 menu: user
 title: Walk-Through
 ---
-When you first activate the plugin, it will automatically run a walk-through that will help you create your first product(s) and first catalog, and then add that catalog to a page.
+On first activation the setup screen shows whether a tracking page is configured and which access mode applies. You can complete these steps in Free.
 
-![Screenshot of Order Tracking walk-through](/img/{{ page.slug }}/otp-walkthrough.png)
+## 1. Choose statuses
 
-The walk-through consists of four steps.
+Choose **Starter workflow**. General Order Tracking, Custom Production / Manufacturing, Repair / Service, B2B Fulfillment / Approval and Project / Application Status each supply a different list. For a repair shop, choose **Repair / Service** and select **Replace statuses with template**.
 
-1. **Statuses**: This lets you create new custom statuses, which you can then assign to your orders. 
+**This replaces the configured status list.** On a working site, review existing orders, notifications and integrations first. To keep your list, [edit individual statuses](../orders/statuses) instead. A percentage controls the graphic. It never moves an order automatically.
 
-2. **Add an Order Tracking Page**: This will create a new page on your WordPress site and place your tracking form on it.
+[![Repair workflow with six statuses from Received at 10% to Ready / Complete at 100%](/img/{{ page.slug }}/otp-walkthrough.png)](/img/{{ page.slug }}/otp-walkthrough.png)
 
-4. **Set Key Options**: Here you can configure a few of the main options in the plugin, such as which information to display when tracking an order, when to send notification emails, the tracking form instructions and whether or not to hide blank fields.
+## 2. Add an Order Tracking Page
 
-3. **Create an Order**: Here is where you can create your first order. You can enter the name, order number, associated email address and the status you want to assign to that order. You can create as many ordres as you would like here.
+Select **Next**, enter a title such as *Track a repair* and choose **Create Page**. This publishes the page and saves its URL. If you already have a page, [add the form manually](../orders/add-tracking-form-to-page) and set **Status Tracking URL**.
 
-If you'd like, you can re-run the walk-through at any time by going to the following URL in your WordPress admin:
+## 3. Set Key Options
 
-`admin.php?page=ewd-otp-getting-started`
+Select information suitable for your visitors. Choose a notification frequency and use **Save Options**. The walk-through’s **On Change** option corresponds to **On Save**. For status changes only, select **On Status Change** in [Basic settings](../settings/basic) after setup. Check [tracking access](../settings/access) before entering personal information.
 
-So, if, for example, your site domain is:
+## 4. Create an Order
 
-`https://www.my-site.com/`
-
-Then, to restart the walk-through, you would go to: 
-
-`https://www.my-site.com/admin.php?page=ewd-otp-getting-started`
-
-You're now ready to learn more about [Orders](../orders) and the available [blocks and shortcodes](../blocks-shortcodes).
-
+Enter a unique number such as `MW-2041`, a name such as *Turntable repair* and a starting status. Look up the number on the tracking page. If setup reports a missing page, check that the saved address opens the published page with the form.

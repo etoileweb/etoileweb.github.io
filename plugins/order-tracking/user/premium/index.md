@@ -2,15 +2,13 @@
 layout: default
 slug: order-tracking
 menu: user
-title: Premium & Ultimate Versions
+title: Free, Premium and Ultimate
 ---
-The premium version of Order Tracking extends the capabilities of the plugin with features including locations, customers and sales reps, WooCommerce integration, custom fields, extra email notification options, advanced styling and layout options, a customer order form, order payment options and much more. 
+**Free** includes standalone tracking, custom statuses, starter workflows, email notifications, a tracking page and email verification. Start with the [walk-through](../getting-started/setup).
 
-The ultimate version gives you the ability to send SMS notifications. These can be configured for order creation and status updates as well as for admin notifications.
+**[Premium](benefits)** adds customer and sales rep accounts, login requirements, front-end order submission, spreadsheets and other tools. **[Ultimate](ultimate-benefits)** includes Premium plus additional services and reports. Both editions use Order Tracking and the same EWD Premium Helper.
 
-For more info on the benefits of the premium and ultimate versions, how to buy them and how to activate them, please see the sections below.
-
-- [Benefits of Premium](benefits)
-- [Benefits of Ultimate](ultimate-benefits)
-- [How to Purchase](purchase)
-- [Activate Premium or Ultimate](activate)
+- [Compare purchase options](purchase)
+- [Install the Helper and activate a license](activate)
+- [Try Premium for seven days](trial)
+- [Update an existing installation](../getting-started/upgrade)

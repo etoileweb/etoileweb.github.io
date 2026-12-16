@@ -2,8 +2,13 @@
 layout: default
 slug: order-tracking
 menu: user
-title: Benefits of the Ultimate Version
+title: Benefits of Ultimate
 ---
-The ultimate version of our [WordPress Order Tracking Plugin](https://www.etoilewebdesign.com/plugins/order-tracking) comes with the ability to send SMS notifications. These can be configured for order creation and status updates as well as for admin notifications.
+An active Ultimate subscription includes [Premium](benefits). Use Order Tracking 3.8.0 with EWD Premium Helper 0.4.0 for the complete set below.
 
-For more info on how the SMS notifications can be used, please see [here](../notifications/sms).
+- [Workflow Analytics](../orders/workflow-analytics) shows current queues, known waiting times and median completed visits.
+- [Carrier Tracking](../orders/carrier-tracking) adds optional EasyPost updates to individual parcels. It requires a separately billed account and manual connection.
+- [SMS notifications](../notifications/sms) use your Ultimate purchase details and available credits.
+- [API access](../../developer/#rest-api) lets authorized applications read orders or make permitted updates.
+
+Credit balance and subscription expiry are separate. If the subscription ends, a separately verified lifetime Premium license can preserve Premium access. [Check your licenses](activate) before changing plans.

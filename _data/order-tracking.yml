@@ -18,6 +18,9 @@ user:
     - title: Walk-Through
       page: user/getting-started/setup
 
+    - title: Upgrade to 3.8.0
+      page: user/getting-started/upgrade
+
   - title: Orders
     page: user/orders
     flags: orders
@@ -40,12 +43,21 @@ user:
     - title: Import Orders
       page: user/orders/import
 
-  - title: Blocks and Shortcodes 
+    - title: Workflow Analytics (Ultimate)
+      page: user/orders/workflow-analytics
+
+    - title: Carrier Tracking (Ultimate)
+      page: user/orders/carrier-tracking
+
+  - title: Blocks and Shortcodes
     page: user/blocks-shortcodes
     flags: blocks-shortcodes
     items:
     - title: Tracking Form Block
       page: user/blocks-shortcodes/tracking-form-block
+
+    - title: Order Number Search
+      page: user/blocks-shortcodes/order-number-search
 
     - title: Customer Form Block
       page: user/blocks-shortcodes/customer-form-block
@@ -68,7 +80,7 @@ user:
     - title: customer-order Shortcode
       page: user/blocks-shortcodes/customer-order-shortcode
 
-  - title: Premium & Ultimate Versions
+  - title: Free, Premium and Ultimate
     page: user/premium
     flags: premium
     items:
@@ -85,7 +97,7 @@ user:
       page: user/premium/activate
 
     - title: Free 7-Day Trial
-      page: user/premium/trial      
+      page: user/premium/trial
 
   - title: Customers
     page: user/customers
@@ -116,7 +128,7 @@ user:
     - title: Associate Sales Rep with WordPress User
       page: user/sales-reps/wordpress-user
 
-  - title: Custom Fields 
+  - title: Custom Fields
     page: user/custom-fields
     flags: custom-fields
     items:
@@ -126,15 +138,18 @@ user:
     - title: Use with Orders
       page: user/custom-fields/orders
 
-  - title: WooCommerce Integration 
+  - title: WooCommerce Integration
     page: user/woocommerce
     flags: woocommerce
     items:
     - title: Enable
-      page: user/woocommerce/index
+      page: user/woocommerce/
 
     - title: Settings
       page: user/woocommerce/settings
+
+    - title: Native Shipments
+      page: user/woocommerce/shipments
 
     - title: Troubleshooting
       page: user/woocommerce/faq
@@ -162,6 +177,9 @@ user:
     - title: Basic Settings
       page: user/settings/basic
 
+    - title: Tracking Access and Notes
+      page: user/settings/access
+
     - title: Premium Settings
       page: user/settings/premium
 
@@ -176,7 +194,7 @@ user:
     flags: styling
     items:
     - title: Styling Options
-      page: user/styling/index
+      page: user/styling/
 
     - title: Custom CSS
       page: user/styling/css
@@ -186,7 +204,7 @@ user:
     flags: labelling
     items:
     - title: Labelling Options
-      page: user/labelling/index
+      page: user/labelling/
 
     - title: Translating
       page: user/labelling/translating
@@ -220,7 +238,7 @@ user:
     - title: Can Sales Reps manage and create their own orders?
       page: user/faq#sales-reps
 
-    - title: Is it possible for my customer to view their orders without entering the ID?
+    - title: Can customers see orders without entering a number?
       page: user/faq#customer
 
     - title: Is this compatible with WPML?

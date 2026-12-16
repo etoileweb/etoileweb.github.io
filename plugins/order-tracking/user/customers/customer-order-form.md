@@ -4,56 +4,17 @@ slug: order-tracking
 menu: user
 title: Customer Order Form
 ---
-The Order Tracking plugin comes with a feature that lets you place a customer order form on your website, which your customers can fill out to submit/create their own orders, which you can then update (status, etc.) in the admin.
+**Premium or Ultimate.** Let a visitor request a new job, such as a speaker repair. To view existing orders instead, use the [Customer Form](tracking-form).
 
-For the Gutenberg block, on the page edit screen, just click the + button to add a new block and add the **Customer Order Form** block to the page.
+1. Under **Tracking → Settings → Premium → Customer Order Form**, choose the starting status, number prefix or suffix, rep selection and [administrator notification](../notifications/notifications). Without a default status the form uses the first configured status.
+2. Add the [Customer Order Form block](../blocks-shortcodes/customer-order-form-block) or [customer-order shortcode](../blocks-shortcodes/customer-order-shortcode) and publish.
+3. Enter an order name, email, notes and any required [custom fields](../custom-fields/orders). With Ultimate SMS access, the form also requires **Order Phone Number**. Complete the verification challenge if configured.
+4. Submit once. Unless a redirect is configured, look for confirmation with a generated number. Check the new entry in **Tracking → Orders** before sharing it with a customer.
 
-[More information about the block](../blocks-shortcodes/customer-order-form-block).
+[![Customer Order Form with name, email, phone number, customer notes and Send Order button](/img/{{ page.slug }}/otp-customer-order-form.png)](/img/{{ page.slug }}/otp-customer-order-form.png)
 
-You can also add the customer order form to your page using the following shortcode:
+A linked customer account can supply the assignment. **Assign Orders to Customers** can also match an existing customer by email. Review the assignment before exposing private details.
 
-`[customer-order]`
+## If submission fails
 
-To use this shortcode on the page edit screen, just click the + button and add a new shortcode block to the page. Then write or paste in the above shortcode.
-
-You can view more information and all the available shortcode attributes [here](../blocks-shortcodes/customer-order-shortcode).
-
-## Using the Form
-
-When your customer visits this page, they will see a form that lets them fill in an order name and email address. 
-
-![Screenshot of the front-end customer order form](/img/{{ page.slug }}/otp-customer-order-form.png)
-
-## Custom Fields
-
-If you would like to add extra fields to this form, you can easily do so by making use of the custom fields feature. See [here](../custom-fields) for more info about custom fields. You can make a field required by checking the **Required** box on the **Custom Fields** page in the admin
-
-![Screenshot of custom fields tab](/img/{{ page.slug }}/otp-custom-fields-required.png)
-
-## Customizing the Form and Order Process
-
-There are several options that let you further customize the order form and its behaviour. You can go to **Settings > Premium > Customer Order Form** to find these.
-
-### Default Order Status
-
-What status, if any, should a newly-submitted order be set to?
-
-### Allow Sales Rep Selection
-
-Should an option to choose a sales rep be included in the customer order form?
-
-### Assign Orders to Customers
-
-With this enabled, orders submitted using the customer order form will be automatically assigned to a customer based on their email address.
-
-### Order Number Prefix
-
-Specify a prefix for the auto-generated order number for orders created using the customer order form.
-
-### Order Number Suffix
-
-Specify a suffix for the auto-generated order number for orders created using the customer order form.
-
-### Default Sales Rep
-
-Choose a default sales rep for all orders created using the customer order form (if not using the above option to enable sales rep selection).
+Reload an expired form and exclude the page from stale caches. If you enabled Google reCAPTCHA, configure the site and secret keys for your domain. The browser loads Google's challenge and the site sends the response and verification credential to Google. Check Google's terms and usage limits. Failed verification blocks submission. This check does not verify ownership of an email address.

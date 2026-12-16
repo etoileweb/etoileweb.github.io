@@ -4,56 +4,23 @@ slug: order-tracking
 menu: user
 title: Basic Settings
 ---
-The following options are available by going to **Settings > Basic**
+Under **Tracking → Settings → Basic**, start with these controls and choose **Save Changes**. Check the published page while signed out.
 
-### Custom CSS
+## Tracking results
 
-In this space, you can add custom CSS styles to your order tracking pages. For more info, see [here](../styling/css).
+- <a id="order-information-displayed"></a>**Order Information Displayed** selects details such as status, notes and dates. Keep private information off public pages. <a id="hide-blank-fields"></a>**Hide Blank Fields** removes empty values.
+- <a id="form-instructions"></a>**Form Instructions** sets the message above the form. For changes on a single page, see the [tracking shortcode](../blocks-shortcodes/tracking-form-shortcode).
+- <a id="email-verification"></a>**Email Verification** asks for the matching order email. Check [access and note permissions](access) before enabling customer notes. Premium login requirements take precedence.
 
-### Order Information Displayed
+[![Email Verification switch and explanation of single-order and customer list access](/img/{{ page.slug }}/otp-email-access.png)](/img/{{ page.slug }}/otp-email-access.png)
 
-Choose which elements you would like to display on the tracking results page.
+- <a id="status-tracking-url"></a>**Status Tracking URL** is the published address containing the tracking form. Set it for links in [email messages](../notifications/email) and WooCommerce.
+- <a id="disable-ajax-reloads"></a>**Disable AJAX Reloads** switches to a full page load. <a id="new-window"></a>**New Window** requires AJAX to be disabled. <a id="display-print-button"></a>**Display "Print" Button** offers printing of the results.
 
-### Hide Blank Fields
+## Display and timing
 
-Should fields which don't have a value (e.g. customer name, custom fields) be hidden if they're empty?
+<a id="custom-css"></a>Use [Custom CSS](../styling/css) to style the page. <a id="google-maps-api-key"></a>Premium sites using **Tracking Map** also need [locations and a Google Maps API key](../orders/locations).
 
-### Form Instructions
+<a id="datetime-format"></a>**Date/Time Format** accepts [PHP date formatting](https://www.php.net/manual/en/datetime.format.php), for example `Y-m-d H:i`. New status times follow the WordPress timezone. <a id="use-wp-timezone"></a>**Use WP Timezone** only affects interpretation of timestamps from before 3.6.0.
 
-The instructions that will display above the order tracking form.
-
-### Date/Time Format
-
-The format to use when displaying dates. Possible options can be found [here](https://www.php.net/manual/en/datetime.format.php).
-
-### Order Email Frequency
-
-How often should emails be sent to customers about the status of their orders? More info about notifications can be found [here](../emails/notifications).
-
-### Disable AJAX Reloads
-
-By default, AJAX is used to display tracking results without reloading the page. Toggling on this option disables that feature?
-
-### New Window
-
-Should tracking results open in a new window? (Doesn't work with AJAX reloads.)
-
-### Display *Print* Button
-
-Should a **Print** button be added to tracking form results, so that visitors can print their order information more easily?
-
-### Email Verification
-
-Do visitors need to also enter the email address associated with an order to be able to view order information?
-
-### Google Maps API Key
-
-If you're displaying a map of your order locations (using the **Tracking Map** checkbox in the **Order Information** setting above), Google requires an API key to use their maps. [Get an API key](https://developers.google.com/maps/documentation/javascript/get-api-key).
-
-### Status Tracking URL
-
-The URL of your tracking page. Required if you want to include a tracking link in your message body, on the WooCommerce order page, etc.
-
-### Use WP Timezone
-
-By default, the timestamp on status updates uses your server's timezone. Enabling this will make it display (in the admin and on the front-end tracking page) using the timezone you have set in your WordPress General Settings instead. 
+<a id="order-email-frequency"></a>Use **Order Notification Frequency** to decide when to send a [configured notification](../notifications/notifications).

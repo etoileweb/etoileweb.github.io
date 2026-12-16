@@ -2,11 +2,8 @@
 layout: default
 slug: order-tracking
 menu: user
-plugin_title: Order Tracking
-title: Labelling and Translation 
+title: Labelling and Translation
 ---
-This premium version of this plugin comes with several labelling options, which can be accessed by navigating to **Settings > Labelling**.
+With Premium or Ultimate, use **Tracking → Settings → Labelling** to change form headings, field names and button wording. For example, use *Repair number* in place of *Order Number*. Save and check the published page. A [shortcode attribute](../blocks-shortcodes/) can override a label on one form.
 
-You can use these to either specify different wording for the various labels found in the plugin or to change them into a different language. If your site is only in one language, this is a quick and easy way to translate {{ page.plugin_title }} without the need to make use of third-party translation plugins.
-
-Additionally, all of the strings in the plugin are localized, so it can definitely be used with a translation plugin should your use case require that. For more on that, see [here](translating).
+For localized strings, see [Translating](translating) or [Poedit](poedit). Check your own status names, messages and custom field values separately.

@@ -2,18 +2,13 @@
 layout: default
 slug: order-tracking
 menu: user
-plugin_title: Order Tracking
 title: Settings
 ---
-The {{ page.plugin_title }} comes with many options to help you customize the plugin to your needs and offer the best possible experience to your users. The settings panel is broken down into the following sections:
+Open **Tracking → Settings**, select the tab and save changes before leaving it. Some tabs describe upgrades when the feature is unavailable.
 
-- [Basic](basic)
-- [Statuses](../orders/statuses)
-- [Emails](../emails)
-- [Premium](premium)
-- [Locations](../orders/locations)
-- [Payment](payment)
-- [WooCommerce](../woocommerce)
-- [Zendesk](zendesk)
-- [Labelling](../labelling)
-- [Styling](../styling)
+- [Basic](basic) and [tracking access](access)
+- [Statuses](../orders/statuses), [locations](../orders/locations) and [notifications](../notifications/)
+- [Premium](premium), [WooCommerce](../woocommerce/settings), [Payments](payment) and [Zendesk](zendesk)
+- [Styling](../styling/), [Labelling](../labelling/) and [API](../../developer/#rest-api)
+
+License and environment controls are on the [Dashboard](../premium/activate). [Workflow Analytics](../orders/workflow-analytics) and [Carrier Tracking](../orders/carrier-tracking) have separate entries in the Tracking menu.

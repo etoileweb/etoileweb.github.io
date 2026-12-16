@@ -4,10 +4,8 @@ slug: order-tracking
 menu: user
 title: Associate Customer with WordPress User
 ---
-This plugin comes with a feature that lets you associate a customer with a specific existing WordPress user. 
+**Premium or Ultimate.** First create or confirm the person's WordPress account. Open **Tracking → Customers**, edit the correct customer, select **Customer WP Username** and choose **Update Customer**.
 
-The benefit of doing this is that, if your customer is logged in with that WordPress user account, they can go to the page on which you've placed the customer tracking form ([block](../blocks-shortcodes/customer-form-block) or [shortcode](../blocks-shortcodes/customer-form-shortcode)) and immediately view all of their orders. There will be no need to enter their customer ID and/or email address.
+Assign an order to that record. Have the person sign in and visit the [customer tracking page](tracking-form). The list should open without retyping a number. Matching email addresses alone do not create this association.
 
-All you need to do is first make sure that they have an existing WordPress user account and then go to the **Customers** page, click to edit the customer, and then choose the user you want from the **Customer WP Username** field.
-
-![Screenshot of assigning WordPress user to customer](/img/{{ page.slug }}/otp-customer-wp-user.png)
+If [Require Login for Order Tracking](../settings/access) is on, check this link before distributing tracking URLs. Test with a second account to confirm each sees only its own assignments.

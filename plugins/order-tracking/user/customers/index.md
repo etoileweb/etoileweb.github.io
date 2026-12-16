@@ -4,9 +4,10 @@ slug: order-tracking
 menu: user
 title: Customers
 ---
-If you are using the premium version of the plugin, then you can create customers and assign orders to them. You can then add a customer tracking form to your site, so your customers can see all of their orders on one page.
+**Premium or Ultimate.** Group orders by customer so one person can see their assignments on a single page.
 
-- [Create a Customer](create)
-- [Customer Tracking Form](tracking-form)
-- [Associate Customer with WordPress User](wordpress-user)
-- [Customer Order Form](customer-order-form)
+- [Create a customer and assign an order](create)
+- [Publish the customer tracking form](tracking-form)
+- [Associate a WordPress account](wordpress-user)
+- [Control downloads](../orders/export)
+- [Let a customer submit a new order](customer-order-form)

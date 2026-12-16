@@ -4,32 +4,16 @@ slug: order-tracking
 menu: user
 title: Payment Settings
 ---
-The Order Tracking plugin comes with a feature that lets offer order payment via PayPal directly on your site. To enable this, go to **Settings > Payment** and toggle on the switch for **Allow Order Payment By PayPal**.
-
-There are several extra options that allow you to fine tune this feature:
-
-### Default Post-Payment Status
-
-What status, if any, should an order be set to after payment is received?
-
-### PayPal Email Address
-
-What email address is associated with the PayPal account?
-
-### Pricing Currency
-
-What currency are your orders priced in?
-
-### "Thank You" Page URL
-
-What page should customers be taken to after successfully completing a PayPal payment?
+**Premium or Ultimate.** Use a merchant PayPal account and check its terms and fees. A live payment form and automatic completion actions require a verified license and [Production environment](../premium/activate).
 
 ## Setting up Payment for an Order
 
-After an order is created, either manually in the admin or via the customer order form, you can go to the order edit screen to update the payment details.
+1. In **Tracking → Settings → Payments**, enable **Allow Order Payment By PayPal**.
+2. Enter the merchant **PayPal Email Address** and **Pricing Currency**. Choose a **Default Post-Payment Status** if a confirmed payment should move the order. Enter a **"Thank You" Page URL** for the return visit and save.
+3. Edit an order, enter **Order Payment Price** in **PayPal Payment** and save. Check what an authorized visitor sees before asking for payment.
 
-![Screenshot showing the payment section on the order edit screen](/img/{{ page.slug }}/otp-order-edit-payment.png)
+[![PayPal configuration fields for the payment status, merchant email, currency and return page](/img/{{ page.slug }}/otp-payment-switch.png)](/img/{{ page.slug }}/otp-payment-switch.png)
 
-If you would like to make the order available for payment, simply set **Payment Completed** to **No** and enter a price in the **Order Payment Price** field. Now, the next time that order is tracked, there will be an extra option to pay for it.
+The payment form sends order identifiers, price, currency, merchant details and return and notification addresses to PayPal. PayPal processes payment and sends an instant payment notification. The plugin returns that notification to PayPal for verification and checks the payment against the order. A return to the thank-you page alone cannot confirm payment.
 
-And, once it's paid for, it will be automatically marked as payment completed.
+If payment is missing, compare the merchant, currency, amount and transaction receipt with PayPal before requesting another payment. Check the site's notification delivery and license state. Previously recorded receipts remain when paid access pauses. Restoring access does not replay completion actions for an already recorded receipt.

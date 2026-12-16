@@ -4,8 +4,9 @@ slug: order-tracking
 menu: user
 title: Sales Reps
 ---
-If you are using the premium version of the plugin, then you can create sales reps and assign orders to them. You can then add a sales rep tracking form to your site, so your sales reps can see all of their orders on one page.
+**Premium or Ultimate.** Group orders by sales rep so one person can see their assignments on a single page.
 
-- [Create a Sales Rep](create)
-- [Sales Rep Tracking Form](tracking-form)
-- [Associate Sales Rep with WordPress User](wordpress-user)
+- [Create a sales rep and assign an order](create)
+- [Publish the sales rep tracking form](tracking-form)
+- [Associate a WordPress account](wordpress-user)
+- [Control downloads](../orders/export)
