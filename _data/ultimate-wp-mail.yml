@@ -14,7 +14,7 @@ user:
   - title: Install and Set Up
     page: user/install
 
-  - title: Upgrade to 1.6.0
+  - title: Upgrade
     page: user/upgrade
 
   - title: Create and Send Email
@@ -60,5 +60,5 @@ developer:
   - title: SMS Handover
     page: developer/#pending-sms-handover
 
-  - title: Upgrade to 1.6.0
+  - title: Upgrade
     page: user/upgrade
