@@ -6,7 +6,7 @@ title: Install Ultimate WP Mail and choose a sender
 ---
 ## Install the Free plugin
 
-Ultimate WP Mail 1.6.0 requires WordPress 5.0 or later and PHP 7.4 or later. The optional EWD Premium Helper 0.4.0 requires WordPress 6.0 or later and PHP 7.4 or later.
+Ultimate WP Mail requires WordPress 5.0 or later and PHP 7.4 or later. The optional EWD Premium Helper requires WordPress 6.0 or later and PHP 7.4 or later.
 
 1. In WordPress, open **Plugins → Add New Plugin** and search for **Ultimate WP Mail**. Choose [Ultimate WP Mail](https://wordpress.org/plugins/ultimate-wp-mail/) by Rustaurius, install it and select **Activate**.
 2. On the welcome screen, choose **Go to Settings**. To return later, open **Emails → Dashboard** and select the **Settings** tab. This is the **Settings** tab used throughout this guide.

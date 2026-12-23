@@ -9,7 +9,7 @@ SMS requires an active Ultimate license for this site, EWD Premium Helper and se
 ## Install and activate
 
 1. Keep Ultimate WP Mail active. For an existing SMS site, start with the [paired upgrade](upgrade). On a new site, check **Plugins → Installed Plugins** for a shared Helper before adding a copy.
-2. Use [EWD Premium Helper](https://etoilewebdesign.com/downloads/ewd-premium-helper.zip) **0.4.0** for Ultimate WP Mail **1.6.0**. Verify the downloaded version. Older releases may satisfy the SMS module’s 0.3.0 minimum, but the 1.6.0 release calls for 0.4.0. The Helper requires WordPress 6.0 or later and PHP 7.4 or later. Use **Plugins → Add New Plugin → Upload Plugin**, choose the ZIP, install and activate it.
+2. Download, install and activate the latest available version of the [EWD Premium Helper](https://etoilewebdesign.com/downloads/ewd-premium-helper.zip). Verify the downloaded version. Use **Plugins → Add New Plugin → Upload Plugin**, choose the ZIP, install and activate it.
 3. Open **Emails → Dashboard**. Enter the product key in **Enter Product Key Here** and select **Unlock Ultimate**. License verification sends the product, operation, key and site URL to Etoile. Confirm the license is active for this site before sending.
 
 [![Empty product key field and Unlock Ultimate button on the Emails dashboard](/img/{{ page.slug }}/activation.png)](/img/{{ page.slug }}/activation.png)

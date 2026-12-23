@@ -31,6 +31,6 @@ Open **Settings → Basic** and decide separately whether to enable **Track Open
 
 [![Separate Track Opens and Track Clicks switches in Basic settings, both turned off](/img/{{ page.slug }}/tracking.png)](/img/{{ page.slug }}/tracking.png)
 
-In 1.6.0, turning off **Track Opens** stops new open records from old tracking images too. Earlier counts remain. A blocked image can hide an open, and an automated image request can trigger one.
+Turning off **Track Opens** stops new open records from old tracking images too. Earlier counts remain. A blocked image can hide an open, and an automated image request can trigger one.
 
 Turning off **Track Clicks** stops new click counts. Valid signed links can still redirect. Older unsigned links with a retained send record can ask the reader to confirm the destination. If the site's signing keys changed, an older signed link may fail. Provide a fresh link after checking the destination.

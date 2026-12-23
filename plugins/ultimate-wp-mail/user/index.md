@@ -11,7 +11,7 @@ Start with a welcome email that goes to one test account. Once you've seen it ar
 3. [Send it when someone registers](events).
 4. [Check the result in Diagnostics](diagnostics).
 
-Already using the plugin? [Upgrade to 1.6.0](upgrade) before changing queued SMS or replacing the Helper.
+Already using the plugin? [Upgrade](upgrade) before changing queued SMS or replacing the Helper.
 
 ## Which edition do I need?
 

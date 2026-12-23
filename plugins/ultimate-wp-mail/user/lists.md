@@ -29,4 +29,4 @@ Use **Settings → Labelling** for the subscribe, unsubscribe and interest form 
 
 ## Can I import a spreadsheet?
 
-Version 1.6.0 has no built-in CSV list import or export screen. Use existing WordPress accounts in **Lists**. If you move a site, preserve user IDs, subscription preferences and list data together. Check a sample of memberships and opt-outs before turning events back on.
+There is no built-in CSV list import or export screen. Use existing WordPress accounts in **Lists**. If you move a site, preserve user IDs, subscription preferences and list data together. Check a sample of memberships and opt-outs before turning events back on.
