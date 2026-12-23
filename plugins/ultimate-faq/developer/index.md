@@ -18,7 +18,7 @@ An individual FAQ permalink uses the theme's single post layout. In a classic th
 
 ## Answer notifications
 
-Since 2.4.14, <code style="overflow-wrap:anywhere;max-width:100%;box-sizing:border-box">ewd_ufaq_user_question_answered_message_body</code> receives the HTML message followed by the FAQ object. In 2.8.0, the Helper's submission notification handler supplies `$faq->question` and `$faq->answer`. Register for two arguments to read them. Existing callbacks that accept only the message can keep doing so.
+Since 2.4.14, <code style="overflow-wrap:anywhere;max-width:100%;box-sizing:border-box">ewd_ufaq_user_question_answered_message_body</code> receives the HTML message followed by the FAQ object. Since 2.8.0, the Helper's submission notification handler supplies `$faq->question` and `$faq->answer`. Register for two arguments to read them. Existing callbacks that accept only the message can keep doing so.
 
 ```php
 add_filter(

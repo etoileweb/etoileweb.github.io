@@ -2,7 +2,7 @@
 layout: default
 slug: order-tracking
 menu: user
-title: Upgrade Order Tracking to 3.8.0
+title: Upgrade Order Tracking
 ---
 ## Before you update
 
@@ -11,7 +11,7 @@ Back up files and the database together and confirm you can restore them. Record
 ## Update in one maintenance window
 
 1. **Free only** — update Order Tracking through **Plugins → Installed Plugins**. You can skip the Helper.
-2. **Premium, trial or Ultimate** — check which other Etoile plugins share the Helper. Update **EWD Premium Helper to 0.4.0 first**, then **Order Tracking to 3.8.0**. Keep both active. If WordPress offers no Helper update, use the [Helper installation instructions](../premium/activate) to replace the existing copy.
+2. **Premium, trial or Ultimate** — check which other Etoile plugins share the Helper. Update **EWD Premium Helper first**, then **Order Tracking**. Keep both active. If WordPress offers no Helper update, use the [Helper installation instructions](../premium/activate) to replace the existing copy.
 3. Open **Tracking → Dashboard** and review any notices. Allow database updates to finish before editing or importing. If saving is blocked, check the database error with your host before retrying.
 4. Review [License status and Operating environment](../premium/activate). A saved key on a copy may need verification for that site. Never mark a test site as production to send messages.
 

@@ -6,7 +6,7 @@ title: Install Plugin
 plugin_title: Ultimate Product Catalog
 plugin_url: https://www.etoilewebdesign.com/plugins/ultimate-product-catalog/
 ---
-Ultimate Product Catalog 5.7.0 requires **WordPress 6.0 or later** and **PHP 7.4 or later**. You can check both under **Tools > Site Health > Info**. Free supports up to 100 published products and works independently of WooCommerce.
+Ultimate Product Catalog requires **WordPress 6.0 or later** and **PHP 7.4 or later**. You can check both under **Tools > Site Health > Info**. Free supports up to 100 published products and works independently of WooCommerce.
 
 {% include plugins/install.md %}
 

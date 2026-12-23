@@ -4,15 +4,7 @@ slug: ultimate-faq
 menu: user
 title: Ultimate FAQ User Guide
 ---
-New to Ultimate FAQs? [Create your first question](faqs/create) and [add it to a page](faqs/add-faqs-to-page). If you already use the plugin, [check the update steps for 2.8.0](getting-started/upgrade), including EWD Premium Helper 0.4.0.
-
-## Common tasks
-
-- [Build a searchable index or a help page by topic](blocks-shortcodes/patterns)
-- [Create or reuse questions inside a page](blocks-shortcodes/display-faqs-block)
-- [Find unanswered searches](faqs/analytics) and [turn them into drafts](faqs/content-gaps)
-- [Check translated search results](search/multilingual)
-- [See why a product shows a particular FAQ](woocommerce/preview)
+New to Ultimate FAQs? [Create your first question](faqs/create) and [add it to a page](faqs/add-faqs-to-page). If you already use the plugin, [check the update steps](getting-started/upgrade).
 
 ## Browse the guide
 
@@ -28,6 +20,14 @@ New to Ultimate FAQs? [Create your first question](faqs/create) and [add it to a
 - [Styling](styling)
 - [Labelling and translation](labelling)
 - [Support](support)
+
+## Common tasks
+
+- [Build a searchable index or a help page by topic](blocks-shortcodes/patterns)
+- [Create or reuse questions inside a page](blocks-shortcodes/display-faqs-block)
+- [Find unanswered searches](faqs/analytics) and [turn them into drafts](faqs/content-gaps)
+- [Check translated search results](search/multilingual)
+- [See why a product shows a particular FAQ](woocommerce/preview)
 
 There's also an [FAQ](faq) that answers many of the most common questions. And a [support forum](https://wordpress.org/support/plugin/ultimate-faqs) for the free plugin.
 

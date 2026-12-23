@@ -4,7 +4,7 @@ slug: order-tracking
 menu: user
 title: Install Plugin
 ---
-Order Tracking 3.8.0 requires WordPress 5.3 or later. For paid features or a trial, plan for EWD Premium Helper 0.4.0, which requires WordPress 6.0 or later and PHP 7.4 or later. Check the requirements of your other plugins too.
+Order Tracking requires requires WordPress 6.0 or later and PHP 7.4 or later. Check the requirements of your other plugins too.
 
 1. In WordPress, open **Plugins → Add New Plugin** and search for **Order Tracking** by Etoile Web Design.
 2. Choose **Install Now**, then **Activate**. If you downloaded the [WordPress.org plugin](https://wordpress.org/plugins/order-tracking/) as a ZIP, use **Upload Plugin** instead.

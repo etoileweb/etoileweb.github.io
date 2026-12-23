@@ -4,7 +4,7 @@ slug: ultimate-faq
 menu: user
 title: Search translated FAQs
 ---
-For live search in a visitor's language, use **Ultimate FAQs 2.8.0 with EWD Premium Helper 0.4.0**, active Premium access and one supported translation plugin. This feature searches existing translations. It does not create translations or require an AI provider.
+For live search in a visitor's language, use at least **Ultimate FAQs 2.8.0 with EWD Premium Helper 0.4.0**, active Premium access and one supported translation plugin. This feature searches existing translations. It does not create translations or require an AI provider.
 
 The steps below were checked separately with Polylang 3.9.2 and TranslatePress 3.3.8 on WordPress 7.2. These are tested examples. Check your own combination on staging.
 

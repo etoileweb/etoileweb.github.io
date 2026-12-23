@@ -4,7 +4,7 @@ slug: order-tracking
 menu: user
 title: Workflow Analytics
 ---
-**Ultimate · Order Tracking 3.8.0 and EWD Premium Helper 0.4.0.** Use this report to find orders waiting in a stage and compare them with previous visits. It runs locally on request and does not update orders or contact a carrier.
+**Ultimate · Order Tracking 3.8.0+ and EWD Premium Helper 0.4.0+:** Use this report to find orders waiting in a stage and compare them with previous visits. It runs locally on request and does not update orders or contact a carrier.
 
 1. Open **Tracking → Workflow Analytics** with both site administration and Order Tracking management access.
 2. Leave the filters blank for the full history, or enter **Exit date from** and **Exit date through**. The range includes both days in the WordPress site timezone.

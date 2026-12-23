@@ -52,7 +52,7 @@ See [the seven-day trial](premium/trial). When it ends, Premium features become 
 
 ## <a name="premium-update"></a>Why are Premium tools missing after an update?
 
-Check [the update sequence](getting-started/updating) and [license status](premium/license-status). For 5.7.0, update Helper to 0.4.0. Check [transfer permissions](products/import) and [WooCommerce status](woocommerce/faq) before retrying work.
+Check [the update sequence](getting-started/updating) and [license status](premium/license-status). Make sure EWD Premium Helper is updated. Check [transfer permissions](products/import) and [WooCommerce status](woocommerce/faq) before retrying work.
 
 ## <a name="product-link"></a>Why does a product link show the catalog?
 

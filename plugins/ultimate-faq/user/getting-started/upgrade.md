@@ -4,8 +4,6 @@ slug: ultimate-faq
 menu: user
 title: Updating Ultimate FAQs
 ---
-If you use Premium, plan to update **Ultimate FAQs 2.8.0 and EWD Premium Helper 0.4.0 together**. Free works on its own. Both plugins require WordPress 6.0 or later and PHP 7.4 or later. [AI drafts from search activity](../faqs/content-gaps) have additional requirements.
-
 ## Before you update
 
 1. Back up the database, plugins, uploads and any theme overrides. Keep copies of both previous plugin versions so you can restore the site if necessary.

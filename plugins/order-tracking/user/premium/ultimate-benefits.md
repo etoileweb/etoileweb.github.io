@@ -4,7 +4,7 @@ slug: order-tracking
 menu: user
 title: Benefits of Ultimate
 ---
-An active Ultimate subscription includes [Premium](benefits). Use Order Tracking 3.8.0 with EWD Premium Helper 0.4.0 for the complete set below.
+An active Ultimate subscription includes [Premium](benefits).
 
 - [Workflow Analytics](../orders/workflow-analytics) shows current queues, known waiting times and median completed visits.
 - [Carrier Tracking](../orders/carrier-tracking) adds optional EasyPost updates to individual parcels. It requires a separately billed account and manual connection.

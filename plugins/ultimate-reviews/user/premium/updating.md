@@ -4,7 +4,7 @@ slug: ultimate-reviews
 menu: user
 title: Update Ultimate Reviews
 ---
-If you use Premium, **update EWD Premium Helper to 0.3.3 before updating Ultimate Reviews to 3.5.0**. Free users only need Ultimate Reviews. The update keeps your reviews and settings.
+If you use Premium, make sure to also update EWD Premium Helper. Free users only need Ultimate Reviews. The update keeps your reviews and settings.
 
 1. Back up your site and test on a staging copy first. Note which forms, review lists and WooCommerce pages you use.
 2. In **Plugins > Installed Plugins**, update the Helper first if you use Premium. Then update Ultimate Reviews. Keep both plugins active for Premium.

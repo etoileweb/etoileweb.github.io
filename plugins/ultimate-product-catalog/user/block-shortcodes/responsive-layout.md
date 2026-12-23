@@ -4,7 +4,7 @@ slug: ultimate-product-catalog
 menu: user
 title: Responsive Thumbnail Layout
 ---
-In **5.7.0**, Free and Premium users can choose how many product cards fit in each row of a **Display Product Catalog** block. The controls affect only that block’s **Thumbnail** view. Detail, List, other blocks and shortcode displays keep their own layouts.
+Free and Premium users can choose how many product cards fit in each row of a **Display Product Catalog** block. The controls affect only that block’s **Thumbnail** view. Detail, List, other blocks and shortcode displays keep their own layouts.
 
 ## Set up a three-column catalog
 

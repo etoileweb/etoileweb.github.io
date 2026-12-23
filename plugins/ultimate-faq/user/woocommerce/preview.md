@@ -4,7 +4,7 @@ slug: ultimate-faq
 menu: user
 title: Preview product FAQs
 ---
-In **Ultimate FAQs 2.8.0 with Premium Helper 0.4.0**, open a saved WooCommerce product and go to **Product data > FAQs > Saved product preview**. Use this panel to find out why a particular question is included.
+Starting with **Ultimate FAQs 2.8.0 and Premium Helper 0.4.0**, open a saved WooCommerce product and go to **Product data > FAQs > Saved product preview**. Use this panel to find out why a particular question is included.
 
 1. Save changes to the product title and categories first. Choose **Reload saved preview**.
 2. If the **Storefront language** selector appears, choose the language you want to check.

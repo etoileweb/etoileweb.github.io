@@ -2,10 +2,8 @@
 layout: default
 slug: ultimate-product-catalog
 menu: user
-title: Updating to 5.7.0
+title: Updating
 ---
-For **Ultimate Product Catalog 5.7.0**, use WordPress 6.0+ and PHP 7.4+. If you use Premium or a trial, update **EWD Premium Helper to 0.4.0** in the same maintenance window. Free sites can update the catalog plugin alone.
-
 ## Before you update
 
 1. Back up the database, plugins, theme and uploads. Rehearse the update on staging. A product spreadsheet alone cannot restore a site.

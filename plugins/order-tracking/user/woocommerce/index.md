@@ -4,7 +4,7 @@ slug: order-tracking
 menu: user
 title: WooCommerce Integration
 ---
-**Premium or Ultimate.** Order Tracking 3.8.0 declares WooCommerce 7.1 as its minimum. Use the [paired Helper](../premium/activate) and meet WooCommerce's own requirements. Native shipment display also needs [WooCommerce Fulfillments](shipments).
+**Premium or Ultimate.** The WooCmmerce integration in Order Tracking requires WooCommerce 7.1 as its minimum. Use the [paired Helper](../premium/activate) and meet WooCommerce's own requirements. Native shipment display also needs [WooCommerce Fulfillments](shipments).
 
 1. Activate WooCommerce and set up your [tracking page](../orders/add-tracking-form-to-page). Check the [statuses](../orders/statuses) you plan to use.
 2. Open **Tracking → Settings → WooCommerce**. The plugin defaults to integration and status replacement when no values are stored. Check both switches. Enable **WooCommerce Integration** and review [numbering, status replacement and mappings](settings) before saving.

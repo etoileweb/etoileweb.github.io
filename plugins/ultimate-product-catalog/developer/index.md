@@ -28,7 +28,7 @@ View a catalog that contains categories. Check that the label precedes each cate
 
 Compare overrides against the matching files in the installed release. Port custom changes into fresh copies when wrappers, attributes or visibility checks change. Preserve escaping, public product checks and conditional prices and checkout controls. Avoid embedding paid implementation files from Helper.
 
-In 5.7.0 the Display Product Catalog block passes responsive settings separately from shortcode attributes. Preserve the card container and thumbnail classes used by the bundled CSS. Test [all three width ranges](../user/block-shortcodes/responsive-layout), multiple instances, sidebar filtering, AJAX refreshes and both visible and hidden prices.
+Starting in 5.7.0 the Display Product Catalog block passes responsive settings separately from shortcode attributes. Preserve the card container and thumbnail classes used by the bundled CSS. Test [all three width ranges](../user/block-shortcodes/responsive-layout), multiple instances, sidebar filtering, AJAX refreshes and both visible and hidden prices.
 
 ## Yoast and custom templates
 

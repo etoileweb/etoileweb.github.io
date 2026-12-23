@@ -5,7 +5,7 @@ menu: user
 plugin_title: Ultimate FAQ
 title: Activate Premium Version
 ---
-Keep **Ultimate FAQs** installed and active. For version 2.8.0, use **EWD Premium Helper 0.4.0**. If the Helper is already installed for another Étoile plugin, [check its version](../getting-started/upgrade) before adding another copy.
+Keep **Ultimate FAQs** installed and active. If the Helper is already installed for another Étoile plugin, [check its version](../getting-started/upgrade) before adding another copy.
 
 ## Install the Helper
 

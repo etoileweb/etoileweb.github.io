@@ -4,7 +4,7 @@ slug: ultimate-product-catalog
 menu: user
 title: Benefits of the Premium Version
 ---
-[Activate Premium](activate) or an [eligible trial](trial) using EWD Premium Helper 0.4.0 with Catalog 5.7.0. You can keep your current products and catalogs.
+[Activate Premium](activate) or an [eligible trial](trial) using EWD Premium Helper. You can keep your current products and catalogs.
 
 - **Manage a larger catalog.** Publish more than 100 products and [import](../products/import) or [export](../products/export) CSV, XLS and XLSX files.
 - **Help visitors choose.** Add [custom fields and filters](../custom-fields/), product comparison, sorting and pagination. Adjust [styling](../styling/) and [labels](../labelling/).

@@ -4,7 +4,7 @@ slug: ultimate-product-catalog
 menu: user
 title: Premium License Status and Recovery
 ---
-Use **Product Catalog > Dashboard** to check Premium access after an update, a site move or a failed transfer. First confirm that **Ultimate Product Catalog** and **EWD Premium Helper** are active. For 5.7.0 use Helper 0.4.0.
+Use **Product Catalog > Dashboard** to check Premium access after an update, a site move or a failed transfer. First confirm that **Ultimate Product Catalog** and **EWD Premium Helper** are active. .
 
 ## Read the status
 

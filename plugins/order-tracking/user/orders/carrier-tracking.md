@@ -4,7 +4,7 @@ slug: order-tracking
 menu: user
 title: Carrier Tracking with EasyPost
 ---
-**Ultimate · Order Tracking 3.8.0 and EWD Premium Helper 0.4.0.** Add carrier progress to a selected parcel on an existing order. The carrier section is separate from your business status. It does not change stock, payment, fulfillment or order status. For a shipment link alone, see [native WooCommerce shipments](../woocommerce/shipments).
+**Ultimate · Order Tracking 3.8.0+ and EWD Premium Helper 0.4.0+:** Add carrier progress to a selected parcel on an existing order. The carrier section is separate from your business status. It does not change stock, payment, fulfillment or order status. For a shipment link alone, see [native WooCommerce shipments](../woocommerce/shipments).
 
 ## Before connecting
 

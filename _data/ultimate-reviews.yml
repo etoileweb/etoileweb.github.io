@@ -28,9 +28,6 @@ user:
     - title: Display Reviews
       page: user/reviews/display-reviews
 
-    - title: Filter Reviews by Photo
-      page: user/reviews/photos
-
     - title: Create/Edit a Review
       page: user/reviews/create
 
@@ -39,6 +36,9 @@ user:
 
     - title: Order of Reviews
       page: user/reviews/order
+
+    - title: Filter Reviews by Photo
+      page: user/reviews/photos
 
     - title: Admin Approval
       page: user/reviews/approve

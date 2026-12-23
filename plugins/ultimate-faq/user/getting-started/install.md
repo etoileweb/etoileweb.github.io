@@ -6,7 +6,7 @@ title: Install Plugin
 plugin_title: Ultimate FAQ
 plugin_url: https://www.etoilewebdesign.com/plugins/ultimate-faq/
 ---
-Ultimate FAQs 2.8.0 requires WordPress 6.0 or later and PHP 7.4 or later. The plugin readme lists testing through WordPress 7.2.
+Ultimate FAQs requires WordPress 6.0 or later and PHP 7.4 or later. The plugin readme lists testing through WordPress 7.2.
 
 {% include plugins/install.md %}
 

@@ -18,7 +18,7 @@ user:
     - title: Walk-Through
       page: user/getting-started/setup
 
-    - title: Upgrade to 3.8.0
+    - title: Upgrade
       page: user/getting-started/upgrade
 
   - title: Orders

@@ -18,7 +18,7 @@ user:
     - title: Walk-Through
       page: user/getting-started/setup
 
-    - title: Updating to 5.7.0
+    - title: Updating
       page: user/getting-started/updating
 
   - title: Products

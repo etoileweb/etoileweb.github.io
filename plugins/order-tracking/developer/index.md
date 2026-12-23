@@ -4,7 +4,7 @@ slug: order-tracking
 menu: developer
 title: Order Tracking Developer Documentation
 ---
-For site configuration, use the [User Guide](../user/). Check [upgrade notes](../user/getting-started/upgrade) before carrying overrides forward to 3.8.0.
+For site configuration, use the [User Guide](../user/). Check [upgrade notes](../user/getting-started/upgrade) before carrying overrides forward to +.
 
 ## <a id="templates"></a>Template overrides
 

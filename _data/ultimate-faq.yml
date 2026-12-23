@@ -31,12 +31,6 @@ user:
     - title: Create FAQs using AI
       page: user/faqs/ai
 
-    - title: FAQ Analytics and Privacy
-      page: user/faqs/analytics
-
-    - title: Content Gaps and AI Drafts
-      page: user/faqs/content-gaps
-
     - title: Add FAQs to a Page
       page: user/faqs/add-faqs-to-page
 
@@ -54,6 +48,12 @@ user:
 
     - title: Import FAQs
       page: user/faqs/import
+
+    - title: FAQ Analytics and Privacy
+      page: user/faqs/analytics
+
+    - title: Content Gaps and AI Drafts
+      page: user/faqs/content-gaps
 
   - title: Blocks and Shortcodes 
     page: user/blocks-shortcodes

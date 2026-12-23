@@ -10,7 +10,7 @@ Use **Display FAQs** in Free or Premium to show a changing list of FAQs or choos
 
 1. Edit a page, open the block inserter and search for **Display FAQs**.
 2. Select the block. In the Block sidebar, leave **Number of FAQs** at `-1` to show all matches or enter a smaller number.
-3. Under **Categories to Include**, use **Find a category** to choose an existing topic. To omit a category, enter its slug in **Exclude Category**, for example `returns`. In 2.8.0 the sidebar mentions IDs, but this field matches slugs. Separate multiple slugs with commas.
+3. Under **Categories to Include**, use **Find a category** to choose an existing topic. To omit a category, enter its slug in **Exclude Category**, for example `returns`. The sidebar mentions IDs, but this field matches slugs. Separate multiple slugs with commas.
 4. Choose whether to group by category and use the FAQ or category accordion. **Default (from settings)** follows the site settings. Save the page and preview it.
 
 For example, choose Delivery on your shipping page. New matching FAQs can then appear without editing the page. To start with an entire layout, try a [block pattern](patterns).

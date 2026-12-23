@@ -7,7 +7,7 @@ title: Activate Premium or Ultimate
 ## Install the Helper
 
 1. Keep the [Order Tracking plugin](../getting-started/install) active. Check **Plugins → Installed Plugins** for an existing shared Helper before adding one.
-2. For Order Tracking 3.8.0, use version 0.4.0 of [EWD Premium Helper](https://etoilewebdesign.com/downloads/ewd-premium-helper.zip). The Helper needs WordPress 6.0 or later and PHP 7.4 or later. Verify the version offered before installing.
+2. [Download the EWD Premium Helper](https://etoilewebdesign.com/downloads/ewd-premium-helper.zip). The Helper needs WordPress 6.0 or later and PHP 7.4 or later. Verify the version offered before installing.
 3. In **Plugins → Add New Plugin → Upload Plugin**, choose the ZIP and select **Install Now**. Activate it. For an existing installation, [review the upgrade sequence](../getting-started/upgrade) before replacing the installed copy.
 
 ## Verify a key

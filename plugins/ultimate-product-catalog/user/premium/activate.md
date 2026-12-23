@@ -9,7 +9,7 @@ Keep **Ultimate Product Catalog** installed and active. EWD Premium Helper is a 
 
 ## Install Helper
 
-1. Download **EWD Premium Helper** from the [official upgrade page](https://www.etoilewebdesign.com/premium-upgrade-instructions/). For Catalog 5.7.0 use Helper 0.4.0.
+1. Download **EWD Premium Helper** from the [official upgrade page](https://www.etoilewebdesign.com/premium-upgrade-instructions/). For Catalog 5.7.0+ use Helper 0.4.0.
 2. In WordPress, open **Plugins > Add Plugin > Upload Plugin**, select the ZIP, choose **Install Now**, then activate it. If Helper already appears under **Installed Plugins**, [update the existing copy](../getting-started/updating).
 3. Return to **Product Catalog > Dashboard**. To test Premium without a key, follow the [trial instructions](trial).
 

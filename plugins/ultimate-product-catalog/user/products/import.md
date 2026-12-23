@@ -4,7 +4,7 @@ slug: ultimate-product-catalog
 menu: user
 title: Import Products
 ---
-**Premium** requires an active, compatible [EWD Premium Helper](../premium/activate) and permission to edit the affected products and catalogs. Use Helper 0.4.0 with Catalog 5.7.0. Test on staging first. New products are published, and saving them can also affect linked WooCommerce products.
+**Premium** requires an active, compatible [EWD Premium Helper](../premium/activate) and permission to edit the affected products and catalogs. Test on staging first. New products are published, and saving them can also affect linked WooCommerce products.
 
 ## Prepare the spreadsheet
 

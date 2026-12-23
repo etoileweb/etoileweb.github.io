@@ -15,7 +15,7 @@ The older spelling `[product-catalogue id="11"]` works too. Use straight quotes.
 - `id` selects the catalog.
 - `starting_layout` accepts `Thumbnail`, `Detail` or `List`. Use `excluded_layouts` to hide other layouts, separated by commas without spaces.
 - `sidebar` accepts `Yes` or `No`. Set it to `Yes` for [filter controls](../catalogs/filtering).
-- To open with categories, use **Settings > Basic > Catalog Overview Mode**. In 5.7.0, `overview_mode="Full"` in a shortcode can be ignored on first load. Test the published page.
+- To open with categories, use **Settings > Basic > Catalog Overview Mode**. In 5.7.0+, `overview_mode="Full"` in a shortcode can be ignored on first load. Test the published page.
 
 For a list without a layout switcher or sidebar, use
 

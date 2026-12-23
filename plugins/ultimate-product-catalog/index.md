@@ -14,4 +14,4 @@ For help learning how to install the plugin, add products and catalogs to your s
 ## Developer Documentation ##
 For programmers interested in learning how to modify or extend the plugin with the available template system, <!--filters and hooks, -->visit the [Developer Documentation](developer).
 
-For an existing installation, start with [Updating to 5.7.0](user/getting-started/updating). For layout changes, see [Responsive Thumbnail Layout](user/block-shortcodes/responsive-layout).
+For an existing installation, start with [Updating](user/getting-started/updating). For layout changes, see [Responsive Thumbnail Layout](user/block-shortcodes/responsive-layout).
